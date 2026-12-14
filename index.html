@@ -192,8 +192,7 @@ function render(e){
     `${e.edition_note?`<p class="note">${esc(e.edition_note)}</p>`:''}` +
     (st[0] ? story(st[0], 1, true) : '') +
     `<div class="grid">${st.slice(1).map((s,i) => story(s, i+2, false)).join('')}</div>` +
-    money(e) + whatsNew(e.whats_new) + voices(e.voices) + mba(e.mba, e.date) +
-    (e.blind_spot ? `<section class="band" id="blind-spot"><h2>Blind spot today</h2><div class="body" style="max-width:760px;margin:12px auto 0"><p>${esc(e.blind_spot)}</p></div></section>` : '');
+    money(e) + whatsNew(e.whats_new) + voices(e.voices) + mba(e.mba, e.date);
   const ta = $('#note');
   if(ta){
     const key = 'dn-note-' + e.date;

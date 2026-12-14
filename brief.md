@@ -52,7 +52,6 @@ Use `editions/2026-12-14.json` as the template: same fields, same structure. Fie
 - `whats_new[]`: 2 to 4 of `{name, maker, what, why, verdict, try, sources}`. New tools, models, frameworks or skills launched or trending in the last few days. `what` is plain English; `why` says why people are talking about it; `verdict` says honestly whether it's hype or real; `try` says whether and how the reader could try it. Favour things relevant to product, design and AI work. Skip anything already covered on the front page.
 - `voices[]`: `{who, role, quote, context, url}`. Quotes must be exact and sourced. If you have to paraphrase, say so in `context`. 3 to 6 voices.
 - `mba`: `read {title, body, source}`, `learn {title, body, note}`, `question {prompt, side_a, side_b}`
-- `blind_spot`: one honest paragraph on what this issue probably missed.
 
 All values are plain text, never HTML. Lengths: about 170 to 230 words per story, up to 280 for the lead. Rich but not padded: the reader liked the depth of the first draft but found it a little long.
 
