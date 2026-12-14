@@ -92,10 +92,6 @@ textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--acce
 button{font:700 15px var(--serif);min-height:44px;padding:0 18px;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
 button.ghost{background:transparent;color:var(--ink)}
 .small{font-size:13.5px;color:var(--soft)}
-.archive{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:4px 28px;padding:0;margin:0;list-style:none}
-.archive li{padding:8px 0;border-bottom:1px solid var(--rule)}
-.archive a{text-decoration:none}
-.archive b{display:block}
 footer{padding:24px 0 40px;text-align:center;font-size:13.5px;color:var(--soft)}
 .loading{padding:60px 0;text-align:center;font-style:italic}
 @media(max-width:860px){.lead,.grid,.mba{grid-template-columns:minmax(0,1fr)}.lead{gap:8px}}
@@ -110,11 +106,6 @@ footer{padding:24px 0 40px;text-align:center;font-size:13.5px;color:var(--soft)}
   <p class="sub">What happened, why it might have happened, and what's genuinely curious about it.</p>
   <nav class="tabs" id="tabs" aria-label="Issues by date"></nav>
   <main id="paper"><p class="loading">Fetching today's paper…</p></main>
-  <section class="band" id="all-issues">
-    <h2>Every issue</h2>
-    <p class="sub">Nothing is ever rewritten. Each day stays exactly as it was published.</p>
-    <ul class="archive" id="archive"></ul>
-  </section>
   <footer>The Daily Newspaper is an automated paper for personal use. Stories are gathered, summarised and written up automatically from the linked sources, so check them before relying on any detail.</footer>
 </div>
 <script>
@@ -208,7 +199,6 @@ function render(e){
 
 function nav(current){
   $('#tabs').innerHTML = index.map(i => `<a href="#${esc(i.date)}"${i.date===current?' aria-current="page"':''}>${esc(short(i.date))}</a>`).join('');
-  $('#archive').innerHTML = index.map(i => `<li><a href="#${esc(i.date)}"><b>${esc(long(i.date))}</b>${esc(i.headline||'')}</a></li>`).join('');
   const cur = $('#tabs [aria-current]'); if(cur) cur.scrollIntoView({block:'nearest', inline:'center'});
 }
 
