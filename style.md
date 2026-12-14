@@ -118,16 +118,15 @@ These patterns make prose read as machine-written. Wikipedia's editors keep a fi
 - **Show competing explanations** whenever the cause isn't certain, which is most of the time with markets.
 - **Steelman both sides.** Each side of a debate is written as its best advocate would put it.
 - **Say what's missing.** If every source is American, or every source is the company itself, say so. This is what the "Blind spot today" box is for.
-- **Disclosure.** When a story is about Anthropic, the company that makes Claude, the story says so in one line.
 - **Dates.** Every story shows when it happened. Older items are marked as older, never passed off as today's news.
 
 ---
 
 ## 7. Section-specific notes
 
-**Front page.** WSJ shape as above. 150 to 300 words per story. Lead story can run to 400.
+**Front page.** WSJ shape as above. About 170 to 230 words per story; the lead can run to 280.
 
-**Markets.** Numbers first, then one line of "why", with competing explanations when the cause is unclear. Never "stocks fell on uncertainty" without saying what the uncertainty is about.
+**Markets.** Plain English, no tables. The reader is in India and not heavily invested in US stocks, so start with India and explain why US moves matter to her. A few numbers, each with its "why". Never "stocks fell on uncertainty" without saying what the uncertainty is about.
 
 **Voices.** Quote the person's actual words, attribute them, and add one line of context: who they are and why their view is worth knowing. Don't paraphrase a hot take into mush.
 
@@ -161,8 +160,7 @@ Our reader thinks out loud. She circles an idea, adds "like" and "etc." while sh
 6. Read three random paragraphs aloud in your head. If any sounds like a press release, rewrite it.
 7. Are sentence lengths varied? Any paragraph of four sentences of the same length gets reworked.
 8. Is anything older than 48 hours marked with its date?
-9. Is the Anthropic disclosure there if needed?
-10. Is the blind spot honest?
+9. Is the blind spot honest?
 
 ---
 

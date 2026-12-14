@@ -10,7 +10,7 @@ The reader is Anshika, who is preparing for a US MBA (HBS, Stanford GSB, Columbi
 2. **Never edit a past issue.** Each issue is a permanent record. Only create today's file.
 3. **Every claim comes from a page you actually opened today.** No facts from memory. If you couldn't open a page, don't use its claims, or say clearly that it's from a single secondary source.
 4. **A missing issue is the worst outcome.** If research is thin, publish a shorter paper and say why in `edition_note`. Never skip a day.
-5. **Disclosure.** Any story involving Anthropic, or Claude, gets a one-line `disclosure`.
+5. **No disclaimers in the paper.** Don't add disclosure or "written by AI" lines to stories, the edition or the email. The site's footer already says it is an automated paper for personal use.
 
 ## Steps
 
@@ -38,20 +38,20 @@ Prefer primary sources (company posts, filings, central-bank releases) plus inde
 ### 4. Write the issue file
 Use `editions/2026-12-14.json` as the template: same fields, same structure. Fields:
 
-- `date`, `issue`, `edition_note` (optional, one line), `disclosure` (one line, always present)
+- `date`, `issue`, `edition_note` (optional, one line)
 - `stories[]`, each with:
   - `id` (s1, s2...), `section`, `headline`, `dek`, `date` (when it happened)
   - `hook`, `happened`, `nut`
   - `why[]` (2 or 3 of `{label, text}`)
-  - `for`, `against`, `who`, `curious`
+  - `for`, `against`, `who`, `curious` (keep `why` to 2 or 3 short items, one or two sentences each)
   - `figure` (optional): `{title, unit: "%" | "$" | "bn" | "", bars: [{label, value}]}`. Only use real numbers from the sources. 2 to 5 bars.
-  - `sources[]` of `{name, url}`, and `disclosure` (optional)
-- `markets`: `{as_of, rows: [{name, value, day, week}], why, sources}`
+  - `sources[]` of `{name, url}`
+- `markets`: `{as_of, items: [{head, text}], sources}`. Plain English, no tables. 3 or 4 items. Lead with India (Nifty, Sensex, rupee, foreign investor flows), then what moved in the US and why it matters to an Indian reader, then oil or anything else big, then what to watch next. Each item is a heading plus two or three sentences.
 - `voices[]`: `{who, role, quote, context, url}`. Quotes must be exact and sourced. If you have to paraphrase, say so in `context`. 3 to 6 voices.
 - `mba`: `read {title, body, source}`, `learn {title, body, note}`, `question {prompt, side_a, side_b}`
 - `blind_spot`: one honest paragraph on what this issue probably missed.
 
-All values are plain text, never HTML. Lengths: 150 to 300 words per story; up to 400 for the lead.
+All values are plain text, never HTML. Lengths: about 170 to 230 words per story, up to 280 for the lead. Rich but not padded: the reader liked the depth of the first draft but found it a little long.
 
 ### 5. Check (be a strict editor, not the writer)
 - Re-open the source for every number, name, date and quote. Fix or cut anything that doesn't match.
@@ -73,7 +73,7 @@ Send one email with Gmail, to Anshika's own address (given in the scheduled task
 - HTML body, simple and readable on a phone, serif font:
   - the date and issue number
   - each story's headline (linked to `SITE#date`) and the dek, plus one sentence from the nut graf
-  - the markets line (`markets.why`)
+  - the markets headings (`markets.items[].head`)
   - the MBA question with its two sides
   - a "Read the full paper" link to the site
 - No attachments.

@@ -78,6 +78,7 @@ th,td{padding:8px 6px;border-bottom:1px solid var(--rule);text-align:right}
 th:first-child,td:first-child{text-align:left}
 th{font-weight:700;border-bottom:1.5px solid var(--ink)}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px}
+.cols.mk{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}.mk .body p{text-align:left}
 .voice blockquote{margin:0 0 8px;font-family:var(--head);font-style:italic;font-size:19px;line-height:1.35}
 .voice p{margin:0;font-size:14.5px}
 .mba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}
@@ -112,7 +113,7 @@ footer{padding:24px 0 40px;text-align:center;font-size:13.5px;color:var(--soft)}
     <p class="sub">Nothing is ever rewritten. Each day stays exactly as it was published.</p>
     <ul class="archive" id="archive"></ul>
   </section>
-  <footer>Researched and written each morning by Claude, following <a href="https://github.com/22anshikakhatri-beep/daily-newspaper/blob/main/style.md">the paper's style guide</a>. Every claim links to its source; check them before relying on any detail.</footer>
+  <footer>The Daily Newspaper is an automated paper for personal use. Stories are gathered, summarised and written up automatically from the linked sources, so check them before relying on any detail.</footer>
 </div>
 <script>
 {
@@ -143,16 +144,15 @@ function story(s, n, isLead){
   const sides = (s.for || s.against) ? `<div class="sides"><div><b>The case for</b>${esc(s.for)}</div><div><b>The case against</b>${esc(s.against)}</div></div>` : '';
   const head = `<p class="kicker">${n}. ${esc(s.section)}</p><h2>${esc(s.headline)}</h2>${s.dek?`<p class="dek">${esc(s.dek)}</p>`:''}<p class="date">${esc(s.date)}</p>`;
   const body = `<div class="body">${s.hook?`<p>${esc(s.hook)}</p>`:''}<p>${esc(s.happened)}</p>${s.nut?`<p class="nut">${esc(s.nut)}</p>`:''}</div>`;
-  const rest = `<div class="body">${why}</div>${sides}<div class="body">${s.who?`<p><span class="lbl">Who it touches.</span> ${esc(s.who)}</p>`:''}</div>${s.curious?`<p class="curious"><span class="lbl">The curious bit.</span> ${esc(s.curious)}</p>`:''}${s.disclosure?`<p class="disc">Disclosure: ${esc(s.disclosure)}</p>`:''}${sources(s.sources)}`;
+  const rest = `<div class="body">${why}</div>${sides}<div class="body">${s.who?`<p><span class="lbl">Who it touches.</span> ${esc(s.who)}</p>`:''}</div>${s.curious?`<p class="curious"><span class="lbl">The curious bit.</span> ${esc(s.curious)}</p>`:''}${sources(s.sources)}`;
   if(isLead) return `<article class="lead" id="${esc(s.id)}"><div>${head}${body}</div><div>${plate(s.figure)}${rest}</div></article>`;
   return `<article id="${esc(s.id)}">${head}${plate(s.figure)}${body}${rest}</article>`;
 }
 
 function markets(m){
   if(!m) return '';
-  return `<section class="band" id="markets"><h2>Markets</h2><p class="sub">${esc(m.as_of)}</p>
-  <div class="scroll"><table><thead><tr><th>Market</th><th>Level</th><th>Day</th><th>Week</th></tr></thead><tbody>${(m.rows||[]).map(r => `<tr><td>${esc(r.name)}</td><td>${esc(r.value)}</td><td>${esc(r.day)}</td><td>${esc(r.week)}</td></tr>`).join('')}</tbody></table></div>
-  <div class="body" style="margin-top:14px"><p>${esc(m.why)}</p></div>${sources(m.sources)}</section>`;
+  const items = (m.items||[]).map(x => `<div><h3>${esc(x.head)}</h3><div class="body"><p>${esc(x.text)}</p></div></div>`).join('');
+  return `<section class="band" id="markets"><h2>Markets, in plain English</h2><p class="sub">${esc(m.as_of)}</p><div class="cols mk">${items}</div>${m.why?`<div class="body" style="margin-top:14px"><p>${esc(m.why)}</p></div>`:''}${sources(m.sources)}</section>`;
 }
 
 function voices(v){
@@ -184,8 +184,7 @@ function render(e){
     (st[0] ? story(st[0], 1, true) : '') +
     `<div class="grid">${st.slice(1).map((s,i) => story(s, i+2, false)).join('')}</div>` +
     markets(e.markets) + voices(e.voices) + mba(e.mba, e.date) +
-    (e.blind_spot ? `<section class="band" id="blind-spot"><h2>Blind spot today</h2><div class="body" style="max-width:760px;margin:12px auto 0"><p>${esc(e.blind_spot)}</p></div></section>` : '') +
-    (e.disclosure ? `<p class="note">${esc(e.disclosure)}</p>` : '');
+    (e.blind_spot ? `<section class="band" id="blind-spot"><h2>Blind spot today</h2><div class="body" style="max-width:760px;margin:12px auto 0"><p>${esc(e.blind_spot)}</p></div></section>` : '');
   const ta = $('#note');
   if(ta){
     const key = 'dn-note-' + e.date;
