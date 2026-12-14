@@ -70,8 +70,6 @@ git push origin main
 ```
 GitHub Pages republishes the site within a couple of minutes. Site: https://22anshikakhatri-beep.github.io/daily-newspaper/#YYYY-MM-DD
 
-Then update the private claude.ai copy of the paper (artifact slug `42cd8c6e-d720-4324-a9bc-50f1f4819995`, https://claude.ai/artifact/9FT1KmBJ29U14tFxA8i6Rz) if the artifact tools are available: get its current version with `get_artifact`, then `publish_files` with that `base_version`, uploading `index.html`, `editions/index.json` and every file in `editions/`. This copy works even while the GitHub repo is private.
-
 ### 7. Email
 Send one email with Gmail, to Anshika's own address (given in the scheduled task's instructions).
 - Subject: `The Daily Newspaper · Mon 15 Dec · <lead headline>`
@@ -79,9 +77,8 @@ Send one email with Gmail, to Anshika's own address (given in the scheduled task
   - the date and issue number
   - each story's headline (linked to `SITE#date`) and the dek, plus one sentence from the nut graf
   - one line of market weather for India and the US, and the money story's title
-  - the names in What's new
   - the MBA question with its two sides
-  - a "Read the full paper" link to the GitHub Pages site, and under it a smaller "or open the private copy" link to the claude.ai artifact
+  - a "Read the full paper" link to the site
 - No attachments.
 
 ### If something fails
