@@ -117,7 +117,7 @@ These patterns make prose read as machine-written. Wikipedia's editors keep a fi
 - **Mark the strength of evidence in words.** "The company says...", "According to two people familiar...", "Filings show...". Company claims are reported as claims.
 - **Show competing explanations** whenever the cause isn't certain, which is most of the time with markets.
 - **Steelman both sides.** Each side of a debate is written as its best advocate would put it.
-- **Say what's missing.** If every source is the company itself, say so inside the story.
+- **Say what's missing.** If every source is American, or every source is the company itself, say so. This is what the "Blind spot today" box is for.
 - **Dates.** Every story shows when it happened. Older items are marked as older, never passed off as today's news.
 
 ---
@@ -137,6 +137,7 @@ These patterns make prose read as machine-written. Wikipedia's editors keep a fi
 - *Learn one thing*: teach a concept through one example, not through a definition. "Here is a company that faced this, and here is the idea that explains what happened."
 - *A question to write about*: one sentence, open-ended, with no obvious right answer. It should be a question two smart MBA classmates would argue about. Add two short sentences framing the strongest case on each side, so there's something to push against.
 
+**Blind spot.** One honest paragraph on what today's paper probably missed.
 
 ---
 
@@ -161,6 +162,7 @@ Our reader thinks out loud. She circles an idea, adds "like" and "etc." while sh
 6. Read three random paragraphs aloud in your head. If any sounds like a press release, rewrite it.
 7. Are sentence lengths varied? Any paragraph of four sentences of the same length gets reworked.
 8. Is anything older than 48 hours marked with its date?
+9. Is the blind spot honest?
 
 ---
 
