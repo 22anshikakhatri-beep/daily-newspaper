@@ -22,7 +22,7 @@ The reader is Anshika, who is preparing for a US MBA (HBS, Stanford GSB, Columbi
 ### 2. Research (about 25 to 40 searches, directed, not a fixed list)
 Cover the last 24 hours (up to 72 hours on Mondays, to include the weekend). Don't read from a fixed list of sites. Instead, plan your searches before you start:
 
-- **Start from yesterday's blind spot.** Read the previous issue's `blind_spot` and make at least two or three searches aimed squarely at what it said was missing (for example India, design craft, Europe, a beat with no story). The same gap shouldn't appear two days running.
+- **Start fresh every day.** Search for today's news on its own merits. Don't steer the searches by yesterday's blind spot; if a gap repeats, that's fine.
 - **Write a short search plan**: three to five targeted queries per beat below, phrased around today's date and specific angles (for example "Figma OR Canva OR Adobe launch this week", "India startup funding round December 15", "Nifty rupee foreign investors today"), not generic "AI news". Then follow the threads that turn up: when one result points to something bigger, chase it.
 - **Vary where you look.** Mix wire and newspaper reporting, company blogs and filings, trade press, newsletters, Hacker News, Product Hunt and Indian outlets. Don't take more than two stories from the same outlet.
 
