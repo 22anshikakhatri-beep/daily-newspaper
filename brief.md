@@ -25,14 +25,15 @@ Cover the last 24 hours (up to 72 hours on Mondays, to include the weekend). Sea
 - **Tech**: big tech companies, platforms, regulation
 - **Product and design**: Figma, Adobe, Canva, design tools, notable launches, product strategy, design leadership
 - **VC and startups**: big rounds, funds, IPOs, M&A, India startup news
-- **Markets**: US indices, Nvidia and the big tech stocks, rates, oil, the rupee, the Nifty, crypto. Use the latest close.
+- **Markets**: the latest close for India (Nifty, Sensex, rupee, foreign investor flows), the US (S&P 500, Nasdaq), and any other market that moved a lot (Taiwan, Japan, Korea, Singapore, Europe, Hong Kong), plus oil. Look for the one move worth explaining.
+- **What's new**: new AI models, tools, frameworks, design tools and skills launched or trending in the last few days (Product Hunt, Hacker News, Hugging Face, company blogs, newsletters).
 - **Voices**: for a sample of the people in `voices.md`, search for what they said publicly in the last day or two (posts quoted in news, newsletters, podcasts, interviews, blogs). Don't log in to X or scrape it.
 - **MBA desk**: something that HBS, GSB or Columbia students would be discussing this week: a strategy story, a case-like decision, a finance concept in the news.
 
 Prefer primary sources (company posts, filings, central-bank releases) plus independent reporting. Open the pages, don't rely on search snippets. Aim for at least two sources per story from different outlets.
 
 ### 3. Choose
-- **6 to 8 front-page stories.** Balance the beats; no more than three on AI alone. Lead with the story that matters most to the reader, not the loudest.
+- **The number of front-page stories adapts to the day: 2 to 7.** A story earns its place only if it's genuinely worth the reader's time. A quiet day gets two or three stories with a bit more depth; never pad. Balance the beats, with no more than three on AI alone. Lead with the story that matters most to the reader, not the loudest.
 - Each story needs enough evidence for competing explanations and both sides. If it doesn't have them, it's a brief, not a story: leave it out.
 
 ### 4. Write the issue file
@@ -46,7 +47,9 @@ Use `editions/2026-12-14.json` as the template: same fields, same structure. Fie
   - `for`, `against`, `who`, `curious` (keep `why` to 2 or 3 short items, one or two sentences each)
   - `figure` (optional): `{title, unit: "%" | "$" | "bn" | "", bars: [{label, value}]}`. Only use real numbers from the sources. 2 to 5 bars.
   - `sources[]` of `{name, url}`
-- `markets`: `{as_of, items: [{head, text}], sources}`. Plain English, no tables. 3 or 4 items. Lead with India (Nifty, Sensex, rupee, foreign investor flows), then what moved in the US and why it matters to an Indian reader, then oil or anything else big, then what to watch next. Each item is a heading plus two or three sentences.
+- `weather`: `{as_of, scale, rows: [{place, move, verdict}], sources}`. One row each for India and the US, plus any other market that moved notably (Taiwan, Japan, Korea, Singapore, Europe...). `move` always gives a percentage, never points alone. `verdict` is a plain judgement ("A quiet day", "A big drop") plus a few words on why. `scale` is one line reminding the reader what counts as a big move.
+- `money_story`: `{title, body, takeaway, term: {word, meaning}, sources}`. One market or company move explained from scratch for someone without a finance background: what moved, why investors cared, and what it says about the business or economy. The reader is heading for an MBA, so teach the reasoning, not just the number. Pick something different from the front page. `term` explains one finance term with a worked example from today's news (for example basis point, valuation, P/E ratio, bond yield, market cap, IPO lock-up). Don't repeat a term used in an earlier issue.
+- `whats_new[]`: 2 to 4 of `{name, maker, what, why, verdict, try, sources}`. New tools, models, frameworks or skills launched or trending in the last few days. `what` is plain English; `why` says why people are talking about it; `verdict` says honestly whether it's hype or real; `try` says whether and how the reader could try it. Favour things relevant to product, design and AI work. Skip anything already covered on the front page.
 - `voices[]`: `{who, role, quote, context, url}`. Quotes must be exact and sourced. If you have to paraphrase, say so in `context`. 3 to 6 voices.
 - `mba`: `read {title, body, source}`, `learn {title, body, note}`, `question {prompt, side_a, side_b}`
 - `blind_spot`: one honest paragraph on what this issue probably missed.
@@ -73,7 +76,7 @@ Send one email with Gmail, to Anshika's own address (given in the scheduled task
 - HTML body, simple and readable on a phone, serif font:
   - the date and issue number
   - each story's headline (linked to `SITE#date`) and the dek, plus one sentence from the nut graf
-  - the markets headings (`markets.items[].head`)
+  - one line of market weather for India and the US, and the money story's title
   - the MBA question with its two sides
   - a "Read the full paper" link to the site
 - No attachments.

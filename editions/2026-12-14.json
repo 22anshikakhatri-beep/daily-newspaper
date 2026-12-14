@@ -296,41 +296,6 @@
       "who": "Founders: infrastructure and fintech with real revenue are where the cheques are landing right now."
     }
   ],
-  "markets": {
-    "as_of": "The week to Friday 11 December",
-    "items": [
-      {
-        "head": "India held up better than the US",
-        "text": "The Nifty closed Friday at 25,922, up about 200 points, and the Sensex rose 765, as cheaper oil helped. Foreign investors were still selling (about ₹444 crore on Friday, after ₹10,230 crore on Monday) while Indian funds bought. The rupee is near 92.8 to the dollar."
-      },
-      {
-        "head": "US stocks had a bad week",
-        "text": "The S&P 500 fell 3.2% over the week, mostly on Thursday, after the Fed hike and worries about who pays for AI data centres. Why it matters to you: US tech moods spill into Indian IT stocks, and Infosys was among the Nifty's biggest losers on Thursday."
-      },
-      {
-        "head": "Oil fell sharply, which is good news for India",
-        "text": "Brent crude dropped 7.5% to about $85 a barrel as the US House voted to curb the Iran war and tanker traffic picked up. India imports most of its oil, so cheaper crude eases inflation and helps the rupee."
-      },
-      {
-        "head": "What to watch this week",
-        "text": "The European Central Bank decides on rates on Thursday 17 December, and investors will watch whether AI stocks stabilise."
-      }
-    ],
-    "sources": [
-      {
-        "name": "AIR News on Nifty and fund flows",
-        "url": "https://www.airnews.in/articles/7a368f59db-fiis-sell-444-crore-diis-absorb-1-272-crore-as-nifty-reclaims-25-922"
-      },
-      {
-        "name": "Business Standard, 11 Dec",
-        "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
-      },
-      {
-        "name": "Eurasia Business News, US close",
-        "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/"
-      }
-    ]
-  },
   "voices": [
     {
       "who": "Elon Musk",
@@ -374,5 +339,118 @@
       "side_b": "It blurs real demand, and that revenue can vanish exactly when credit tightens."
     }
   },
-  "blind_spot": "Mostly American and markets sources this time, with little from India beyond the markets note and one funding round. Design coverage is one company's share price rather than the craft. The G20 summit in Miami, where leaders pressed AI firms on cyber-attacks, deserved a story."
+  "blind_spot": "Mostly American and markets sources this time, with little from India beyond the markets note and one funding round. Design coverage is one company's share price rather than the craft. The G20 summit in Miami, where leaders pressed AI firms on cyber-attacks, deserved a story.",
+  "weather": {
+    "as_of": "Friday 11 December, and the week before it",
+    "scale": "For scale: on most days a big market index moves less than 1%. A 2% day is big, and 5% or more is rare.",
+    "rows": [
+      {
+        "place": "India",
+        "move": "Nifty 25,922, up 0.8% on Friday",
+        "verdict": "A good day. Cheaper oil helped, though foreign investors kept selling."
+      },
+      {
+        "place": "US",
+        "move": "S&P 500 down 3.2% for the week, including 2.9% on Thursday",
+        "verdict": "A bad week. The Fed hike and AI-financing worries hit together."
+      },
+      {
+        "place": "Taiwan",
+        "move": "Main index down more than 10% for the week",
+        "verdict": "A very big drop. See the money story."
+      },
+      {
+        "place": "South Korea",
+        "move": "Kospi down about 4.5% on Thursday",
+        "verdict": "A big one-day drop, led by chipmakers."
+      },
+      {
+        "place": "Japan",
+        "move": "Nikkei down about 3.5% on Thursday",
+        "verdict": "A big day down."
+      },
+      {
+        "place": "Europe",
+        "move": "STOXX 600 down about 2% for the week",
+        "verdict": "A soft week, milder than Asia or the US."
+      }
+    ],
+    "sources": [
+      {
+        "name": "AIR News on Nifty and fund flows",
+        "url": "https://www.airnews.in/articles/7a368f59db-fiis-sell-444-crore-diis-absorb-1-272-crore-as-nifty-reclaims-25-922"
+      },
+      {
+        "name": "Business Standard, 11 Dec",
+        "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+      },
+      {
+        "name": "Eurasia Business News, US close",
+        "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/"
+      }
+    ]
+  },
+  "money_story": {
+    "title": "Why Taiwan's stock market fell three times as hard as America's",
+    "body": "In the week to 11 December, America's S&P 500 fell 3.2%. Taiwan's main index fell more than 10%. Same news, very different damage. The reason is what's inside each index. A stock index is an average of companies weighted by their size, so a few giants can dominate it. Taiwan's market is dominated by chipmakers, above all TSMC, which manufactures the advanced chips that Nvidia, Apple and AMD design. TSMC alone fell about 5% on Thursday. So when investors started worrying that the money for AI data centres might dry up (the lead story), they sold the companies that would build those chips, and Taiwan's whole index went with them. The S&P 500 holds 500 companies across banks, shops, oil, healthcare and tech, so a scare in one industry is diluted.",
+    "takeaway": "A country's stock market is not its economy. Before reading anything into a market's move, ask what it's made of. Taiwan's index is close to a bet on AI chips, and India's Nifty leans more on banks, IT services and energy, which may be part of why it held up better this week.",
+    "term": {
+      "word": "Index point",
+      "meaning": "One unit of an index's level, not a percentage. The Nifty rose 202 points on Friday, from about 25,720 to 25,922. That's 202 ÷ 25,720 = 0.8%. The same 202 points would be a 10% move for an index sitting at 2,000. That's why the paper gives percentages."
+    },
+    "sources": [
+      {
+        "name": "Eurasia Business News, 11 Dec",
+        "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/"
+      },
+      {
+        "name": "Vista Partners weekly summary",
+        "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
+      }
+    ]
+  },
+  "whats_new": [
+    {
+      "name": "GPT-6.3 Astra",
+      "maker": "OpenAI, 11 Dec",
+      "what": "OpenAI's new top model for hard work like coding, data analysis, finance and law. It's about 25% faster than the last version at the same price, can now understand audio and video, and has a 'persistent mode' that lets it keep working on one problem for up to 24 hours.",
+      "why": "The 24-hour mode is the interesting part: it moves AI from answering questions toward working on a task all day, like a colleague.",
+      "verdict": "Real, but the benchmark numbers are OpenAI's own.",
+      "try": "If you have paid ChatGPT, give it a messy spreadsheet or a long document and ask for analysis.",
+      "sources": [
+        {
+          "name": "CampusX weekly roundup",
+          "url": "https://campusxblogs.substack.com/p/top-ai-news-of-the-week-41-december"
+        }
+      ]
+    },
+    {
+      "name": "Gemini 'minis'",
+      "maker": "Google, 9 Dec",
+      "what": "Small AI agents you create by describing a routine task in plain language, like compiling a weekly sales report or onboarding a customer. A personal mini works only with what you allow; a team mini is shared and gets its own Workspace account. Sensitive actions need human approval.",
+      "why": "It's Google's bet that most office AI will be lots of small, boring helpers rather than one genius assistant. Worth watching as a product-design pattern.",
+      "verdict": "Promising, but still a preview rolling out over the coming weeks.",
+      "try": "Not yet for most people. Note the idea: which of your weekly tasks would you hand to a mini?",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/google-gemini-agent-minis-workspace-ai-coworkers"
+        }
+      ]
+    },
+    {
+      "name": "Nano Banana 3",
+      "maker": "Google, 8 Dec",
+      "what": "Google's newest image model. It can edit one selected object in a picture, split a flat image into separate layers, and make transparent backgrounds, then upscale to 8K.",
+      "why": "Splitting an image into layers is a designer's workflow, not a toy. This is AI image tools moving into territory owned by Photoshop and Figma.",
+      "verdict": "Real and free to try. No benchmarks published.",
+      "try": "Free in the Gemini app. Try turning a flat poster into layers and see how clean the result is.",
+      "sources": [
+        {
+          "name": "CampusX weekly roundup",
+          "url": "https://campusxblogs.substack.com/p/top-ai-news-of-the-week-41-december"
+        }
+      ]
+    }
+  ]
 }

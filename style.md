@@ -126,7 +126,9 @@ These patterns make prose read as machine-written. Wikipedia's editors keep a fi
 
 **Front page.** WSJ shape as above. About 170 to 230 words per story; the lead can run to 280.
 
-**Markets.** Plain English, no tables. The reader is in India and not heavily invested in US stocks, so start with India and explain why US moves matter to her. A few numbers, each with its "why". Never "stocks fell on uncertainty" without saying what the uncertainty is about.
+**The money story and market weather.** The reader has no finance background and is heading for an MBA. Explain from scratch, with no unexplained jargon. Always give percentages, never index points alone, and say whether a move is big or normal. Start with India, then the US, then any other market that moved a lot. Teach the reasoning (why investors cared), not just the number.
+
+**What's new.** Plain English: what it is, who made it, why people care, hype or real, and whether to try it. Be honest when something is a preview or the claims are the company's own.
 
 **Voices.** Quote the person's actual words, attribute them, and add one line of context: who they are and why their view is worth knowing. Don't paraphrase a hot take into mush.
 

@@ -78,6 +78,8 @@ th,td{padding:8px 6px;border-bottom:1px solid var(--rule);text-align:right}
 th:first-child,td:first-child{text-align:left}
 th{font-weight:700;border-bottom:1.5px solid var(--ink)}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px}
+.money{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:36px}.big{font-size:clamp(22px,2.6vw,28px)}.term{border:1.5px solid var(--ink);padding:12px 14px;margin:4px 0 12px;font-size:15.5px}.term b{display:block;font-family:var(--head);font-style:italic}.wx ul{list-style:none;padding:0;margin:0 0 10px}.wx li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:2px 10px;padding:8px 0;border-bottom:1px solid var(--rule);font-size:15px}.wx li em{grid-column:2;color:var(--soft);font-size:14px}.new .body p{text-align:left}
+@media(max-width:860px){.money{grid-template-columns:minmax(0,1fr)}}
 .cols.mk{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}.mk .body p{text-align:left}
 .voice blockquote{margin:0 0 8px;font-family:var(--head);font-style:italic;font-size:19px;line-height:1.35}
 .voice p{margin:0;font-size:14.5px}
@@ -149,10 +151,17 @@ function story(s, n, isLead){
   return `<article id="${esc(s.id)}">${head}${plate(s.figure)}${body}${rest}</article>`;
 }
 
-function markets(m){
-  if(!m) return '';
-  const items = (m.items||[]).map(x => `<div><h3>${esc(x.head)}</h3><div class="body"><p>${esc(x.text)}</p></div></div>`).join('');
-  return `<section class="band" id="markets"><h2>Markets, in plain English</h2><p class="sub">${esc(m.as_of)}</p><div class="cols mk">${items}</div>${m.why?`<div class="body" style="margin-top:14px"><p>${esc(m.why)}</p></div>`:''}${sources(m.sources)}</section>`;
+function money(e){
+  const w = e.weather, m = e.money_story;
+  if(!w && !m) return '';
+  const wx = w ? `<div class="wx"><p class="kicker">Market weather · ${esc(w.as_of)}</p><ul>${(w.rows||[]).map(r => `<li><b>${esc(r.place)}</b><span>${esc(r.move)}</span><em>${esc(r.verdict)}</em></li>`).join('')}</ul>${w.scale?`<p class="small">${esc(w.scale)}</p>`:''}${sources(w.sources)}</div>` : '';
+  const ms = m ? `<div class="ms"><h3 class="big">${esc(m.title)}</h3><div class="body"><p>${esc(m.body)}</p>${m.takeaway?`<p class="nut">${esc(m.takeaway)}</p>`:''}</div>${m.term?`<div class="term"><b>Today's term: ${esc(m.term.word)}</b>${esc(m.term.meaning)}</div>`:''}${sources(m.sources)}</div>` : '';
+  return `<section class="band" id="money"><h2>The money story</h2><p class="sub">Why money moved, explained from scratch</p><div class="money">${ms}${wx}</div></section>`;
+}
+
+function whatsNew(list){
+  if(!list || !list.length) return '';
+  return `<section class="band" id="whats-new"><h2>What's new</h2><p class="sub">Tools, models and skills people are talking about</p><div class="cols new">${list.map(x => `<div><h3>${esc(x.name)}</h3><p class="small">${esc(x.maker)}</p><div class="body"><p>${esc(x.what)}</p><p><span class="lbl">Why people care.</span> ${esc(x.why)}</p><p><span class="lbl">Hype or real?</span> ${esc(x.verdict)}</p>${x.try?`<p><span class="lbl">Try it?</span> ${esc(x.try)}</p>`:''}</div>${sources(x.sources)}</div>`).join('')}</div></section>`;
 }
 
 function voices(v){
@@ -183,7 +192,7 @@ function render(e){
     `${e.edition_note?`<p class="note">${esc(e.edition_note)}</p>`:''}` +
     (st[0] ? story(st[0], 1, true) : '') +
     `<div class="grid">${st.slice(1).map((s,i) => story(s, i+2, false)).join('')}</div>` +
-    markets(e.markets) + voices(e.voices) + mba(e.mba, e.date) +
+    money(e) + whatsNew(e.whats_new) + voices(e.voices) + mba(e.mba, e.date) +
     (e.blind_spot ? `<section class="band" id="blind-spot"><h2>Blind spot today</h2><div class="body" style="max-width:760px;margin:12px auto 0"><p>${esc(e.blind_spot)}</p></div></section>` : '');
   const ta = $('#note');
   if(ta){
