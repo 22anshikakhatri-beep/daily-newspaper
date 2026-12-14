@@ -19,8 +19,14 @@ The reader is Anshika, who is preparing for a US MBA (HBS, Stanford GSB, Columbi
 - Read `style.md`, `voices.md` and the most recent issue in `editions/` (so you don't repeat yesterday's stories unless there's real news, and so you can say "following Tuesday's story...").
 - `issue` = the previous issue's number + 1.
 
-### 2. Research (about 25 to 40 searches)
-Cover the last 24 hours (up to 72 hours on Mondays, to include the weekend). Search across:
+### 2. Research (about 25 to 40 searches, directed, not a fixed list)
+Cover the last 24 hours (up to 72 hours on Mondays, to include the weekend). Don't read from a fixed list of sites. Instead, plan your searches before you start:
+
+- **Start from yesterday's blind spot.** Read the previous issue's `blind_spot` and make at least two or three searches aimed squarely at what it said was missing (for example India, design craft, Europe, a beat with no story). The same gap shouldn't appear two days running.
+- **Write a short search plan**: three to five targeted queries per beat below, phrased around today's date and specific angles (for example "Figma OR Canva OR Adobe launch this week", "India startup funding round December 15", "Nifty rupee foreign investors today"), not generic "AI news". Then follow the threads that turn up: when one result points to something bigger, chase it.
+- **Vary where you look.** Mix wire and newspaper reporting, company blogs and filings, trade press, newsletters, Hacker News, Product Hunt and Indian outlets. Don't take more than two stories from the same outlet.
+
+Beats:
 - **AI**: model launches, lab news, research, policy, safety, chips and infrastructure
 - **Tech**: big tech companies, platforms, regulation
 - **Product and design**: Figma, Adobe, Canva, design tools, notable launches, product strategy, design leadership
