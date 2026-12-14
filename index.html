@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Newspaper</title>
+<meta name="description" content="A one-page daily newspaper on AI, tech, product design, venture capital and markets, with both sides of every story and an MBA desk. Every past issue is kept.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Playfair+Display:ital,wght@0,700;1,700;1,800&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f1efe9;--ink:#141414;--soft:#4a4a46;--rule:#9c9a94;--plate:#d9d7d1;--accent:#8a1c1c;
+  --serif:"Libre Caslon Text",Georgia,"Times New Roman",serif;
+  --head:"Playfair Display",Georgia,serif;
+  --mast:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;color:var(--ink);font:16px/1.6 var(--serif);overflow-x:clip;
+  background-color:var(--paper);
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+/* masthead */
+.top{display:flex;justify-content:space-between;gap:12px;border-top:1.5px solid var(--rule);border-bottom:1.5px solid var(--rule);margin-top:28px;padding:7px 0;font-size:14px;letter-spacing:.02em;text-transform:uppercase}
+.mast{font-family:var(--mast);font-weight:500;font-size:clamp(42px,10.5vw,124px);line-height:1;text-align:center;margin:14px 0 10px;letter-spacing:-.01em;text-transform:uppercase}
+.mast a{text-decoration:none}
+.sub{text-align:center;font-style:italic;color:var(--soft);font-size:15px;margin:0 0 12px}
+.tabs{display:flex;gap:4px;overflow-x:auto;border-top:1.5px solid var(--rule);border-bottom:4px double var(--rule);padding:6px 0;scrollbar-width:thin}
+.tabs a{flex:none;text-decoration:none;padding:9px 12px;font-size:14px;border:1px solid transparent;white-space:nowrap}
+.tabs a[aria-current]{border-color:var(--ink);font-weight:700}
+.tabs a:hover{border-color:var(--rule)}
+.note{font-size:13.5px;color:var(--soft);font-style:italic;margin:12px 0 0;text-align:center}
+/* stories */
+.lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;padding:26px 0;border-bottom:1.5px solid var(--rule)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:36px}
+.grid>article{padding:26px 0;border-bottom:1.5px solid var(--rule)}
+.grid>article:nth-child(odd){position:relative}
+@media(min-width:861px){.grid>article:nth-child(odd)::after{content:"";position:absolute;top:26px;bottom:26px;right:-18px;border-right:1px solid var(--rule)}}
+.kicker{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin:0 0 6px}
+h2{font-family:var(--head);font-style:italic;font-weight:800;font-size:clamp(24px,3.2vw,34px);line-height:1.12;margin:0 0 10px}
+.lead h2{font-size:clamp(28px,4.2vw,46px);line-height:1.06}
+h3{font-family:var(--head);font-style:italic;font-weight:700;font-size:20px;line-height:1.2;margin:0 0 8px}
+.dek{font-size:18px;line-height:1.45;color:var(--soft);margin:0 0 10px}
+.date{font-weight:700;font-size:13.5px;margin:0 0 14px}
+.body p{text-align:justify;hyphens:auto;-webkit-hyphens:auto;margin:0 0 .8em}
+.nut{font-weight:700}
+.lbl{font-family:var(--head);font-style:italic;font-weight:700}
+.why{margin:0 0 .9em;padding:0;list-style:none}
+.why li{text-align:justify;hyphens:auto;margin:0 0 .5em;padding-left:14px;border-left:2px solid var(--ink)}
+.sides{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin:4px 0 14px}
+.sides div{padding:10px 12px 10px 0;font-size:15px}
+.sides div+div{padding:10px 0 10px 12px;border-left:1px solid var(--rule)}
+.sides b{display:block;font-family:var(--head);font-style:italic;font-size:16px}
+.curious{background:rgba(0,0,0,.045);padding:12px 14px;margin:0 0 12px;font-size:15.5px}
+.disc{font-size:13.5px;font-style:italic;color:var(--soft)}
+.src{font-size:13.5px;color:var(--soft);margin:6px 0 0}
+.src a{margin-right:10px}
+/* figure plate */
+.plate{background:var(--plate);padding:18px 18px 14px;margin:0 0 16px}
+.plate .t{font-size:13px;text-transform:uppercase;letter-spacing:.05em;margin:0 0 10px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4.2em;align-items:center;gap:10px;margin:7px 0;font-size:14px}
+.bar .track{height:22px;position:relative}
+.bar .fill{position:absolute;top:0;bottom:0;background:var(--ink)}
+.bar .fill.neg{background:var(--accent)}
+.bar .zero{position:absolute;top:-4px;bottom:-4px;border-left:1px dashed var(--soft)}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums}
+.lead .plate{padding:26px}
+/* sections */
+.band{padding:28px 0;border-bottom:1.5px solid var(--rule)}
+.band>h2{font-size:clamp(26px,3.6vw,38px);text-align:center;margin-bottom:4px}
+.band>.sub{margin-bottom:20px}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 6px;border-bottom:1px solid var(--rule);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:700;border-bottom:1.5px solid var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px}
+.voice blockquote{margin:0 0 8px;font-family:var(--head);font-style:italic;font-size:19px;line-height:1.35}
+.voice p{margin:0;font-size:14.5px}
+.mba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}
+.mba .q{grid-column:1/-1;border:1.5px solid var(--ink);padding:22px}
+.q .prompt{font-family:var(--head);font-style:italic;font-weight:800;font-size:clamp(22px,3vw,30px);line-height:1.2;margin:0 0 12px}
+textarea{width:100%;min-height:150px;font:16px/1.55 var(--serif);padding:12px;border:1px solid var(--ink);background:rgba(255,255,255,.55);color:var(--ink);resize:vertical}
+textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+button{font:700 15px var(--serif);min-height:44px;padding:0 18px;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
+button.ghost{background:transparent;color:var(--ink)}
+.small{font-size:13.5px;color:var(--soft)}
+.archive{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:4px 28px;padding:0;margin:0;list-style:none}
+.archive li{padding:8px 0;border-bottom:1px solid var(--rule)}
+.archive a{text-decoration:none}
+.archive b{display:block}
+footer{padding:24px 0 40px;text-align:center;font-size:13.5px;color:var(--soft)}
+.loading{padding:60px 0;text-align:center;font-style:italic}
+@media(max-width:860px){.lead,.grid,.mba{grid-template-columns:minmax(0,1fr)}.lead{gap:8px}}
+@media(max-width:520px){.sides{grid-template-columns:minmax(0,1fr)}.sides div+div{border-left:0;border-top:1px solid var(--rule);padding:10px 0}.top{font-size:12px}.bar{grid-template-columns:6.5em minmax(0,1fr) 3.6em}}
+@media print{.tabs,.row,textarea,footer{display:none}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span id="issue">The Daily Newspaper</span><span>AI · Tech · Design · VC · Markets</span></div>
+  <h1 class="mast"><a href="#">The Daily Newspaper</a></h1>
+  <p class="sub">What happened, why it might have happened, and what's genuinely curious about it.</p>
+  <nav class="tabs" id="tabs" aria-label="Issues by date"></nav>
+  <main id="paper"><p class="loading">Fetching today's paper…</p></main>
+  <section class="band" id="all-issues">
+    <h2>Every issue</h2>
+    <p class="sub">Nothing is ever rewritten. Each day stays exactly as it was published.</p>
+    <ul class="archive" id="archive"></ul>
+  </section>
+  <footer>Researched and written each morning by Claude, following <a href="https://github.com/22anshikakhatri-beep/daily-newspaper/blob/main/style.md">the paper's style guide</a>. Every claim links to its source; check them before relying on any detail.</footer>
+</div>
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https?:\/\//i.test(String(u||'')) ? esc(u) : '#';
+const fmt = (d, opts) => new Date(d + 'T12:00:00').toLocaleDateString('en-GB', opts);
+const long = d => fmt(d, {weekday:'long', day:'numeric', month:'long', year:'numeric'});
+const short = d => fmt(d, {weekday:'short', day:'numeric', month:'short'});
+let index = [];
+
+const sources = list => (list||[]).length ? `<p class="src">Sources: ${list.map(s => `<a href="${safeUrl(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</p>` : '';
+
+function plate(f){
+  if(!f || !f.bars || !f.bars.length) return '';
+  const vals = f.bars.map(b => +b.value);
+  const max = Math.max(0, ...vals), min = Math.min(0, ...vals), span = (max - min) || 1;
+  const zero = (-min / span) * 100;
+  const show = v => (f.unit === '%' ? (v > 0 ? '+' : '') + v + '%' : f.unit === '$' ? (v < 0 ? '-$' + Math.abs(v) : '$' + v) : f.unit === 'bn' ? '$' + v + 'bn' : v);
+  return `<figure class="plate" aria-label="${esc(f.title)}"><p class="t">${esc(f.title)}</p>${f.bars.map(b => {
+    const v = +b.value, w = Math.abs(v) / span * 100, left = v < 0 ? zero - w : zero;
+    return `<div class="bar"><span>${esc(b.label)}</span><span class="track"><span class="zero" style="left:${zero}%"></span><span class="fill${v<0?' neg':''}" style="left:${left}%;width:${w}%"></span></span><span class="v">${esc(show(v))}</span></div>`;
+  }).join('')}</figure>`;
+}
+
+function story(s, n, isLead){
+  const why = (s.why||[]).length ? `<p><span class="lbl">Why it may have happened.</span></p><ul class="why">${s.why.map(w => `<li><b>${esc(w.label)}.</b> ${esc(w.text)}</li>`).join('')}</ul>` : '';
+  const sides = (s.for || s.against) ? `<div class="sides"><div><b>The case for</b>${esc(s.for)}</div><div><b>The case against</b>${esc(s.against)}</div></div>` : '';
+  const head = `<p class="kicker">${n}. ${esc(s.section)}</p><h2>${esc(s.headline)}</h2>${s.dek?`<p class="dek">${esc(s.dek)}</p>`:''}<p class="date">${esc(s.date)}</p>`;
+  const body = `<div class="body">${s.hook?`<p>${esc(s.hook)}</p>`:''}<p>${esc(s.happened)}</p>${s.nut?`<p class="nut">${esc(s.nut)}</p>`:''}</div>`;
+  const rest = `<div class="body">${why}</div>${sides}<div class="body">${s.who?`<p><span class="lbl">Who it touches.</span> ${esc(s.who)}</p>`:''}</div>${s.curious?`<p class="curious"><span class="lbl">The curious bit.</span> ${esc(s.curious)}</p>`:''}${s.disclosure?`<p class="disc">Disclosure: ${esc(s.disclosure)}</p>`:''}${sources(s.sources)}`;
+  if(isLead) return `<article class="lead" id="${esc(s.id)}"><div>${head}${body}</div><div>${plate(s.figure)}${rest}</div></article>`;
+  return `<article id="${esc(s.id)}">${head}${plate(s.figure)}${body}${rest}</article>`;
+}
+
+function markets(m){
+  if(!m) return '';
+  return `<section class="band" id="markets"><h2>Markets</h2><p class="sub">${esc(m.as_of)}</p>
+  <div class="scroll"><table><thead><tr><th>Market</th><th>Level</th><th>Day</th><th>Week</th></tr></thead><tbody>${(m.rows||[]).map(r => `<tr><td>${esc(r.name)}</td><td>${esc(r.value)}</td><td>${esc(r.day)}</td><td>${esc(r.week)}</td></tr>`).join('')}</tbody></table></div>
+  <div class="body" style="margin-top:14px"><p>${esc(m.why)}</p></div>${sources(m.sources)}</section>`;
+}
+
+function voices(v){
+  if(!v || !v.length) return '';
+  return `<section class="band" id="voices"><h2>Voices</h2><p class="sub">What people worth following said this week</p><div class="cols">${v.map(x => `<div class="voice"><blockquote>“${esc(x.quote)}”</blockquote><p><b>${esc(x.who)}</b>, ${esc(x.role)}</p><p class="small">${esc(x.context)} <a href="${safeUrl(x.url)}" target="_blank" rel="noopener">Source</a></p></div>`).join('')}</div></section>`;
+}
+
+function mba(m, date){
+  if(!m) return '';
+  const r = m.read, l = m.learn, q = m.question;
+  return `<section class="band" id="mba-desk"><h2>The MBA desk</h2><p class="sub">One case to read, one idea to learn, one question to answer</p>
+  <div class="mba">
+   ${r?`<div><p class="kicker">The read</p><h3>${esc(r.title)}</h3><div class="body"><p>${esc(r.body)}</p></div>${r.source?sources([r.source]):''}</div>`:''}
+   ${l?`<div><p class="kicker">Learn one thing</p><h3>${esc(l.title)}</h3><div class="body"><p>${esc(l.body)}</p></div>${l.note?`<p class="small">${esc(l.note)}</p>`:''}</div>`:''}
+   ${q?`<div class="q"><p class="kicker">A question to write about</p><p class="prompt">${esc(q.prompt)}</p>
+     <div class="sides"><div><b>One side</b>${esc(q.side_a)}</div><div><b>The other</b>${esc(q.side_b)}</div></div>
+     <label for="note" class="small">Your take, ready for a Substack note. It's kept in this browser only, so copy it somewhere safe.</label>
+     <textarea id="note" placeholder="What do you think, and why?"></textarea>
+     <div class="row"><button id="copy" type="button">Copy note</button><span class="small" id="msg" role="status"></span></div></div>`:''}
+  </div></section>`;
+}
+
+function render(e){
+  $('#issue').textContent = `Issue ${e.issue} · ${long(e.date)}`;
+  document.title = `The Daily Newspaper · ${short(e.date)}`;
+  const st = e.stories || [];
+  $('#paper').innerHTML =
+    `${e.edition_note?`<p class="note">${esc(e.edition_note)}</p>`:''}` +
+    (st[0] ? story(st[0], 1, true) : '') +
+    `<div class="grid">${st.slice(1).map((s,i) => story(s, i+2, false)).join('')}</div>` +
+    markets(e.markets) + voices(e.voices) + mba(e.mba, e.date) +
+    (e.blind_spot ? `<section class="band" id="blind-spot"><h2>Blind spot today</h2><div class="body" style="max-width:760px;margin:12px auto 0"><p>${esc(e.blind_spot)}</p></div></section>` : '') +
+    (e.disclosure ? `<p class="note">${esc(e.disclosure)}</p>` : '');
+  const ta = $('#note');
+  if(ta){
+    const key = 'dn-note-' + e.date;
+    try { ta.value = localStorage.getItem(key) || ''; } catch(_){}
+    ta.addEventListener('input', () => { try { localStorage.setItem(key, ta.value); } catch(_){} });
+    $('#copy').addEventListener('click', async () => {
+      const text = `${e.mba.question.prompt}\n\n${ta.value}`;
+      try { await navigator.clipboard.writeText(text); $('#msg').textContent = 'Copied. Paste it into Substack.'; }
+      catch(_) { ta.select(); $('#msg').textContent = 'Select all and copy by hand.'; }
+    });
+  }
+}
+
+function nav(current){
+  $('#tabs').innerHTML = index.map(i => `<a href="#${esc(i.date)}"${i.date===current?' aria-current="page"':''}>${esc(short(i.date))}</a>`).join('');
+  $('#archive').innerHTML = index.map(i => `<li><a href="#${esc(i.date)}"><b>${esc(long(i.date))}</b>${esc(i.headline||'')}</a></li>`).join('');
+  const cur = $('#tabs [aria-current]'); if(cur) cur.scrollIntoView({block:'nearest', inline:'center'});
+}
+
+async function show(){
+  const h = location.hash.slice(1);
+  const date = /^\d{4}-\d{2}-\d{2}$/.test(h) && index.some(i => i.date === h) ? h : (index[0] && index[0].date);
+  nav(date);
+  if(!date){ $('#paper').innerHTML = '<p class="loading">No issues yet.</p>'; return; }
+  $('#paper').innerHTML = '<p class="loading">Fetching the paper…</p>';
+  try {
+    const r = await fetch(`editions/${date}.json`, {cache:'no-cache'});
+    if(!r.ok) throw new Error(r.status);
+    render(await r.json());
+    if(h && h !== date) return;
+    window.scrollTo(0, 0);
+  } catch(err) {
+    $('#paper').innerHTML = `<p class="loading">Couldn't load the issue for ${esc(date)}.</p>`;
+  }
+}
+
+fetch('editions/index.json', {cache:'no-cache'}).then(r => r.json()).then(list => {
+  index = list.slice().sort((a,b) => b.date.localeCompare(a.date));
+  show();
+}).catch(() => { $('#paper').innerHTML = '<p class="loading">Couldn\'t load the list of issues.</p>'; });
+addEventListener('hashchange', show);
+}
+</script>
+</body>
+</html>
