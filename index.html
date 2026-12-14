@@ -31,6 +31,7 @@ a{color:inherit}
 .sub{text-align:center;font-style:italic;color:var(--soft);font-size:15px;margin:0 0 12px}
 .tabs{display:flex;gap:4px;overflow-x:auto;border-top:1.5px solid var(--rule);border-bottom:4px double var(--rule);padding:6px 0;scrollbar-width:thin}
 .tabs a{flex:none;text-decoration:none;padding:9px 12px;font-size:14px;border:1px solid transparent;white-space:nowrap}
+.tabs a{position:relative}.tabs a+a::before{content:"";position:absolute;left:-3px;top:28%;bottom:28%;border-left:1px solid var(--rule)}
 .tabs a[aria-current]{border-color:var(--ink);font-weight:700}
 .tabs a:hover{border-color:var(--rule)}
 .older{flex:none;margin-left:auto}.older select{font:15px var(--serif);min-height:40px;padding:0 10px;border:1px solid var(--ink);background:transparent;color:var(--ink)}@media(max-width:600px){.tabs{flex-wrap:wrap}.older{order:-1;width:100%;margin:0 0 4px}.older select{width:100%}}
