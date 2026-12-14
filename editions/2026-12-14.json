@@ -346,33 +346,27 @@
     "rows": [
       {
         "place": "India",
-        "move": "Nifty 25,922, up 0.8% on Friday",
-        "verdict": "A good day. Cheaper oil helped, though foreign investors kept selling."
+        "move": "Nifty up 0.8% on Friday to 25,922, helped by cheaper oil, even as foreign investors kept selling."
       },
       {
         "place": "US",
-        "move": "S&P 500 down 3.2% for the week, including 2.9% on Thursday",
-        "verdict": "A bad week. The Fed hike and AI-financing worries hit together."
+        "move": "S&P 500 down 3.2% for the week, including a 2.9% fall on Thursday after the Fed hike and AI-financing worries."
       },
       {
         "place": "Taiwan",
-        "move": "Main index down more than 10% for the week",
-        "verdict": "A very big drop. See the money story."
+        "move": "Main index down more than 10% for the week, dragged by chipmakers such as TSMC. See the money story."
       },
       {
         "place": "South Korea",
-        "move": "Kospi down about 4.5% on Thursday",
-        "verdict": "A big one-day drop, led by chipmakers."
+        "move": "Kospi, the main Korean index, down about 4.5% on Thursday as Wall Street's tech selloff spread to Asia."
       },
       {
         "place": "Japan",
-        "move": "Nikkei down about 3.5% on Thursday",
-        "verdict": "A big day down."
+        "move": "Nikkei down about 3.5% on Thursday, for the same reason."
       },
       {
         "place": "Europe",
-        "move": "STOXX 600 down about 2% for the week",
-        "verdict": "A soft week, milder than Asia or the US."
+        "move": "STOXX 600 down about 2% for the week, a milder fall than Asia or the US."
       }
     ],
     "sources": [

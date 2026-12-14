@@ -154,7 +154,7 @@ function story(s, n, isLead){
 function money(e){
   const w = e.weather, m = e.money_story;
   if(!w && !m) return '';
-  const wx = w ? `<div class="wx"><p class="kicker">Market weather · ${esc(w.as_of)}</p><ul>${(w.rows||[]).map(r => `<li><b>${esc(r.place)}</b><span>${esc(r.move)}</span><em>${esc(r.verdict)}</em></li>`).join('')}</ul>${w.scale?`<p class="small">${esc(w.scale)}</p>`:''}${sources(w.sources)}</div>` : '';
+  const wx = w ? `<div class="wx"><p class="kicker">Market weather · ${esc(w.as_of)}</p><ul>${(w.rows||[]).map(r => `<li><b>${esc(r.place)}</b><span>${esc(r.move)}</span>${r.verdict?`<em>${esc(r.verdict)}</em>`:''}</li>`).join('')}</ul>${w.scale?`<p class="small">${esc(w.scale)}</p>`:''}${sources(w.sources)}</div>` : '';
   const ms = m ? `<div class="ms"><h3 class="big">${esc(m.title)}</h3><div class="body"><p>${esc(m.body)}</p>${m.takeaway?`<p class="nut">${esc(m.takeaway)}</p>`:''}</div>${m.term?`<div class="term"><b>Today's term: ${esc(m.term.word)}</b>${esc(m.term.meaning)}</div>`:''}${sources(m.sources)}</div>` : '';
   return `<section class="band" id="money"><h2>The money story</h2><p class="sub">Why money moved, explained from scratch</p><div class="money">${ms}${wx}</div></section>`;
 }
