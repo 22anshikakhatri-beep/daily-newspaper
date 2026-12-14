@@ -56,10 +56,16 @@ Use `editions/2026-12-14.json` as the template: same fields, same structure. Fie
 
 All values are plain text, never HTML. Lengths: about 170 to 230 words per story, up to 280 for the lead. Rich but not padded: the reader liked the depth of the first draft but found it a little long.
 
-### 5. Check (be a strict editor, not the writer)
-- Re-open the source for every number, name, date and quote. Fix or cut anything that doesn't match.
+### 5. Check, with a separate reviewer
+First, check it yourself:
 - Run the checklist at the end of `style.md`, including the banned-phrases search. Rewrite each hit.
 - Make sure the JSON parses: `python3 -c "import json;json.load(open('editions/YYYY-MM-DD.json'))"`.
+
+Then hand it to a separate reviewer before publishing. Use the Agent tool to start one `general-purpose` agent with `model: "sonnet"`. Its prompt should say: read `review.md` in the repo, follow it, and review the draft at `editions/YYYY-MM-DD.json`. Give it the repo path. The reviewer starts fresh, has not seen your research, and reports problems without editing files.
+
+- Fix every problem the reviewer reports, unless you can show it's wrong by re-opening the source. Cut anything that can't be verified.
+- If the reviewer's verdict was `fix first`, run the reviewer once more on the fixed draft. Don't loop more than twice; after that, cut whatever is still disputed and publish.
+- If the Agent tool isn't available, re-open every source yourself and check each number, name, date and quote, then publish.
 
 ### 6. Publish
 ```
