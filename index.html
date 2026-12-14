@@ -33,6 +33,8 @@ a{color:inherit}
 .tabs a{flex:none;text-decoration:none;padding:9px 12px;font-size:14px;border:1px solid transparent;white-space:nowrap}
 .tabs a[aria-current]{border-color:var(--ink);font-weight:700}
 .tabs a:hover{border-color:var(--rule)}
+.older{flex:none;margin-left:auto}.older select{font:15px var(--serif);min-height:40px;padding:0 10px;border:1px solid var(--ink);background:transparent;color:var(--ink)}@media(max-width:600px){.tabs{flex-wrap:wrap}.older{order:-1;width:100%;margin:0 0 4px}.older select{width:100%}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .note{font-size:13.5px;color:var(--soft);font-style:italic;margin:12px 0 0;text-align:center}
 /* stories */
 .lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;padding:26px 0;border-bottom:1.5px solid var(--rule)}
@@ -199,7 +201,13 @@ function render(e){
 }
 
 function nav(current){
-  $('#tabs').innerHTML = index.map(i => `<a href="#${esc(i.date)}"${i.date===current?' aria-current="page"':''}>${esc(short(i.date))}</a>`).join('');
+  const recent = index.slice(0, 7);
+  if(current && !recent.some(i => i.date === current)){ const c = index.find(i => i.date === current); if(c) recent.push(c); }
+  const months = {};
+  index.forEach(i => { const k = fmt(i.date, {month:'long', year:'numeric'}); (months[k] = months[k] || []).push(i); });
+  const picker = index.length > 7 ? `<label class="older"><span class="sr">Open any issue</span><select id="pick"><option value="">All issues (${index.length})</option>${Object.entries(months).map(([m, list]) => `<optgroup label="${esc(m)}">${list.map(i => `<option value="${esc(i.date)}"${i.date===current?' selected':''}>${esc(short(i.date))} · Issue ${esc(i.issue)}</option>`).join('')}</optgroup>`).join('')}</select></label>` : '';
+  $('#tabs').innerHTML = recent.map(i => `<a href="#${esc(i.date)}"${i.date===current?' aria-current="page"':''}>${esc(short(i.date))}</a>`).join('') + picker;
+  const pk = $('#pick'); if(pk) pk.addEventListener('change', () => { if(pk.value) location.hash = pk.value; });
   const cur = $('#tabs [aria-current]'); if(cur) cur.scrollIntoView({block:'nearest', inline:'center'});
 }
 
