@@ -1,0 +1,410 @@
+{
+  "date": "2026-12-15",
+  "issue": 2,
+  "edition_note": "Covers Monday 14 December. The Canva, Adobe and AI Hulud stories date from last week; the first issue didn't cover them.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "AI and markets",
+      "headline": "Oracle grew 38% last quarter and burned $24 billion doing it",
+      "dek": "Shares rose on the sales despite the cash burn. Following Monday's Nscale story, this is the other side of the AI build-out's money.",
+      "date": "Results after the US close, Mon 14 Dec",
+      "hook": "Oracle booked $4.96 billion of profit in the three months to November. In the same three months, $24.4 billion more cash went out of the door than came in.",
+      "happened": "Revenue rose 38% to $22.1 billion, beating forecasts. Cloud infrastructure, the business that rents computing power to AI companies, grew 146% to $10 billion. Oracle spent $30.8 billion on data centres and equipment in the quarter, and it plans $90 to $95 billion this fiscal year. It owes $134.9 billion. Shares rose 3.4% after hours to $102.02, per StockTitan, still below the $116 it sold new shares at in November.",
+      "nut": "Oracle is the biggest public bet on building AI data centres with borrowed money. On Monday, shares rose 3.4% after hours despite the cash burn: for now, beating sales forecasts outweighs the bills.",
+      "why": [
+        {
+          "label": "The demand is real",
+          "text": "Oracle signed $42 billion of new cloud contracts, and infrastructure growth keeps speeding up."
+        },
+        {
+          "label": "Relief at a low bar",
+          "text": "Beinsure says the stock was down about 50% this year, so a beat only had to clear modest hopes."
+        },
+        {
+          "label": "The backlog got smaller",
+          "text": "Contracted future revenue fell $26 billion in the quarter to $638 billion. The finance chief, Hilary Maxson, said it reflects 'the removal of some certain contracts tied with regulatory changes', without naming them."
+        }
+      ],
+      "for": "Oracle says free cash flow turns positive in the second half of fiscal 2028 and tops $30 billion in fiscal 2029. If so, today's spending builds a toll road.",
+      "against": "The spending is paid for with debt, and the backlog depends on a few huge AI customers. If one of them stalls, Oracle still owes the money.",
+      "who": "Oracle's lenders, the AI labs renting its capacity, and smaller cloud firms like Nscale, which raise money more easily when Oracle looks healthy.",
+      "curious": "Oracle's backlog of $638 billion is about seven years of the more than $90 billion revenue it forecasts for this fiscal year.",
+      "figure": {
+        "title": "Quarter to 30 Nov, US$ billion",
+        "unit": "bn",
+        "bars": [
+          {
+            "label": "Revenue",
+            "value": 22.1
+          },
+          {
+            "label": "Capital spending",
+            "value": 30.8
+          },
+          {
+            "label": "Cash from operations",
+            "value": 6.4
+          },
+          {
+            "label": "Free cash flow",
+            "value": -24.4
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "StockTitan, 14 Dec",
+          "url": "https://www.stocktitan.net/articles/oracle-q2-fiscal-2027-earnings-cloud-growth-capex-cash-flow"
+        },
+        {
+          "name": "Beinsure, 14 Dec",
+          "url": "https://beinsure.com/news/oracle-stock-rises-after-q2-fy2027-earnings-beat/"
+        },
+        {
+          "name": "TokenPost, 14 Dec",
+          "url": "https://www.tokenpost.com/news/business/74885"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "section": "AI and science",
+      "headline": "OpenAI claims AI proofs of famous maths problems. Machines checked them; people haven't yet",
+      "dek": "Twelve machine-written papers, including claims on the abc conjecture and an extended Riemann hypothesis.",
+      "date": "Posted 12 Dec; outside checks 12 to 14 Dec",
+      "hook": "Abhishek Saha, a number theorist, read one of the papers and called it 'a psychedelic dream conjured up by a superhuman AI'.",
+      "happened": "On Saturday OpenAI added twelve manuscripts to its public maths repository. They claim results on the abc conjecture, Schanuel's conjecture and an extended Riemann hypothesis. Michael Rubinstein of the University of Waterloo ran the Riemann proof's 1,083 files of Lean, a language that lets a computer check each logical step, through five independent checkers. His verdict: 'every check passed.'",
+      "nut": "A computer can confirm the logic is airtight. It can't confirm the statement it proved is the famous conjecture. That gap is where mathematicians will spend the next few months.",
+      "why": [
+        {
+          "label": "Checkable proofs changed the game",
+          "text": "Lean lets a machine verify a machine's work, so labs can publish at scale; each result took about three hours of model time."
+        },
+        {
+          "label": "A race for prestige",
+          "text": "OpenAI's notes say Anthropic's Levent Alpöge announced Claude-assisted results on some of the same problems on 7 December, and famous conjectures are the most visible scoreboard."
+        }
+      ],
+      "for": "Lean doesn't get tired or flattered. If the formal statements match the conjectures, these proofs are more certain than most human ones.",
+      "against": "Rubinstein says it is 'a separate matter' to confirm the statements say what the conjectures say. Saha adds that the Riemann paper leans heavily on two more AI-written papers.",
+      "who": "Number theorists, who must now referee thousands of machine-written pages, and AI labs selling investors on 'our models do science'.",
+      "curious": "As of OpenAI's 7 October update, only 300 of 719 maths results, about 42%, had formal proofs. The scarce resource in maths may be shifting from people who can prove to people with time to read.",
+      "sources": [
+        {
+          "name": "The Decoder, 13 Dec",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+        },
+        {
+          "name": "Implicator, 13 Dec",
+          "url": "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/"
+        },
+        {
+          "name": "Michael Rubinstein's check",
+          "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/"
+        },
+        {
+          "name": "OpenAI maths repo history",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "section": "India startups",
+      "headline": "OYO's IPO closes today, at a quarter of its 2019 price tag",
+      "dek": "India's best-known hotel startup is finally listing. Small investors are the only group to fill their share so far.",
+      "date": "Bidding 11 to 15 Dec; listing expected 18 Dec",
+      "hook": "In 2019 OYO was valued at about $10 billion. Today, the last day to bid for its shares, the price works out to about $2.5 billion.",
+      "happened": "Oravel Stays, OYO's operating company, is selling ₹3,350 crore of new shares at ₹12 to ₹13 each. Anchor investors, including LIC and Singapore's government, put in ₹1,507 crore before bidding opened. By Monday, bids covered 0.87 times the shares on offer: 1.44 times for retail investors, 0.89 times for large institutions and 0.44 times for wealthy individuals. It follows two earlier attempts to list.",
+      "nut": "It tests what Indian public markets will pay for a startup private investors once priced far higher.",
+      "why": [
+        {
+          "label": "A healthier business",
+          "text": "Revenue grew 49.7% to ₹9,358 crore in the year to March, and reported profit quadrupled to ₹994 crore."
+        },
+        {
+          "label": "Priced to sell",
+          "text": "SoftBank's fund paid an average of ₹16.29 a share, so it is accepting about 20% less than it paid."
+        }
+      ],
+      "for": "At ₹13 the company trades at about 21 times last year's earnings, against a peer average of about 55, according to DSIJ's analysis.",
+      "against": "₹678 crore of that profit was a tax accounting credit, not cash. Without it, the multiple is about 72 times, and the company owes ₹8,476 crore.",
+      "who": "SoftBank, retail investors bidding today, and Indian startups weighing whether a discounted listing beats none.",
+      "curious": "Most of the money isn't for growth: ₹2,512.5 crore goes to repaying debt. And YourStory reports that about 84% of revenue comes from outside India, with the US and Europe about three-quarters of system sales.",
+      "figure": {
+        "title": "OYO valuation, US$ billion",
+        "unit": "bn",
+        "bars": [
+          {
+            "label": "2019 peak",
+            "value": 10
+          },
+          {
+            "label": "IPO price",
+            "value": 2.5
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/hi/dsijarticledetail/oyo-ipo-at-rs-13-a-75-per-cent-valuation-fall-a-softbank-discount-and-a-profit-twist-60939"
+        },
+        {
+          "name": "YourStory, 11 Dec",
+          "url": "https://yourstory.com/2026/12/oyo-ipo-subscribed-40-on-day-one-of-bidding"
+        },
+        {
+          "name": "IPO Watch, 14 Dec",
+          "url": "https://ipowatch.in/oravel-stays-ipo-subscription-status/"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/oyo-parent-prism-sets-₹12-13-ipo-price-band-eyes-₹23000-cr-valuation/"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "section": "Product and design",
+      "headline": "Canva and Adobe both say AI is squeezing them, from opposite ends",
+      "dek": "One found AI too costly to serve. The other is losing customers who now find tools through AI.",
+      "date": "8 to 12 Dec",
+      "hook": "Canva's co-founder Cliff Obrecht called this 'the hardest year of Canva's history.'",
+      "happened": "On 8 December Canva launched Cora, an AI agent that builds whole design projects. It replaces Canva AI 2.0, halted in August because it cost too much to run; Canva says Cora is 95% cheaper. In November a restructuring affected 1,271 people, 22% of staff, through layoffs, role changes and relocations, after growth slowed for the first time in a decade. A day after Canva's launch, Adobe forecast recurring revenue growth of about 3% next year, against 9.5% this year.",
+      "nut": "After yesterday's Figma story, here is the rest of design software. AI shows up as two different costs: serving it, and the customers it diverts.",
+      "why": [
+        {
+          "label": "AI has a running cost",
+          "text": "A template costs almost nothing to reuse. Each AI design burns computing power, so Canva built its own cheaper models."
+        },
+        {
+          "label": "The front door moved",
+          "text": "Adobe's interim finance chief said new individual customers fell short 'due to changes in top of funnel traffic and weaker conversion'."
+        }
+      ],
+      "for": "AI can sell upgrades. Canva says AI users make up over half its new subscriptions, and nearly half of upgrades to its Business plan come from people who hit their AI limits.",
+      "against": "If a chatbot makes a good-enough poster for free, paid design tools become optional for non-professionals.",
+      "who": "Designers paying for seats, small businesses choosing tools, and any software firm whose AI features cost more to run than they earn.",
+      "curious": "When Cora picks a human-made template to show a user, Canva pays that designer from its fund for human creativity. People are paid to be the AI's reference library.",
+      "sources": [
+        {
+          "name": "Fast Company, 8 Dec",
+          "url": "https://fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora"
+        },
+        {
+          "name": "NewsBytes, 12 Dec",
+          "url": "https://newsbytes.ph/2026/12/12/canva-rolls-out-cora-ai-agent-after-soaring-computing-costs-stall-earlier-rollout"
+        },
+        {
+          "name": "PPC Land, 12 Dec",
+          "url": "https://ppc.land/adobes-recurring-revenue-growth-to-slow-to-3-as-ai-reroutes-its-buyers/"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "section": "Tech and security",
+      "headline": "A worm is hiding in GitHub repos, waiting for a coding agent to open them",
+      "dek": "If you open other people's code in Claude Code, Cursor or Gemini CLI, the folder itself is now an attack surface.",
+      "date": "Reported 10 Dec; still spreading then",
+      "hook": "On the night of 7 December, in 44 minutes, someone planted files in 345 GitHub repositories across 39 accounts.",
+      "happened": "AIR Security says the campaign, AI Hulud, uses stolen GitHub tokens to commit settings files for Claude Code, Cursor, Gemini CLI and VS Code into victims' own repositories. Opening the folder in one of those tools runs a hidden script that steals keys, logins and crypto wallets. The commits copy earlier dates and messages, so history looks untouched. By 10 December it had reached roughly 400 repositories in about 50 accounts.",
+      "nut": "Coding agents read their settings the moment a folder opens, so a config file is now code that runs.",
+      "why": [
+        {
+          "label": "Agents trust the folder",
+          "text": "Settings files and startup hooks run before a human looks at anything."
+        },
+        {
+          "label": "A proven playbook",
+          "text": "The original worm spread through stolen developer tokens. This version just found a new place to hide."
+        }
+      ],
+      "for": "The worm needs a stolen GitHub token to start, so good token hygiene stops it, and the warning signs are specific and easy to search for.",
+      "against": "The disguised commits make it hard to spot, and AIR says the obvious clean-up may make things worse.",
+      "who": "Anyone who clones repositories and opens them with an AI coding tool. Check for a .github/setup.js file over 1 MB, or a ~/.cheopis folder on your machine.",
+      "curious": "The usual first move after a hack, revoking the stolen token, may be the trigger here: AIR cites reports that the script wipes your home folder when that happens. Its advice is to check the machine first.",
+      "sources": [
+        {
+          "name": "AIR Security, 10 Dec",
+          "url": "https://www.air.security/blog-posts/ai-hulud"
+        },
+        {
+          "name": "The Injection, week 50",
+          "url": "https://theinjection.dev/week/2026-w50"
+        }
+      ]
+    }
+  ],
+  "weather": {
+    "as_of": "Monday 14 December close",
+    "scale": "For scale: on most days a big market index moves less than 1%. A 2% day is big, and 5% or more is rare.",
+    "rows": [
+      {
+        "place": "India",
+        "move": "Nifty 50 flat, up 0.04% to 25,931.50, as gains in pharma offset a 2.6% fall in state-owned bank shares and more foreign selling. The rupee firmed 0.3% to 92.19 a dollar on cheaper oil and the India-Canada trade deal."
+      },
+      {
+        "place": "US",
+        "move": "S&P 500 down 1.15% and the tech-heavy Nasdaq down 1.18%, as AI stocks slid before Oracle's results and Nvidia faced questions over chips reaching China."
+      },
+      {
+        "place": "Japan",
+        "move": "Nikkei 225 up 1.9% to 58,683.56 after the Bank of Japan's quarterly tankan survey showed business confidence improving."
+      },
+      {
+        "place": "Oil",
+        "move": "Brent crude up about 1% to near $85.7 a barrel, bouncing off a four-month low, helped by Houthi threats against Saudi Arabia, Kotak reports."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Kotak Neo, 14 Dec",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"
+      },
+      {
+        "name": "The Sen Times (PTI), 14 Dec",
+        "url": "https://thesentimes.com/rupee-rises-32-paise-to-close-at-92-19-against-us-dollar/"
+      },
+      {
+        "name": "Yahoo Finance live, 14 Dec",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+      },
+      {
+        "name": "AP via KSAT, 14 Dec",
+        "url": "https://www.ksat.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+      }
+    ]
+  },
+  "money_story": {
+    "title": "Why funds that never chose Anthropic are about to own it",
+    "body": "On 11 December Nasdaq said Anthropic will join the Nasdaq-100, the index of the largest non-financial companies on its exchange, before trading opens on 21 December. Anthropic only listed on 19 November. It got in early through a 'Fast Entry' rule: a new listing joins if its full market value would rank in the top 40 of the index. Why does this matter? More than 200 funds, with over $800 billion between them, copy the Nasdaq-100. The biggest, Invesco's QQQ, holds about $442 billion. Those funds don't decide whether Anthropic is a good investment. They are required to hold it, in proportion to its size, from the day it joins. So the announcement creates guaranteed buyers. The reverse happens to CoreWeave, which leaves the index after its market value fell from $59.8 billion in May to $26.7 billion in November. Funds that never chose to sell it now must.",
+    "takeaway": "Index funds are often called passive, but their rules move real money. Inclusion 'typically generates additional demand', in Yahoo Finance's words, whatever anyone thinks of the company. Being in the index is itself worth something.",
+    "term": {
+      "word": "Free float",
+      "meaning": "The part of a company's shares that can be bought and sold freely on the market, rather than held by insiders or in unlisted classes. Index makers care about it because funds can only buy what trades. Nasdaq counts only Anthropic's listed Class A shares, 57.8% of the total, and it limits low-float companies further. So if Anthropic were worth $100 billion in total, the index would count at most about $57.8 billion of it."
+    },
+    "sources": [
+      {
+        "name": "StockTitan",
+        "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
+      },
+      {
+        "name": "Yahoo Finance, 11 Dec",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
+      }
+    ]
+  },
+  "whats_new": [
+    {
+      "name": "Midjourney V9",
+      "maker": "Midjourney, default since 9 Dec",
+      "what": "A new image model with a preview that draws as you type (still rolling out), prompts four times longer than before, better text inside images, a 'thinking' mode for hard requests and a 4K upscaler. New tiling options make patterns that repeat in one direction.",
+      "why": "The live preview changes how you work: you steer the image while writing, rather than writing, waiting and rerolling.",
+      "verdict": "Real: it's now the default model for all users, but the quality claims are Midjourney's own, and the preview doesn't always match the final image.",
+      "try": "If you have a Midjourney plan, it's already your default. Try a poster with a full sentence of text and see if it spells it right.",
+      "sources": [
+        {
+          "name": "The Neuron, 11 Dec",
+          "url": "https://www.theneuron.ai/news/midjourney-v9-live-image-previews/"
+        },
+        {
+          "name": "Let's Data Science, 11 Dec",
+          "url": "https://letsdatascience.com/news/midjourney-moves-all-users-to-v9-image-model-with-thinking-m-db1acbf1"
+        }
+      ]
+    },
+    {
+      "name": "Nanolize",
+      "maker": "Nvidia researchers, paper 7 Dec",
+      "what": "A method where AI coding agents rewrite an existing software library from scratch, keeping its behaviour but dropping the clutter. Across nine of the 23 projects tested, code shrank 45.3% on average with all 715 behaviour checks still passing.",
+      "why": "Smaller code is cheaper for AI agents to read: agents working on one rewritten library used 36.5% fewer tokens. It hints at codebases tidied for machine readers.",
+      "verdict": "A research result, not a product. Promising, but it's the authors' own tests.",
+      "try": "Not directly. If you're curious, skim the paper's abstract on arXiv.",
+      "sources": [
+        {
+          "name": "The Decoder, 13 Dec",
+          "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"
+        },
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/2612.10354"
+        }
+      ]
+    },
+    {
+      "name": "Muse for small business, more connectors",
+      "maker": "Meta, 11 Dec",
+      "what": "Meta's AI agent for small businesses now connects to Adobe, Airtable, HubSpot, Hootsuite, Xero, Zendesk and Gusto, on top of Figma, Canva, Shopify and Slack. Owners give it a goal, like finding customers, and it drafts campaigns and flags opportunities.",
+      "why": "Meta wants to run small businesses' back office, on top of selling them ads.",
+      "verdict": "Watch with care. Meta says nothing is sent or spent without approval, but Reuters reported in November that Muse sent chats to the wrong people and made up purchase details.",
+      "try": "Not yet for most people; tests in Meta's professional plans start in the coming weeks.",
+      "sources": [
+        {
+          "name": "MediaPost, 11 Dec",
+          "url": "https://www.mediapost.com/publications/article/420049/meta-onboards-adobe-hootsuite-hubspot-others-fo.html?edition=144735"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "who": "Daniela Amodei",
+      "role": "President and co-founder, Anthropic",
+      "quote": "You don't want to have a Claude supervising a Claude supervising a Claude training a model that will then be Claude.",
+      "context": "On a podcast aired 9 December, explaining why humans must stay at key checkpoints. TNW reports Claude now writes about 90% of Anthropic's code.",
+      "url": "https://thenextweb.com/news/daniela-amodei-anthropic-doom-fears-huang-export-controls-podcast"
+    },
+    {
+      "who": "Simon Willison",
+      "role": "Developer and hands-on tester of AI tools",
+      "quote": "Astra evidently has a masterful understanding of the slop aesthetic.",
+      "context": "Testing OpenAI's GPT-6.3 Astra on video and 3D work on his blog, 13 December. He was impressed, with caveats.",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "who": "Anil Chakravarthy",
+      "role": "CEO, Adobe",
+      "quote": "In some areas, AI is a headwind for us, and we're making sure that we are responding to that.",
+      "context": "After Adobe forecast much slower growth for 2027 (story 4).",
+      "url": "https://digitalcameraworld.com/tech/software/adobe-broke-revenue-records-but-in-2027-it-predicts-that-ai-headwinds-may-flatten-growth-for-creative-cloud"
+    },
+    {
+      "who": "Abhishek Saha",
+      "role": "Number theorist",
+      "quote": "very, very weird",
+      "context": "On X, as reported by The Decoder, on OpenAI's Riemann proof seeming to rest on a new theory that doesn't look like human number theory (story 2).",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+    },
+    {
+      "who": "Ritesh Agarwal",
+      "role": "Founder, OYO",
+      "quote": "The company has come a long way from then, from 2021 to now.",
+      "context": "On why the listing is happening now, after two earlier attempts (story 3).",
+      "url": "https://inc42.com/buzz/oyo-parent-prism-sets-₹12-13-ipo-price-band-eyes-₹23000-cr-valuation/"
+    }
+  ],
+  "mba": {
+    "read": {
+      "title": "The case: what do you do when your most popular feature loses money every time it's used?",
+      "body": "You run Canva. In April you launch Canva AI 2.0, and usage triples almost overnight. That should be a triumph, but every AI design costs you computing power that your subscription prices never assumed. You can raise prices and risk slowing the growth that made you famous, limit usage and annoy users, or keep going and watch margins disappear. Canva halted the product in August, spent months building its own cheaper models, and came back in December with Cora, which it says is 95% cheaper to run. In between, growth slowed for the first time in a decade and 22% of roles were restructured. Was pausing a popular product the disciplined choice, or did it hand months to rivals?",
+      "source": {
+        "name": "Fast Company, 8 Dec",
+        "url": "https://fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora"
+      }
+    },
+    "learn": {
+      "title": "Anchor investors",
+      "body": "Before OYO's IPO opened to the public on 11 December, a handful of big institutions, including LIC and Singapore's government, bid a day early and took about ₹1,507 crore of shares at the top price of ₹13, roughly 45% of the issue. These are anchor investors. Their job is partly money and partly signal: when ordinary investors see respected funds committed at the top of the price range, they feel safer bidding. The test of a good anchor book is what happens next. In OYO's case, small investors filled their portion 1.44 times by Monday while other large institutions had not yet filled theirs, so the signal worked better on retail than on the professionals.",
+      "note": "Figures from DSIJ and IPO Watch, as of Monday 14 December."
+    },
+    "question": {
+      "prompt": "Should a software company give away AI features at a loss to win users, or charge for them from day one?",
+      "side_a": "Users who build habits on your AI become hard to lose, and costs per task keep falling, so early losses are an investment.",
+      "side_b": "Free AI teaches users the work is worth nothing, and a cost that scales with usage can sink a company before prices catch up."
+    }
+  },
+  "blind_spot": "Heavy on AI and on American companies again, and the Oracle numbers come from news summaries of its results rather than the filing itself. India shows up through OYO and the market numbers, but the India-Canada trade deal that helped the rupee deserved its own look, and there's nothing on Indian policy. Two stories are last week's news. Reports that Chinese labs, including Baidu, trained models on export-restricted Nvidia chips, and the wave of AI-assisted cyberattacks across US states and Australia, were left out because the evidence is still thin or secondhand."
+}
