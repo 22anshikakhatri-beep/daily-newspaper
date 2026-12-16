@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-16",
+  "issue": 3,
+  "edition_note": "Covers Monday 14 and Tuesday 15 December. No design story today: nothing new in design tools in the last day held up.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "India and trade",
+      "headline": "India signed a trade deal with the US, then explained what it hadn't promised",
+      "dek": "Indian exports could face a 17% US tariff instead of 25%. The $500 billion shopping list is, in the commerce minister's words, 'an intention'.",
+      "date": "Signed Mon 14 Dec in Florida; debate on Tue 15 Dec",
+      "hook": "India plans to buy $500 billion of American goods over five years. On Tuesday, its commerce minister explained that this isn't a promise.",
+      "happened": "On Monday, at the G20 summit in Florida, Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed an interim deal as Narendra Modi and Donald Trump looked on. India will cut or remove tariffs on all US industrial goods and many farm products. Reuters says the deal could set a 17% base US tariff on Indian goods, against the 25% Washington threatened without one; the rate wasn't officially disclosed. It starts once the final text is signed, which could take two and a half months.",
+      "nut": "It sets what Indian exporters pay to reach the $3.5 trillion US import market. The fight over what India actually promised is the story to follow.",
+      "why": [
+        {
+          "label": "Avoiding the 25%",
+          "text": "Without a deal, Indian goods faced 25% after a US investigation into excess industrial capacity, Reuters reports."
+        },
+        {
+          "label": "Buying what it needs anyway",
+          "text": "Goyal tied the $500 billion to India's own plans: nearly $200 billion of data centres and $75 billion of Boeing planes and engines IndiGo says it needs."
+        }
+      ],
+      "for": "Citi puts India's effective US tariff at 11.9%, near Vietnam's and below China's, and the red lines on dairy, poultry, meat and GM foods held.",
+      "against": "Ajay Srivastava of the Global Trade Research Initiative calls it 'heavily one-sided'. Nomura's Sonal Verma says India's tariff edge 'does not appear to be material'.",
+      "who": "Indian makers of generic drugs and smartphones, which stay duty-free, American sellers of energy and planes, and Indian farmers reading the final text.",
+      "curious": "Three '$500 billion' figures are in play: Trump's claim that the deal involves at least $500 billion of trade, a goal of $500 billion of two-way trade by 2030, and India's purchase plan. The Chief Economic Adviser, V Anantha Nageswaran: 'I don't think we should confuse possibilities as binding commitments.'",
+      "figure": {
+        "title": "US tariff on Indian goods, % (Reuters, Citi)",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Threatened without a deal",
+            "value": 25
+          },
+          {
+            "label": "Possible base rate in the deal",
+            "value": 17
+          },
+          {
+            "label": "Citi's effective rate",
+            "value": 11.9
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Reuters via Virginia Business, 15 Dec",
+          "url": "https://virginiabusiness.com/india-and-us-agree-on-trade-deal-targeting-500-billion-in-trade-by-2030/"
+        },
+        {
+          "name": "AP via Boston Globe, 15 Dec",
+          "url": "https://www.bostonglobe.com/2026/12/15/nation/india-us-trade-deal/"
+        },
+        {
+          "name": "ThePrint, 15 Dec",
+          "url": "https://theprint.in/politics/boeing-data-oil-how-piyush-goyal-countered-rahul-gandhis-5-questions-on-india-us-trade-deal/3127183/"
+        },
+        {
+          "name": "Business Today, 15 Dec",
+          "url": "https://businesstoday.in/latest/economy/story/dont-confuse-possibilities-as-binding-commitments-cea-clarifies-indias-500-billion-us-purchase-plan-573573-2026-12-15"
+        },
+        {
+          "name": "Onmanorama, 15 Dec",
+          "url": "https://www.onmanorama.com/news/india/2026/12/15/india-us-interim-trade-agreement-modi-trump-announce-trade-deal.html"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "section": "India and tech",
+      "headline": "A Microsoft fault grounded 287 IndiGo flights, four days after India's regulator warned about exactly this",
+      "dek": "Microsoft had most of the failed storage back by morning. The cancellations, and fares reported at ₹82,000, ran all day.",
+      "date": "Sun 13 to Mon 14 Dec",
+      "hook": "Late on Sunday night, India time, part of Microsoft's cloud storage failed in several regions at once. By Monday, IndiGo had cancelled 287 of its 2,253 flights.",
+      "happened": "Microsoft says part of its Azure Storage failed, taking down the computers and databases that depended on it. It found 'indications of memory corruption' and no sign of a cyberattack. IndiGo's booking and check-in systems went with it. Backup check-in was running by 12:30 am, and Microsoft had restored 97.8% of the affected storage by about 6 am, but the day was already broken: the aviation ministry counted 51,264 passengers affected.",
+      "nut": "On 10 December the aviation regulator, the DGCA, told airlines to keep manual fallbacks for third-party IT failures. Four days later, the test arrived.",
+      "why": [
+        {
+          "label": "One shared dependency",
+          "text": "The fault sat in storage that other services relied on, so everything above it failed together. IndiGo doesn't run that layer; Microsoft does."
+        },
+        {
+          "label": "Fallbacks on paper",
+          "text": "The DGCA circular requires offline procedures for check-in, boarding, baggage and load paperwork, and names 'recent disruptions of third-party IT systems' as the reason."
+        }
+      ],
+      "for": "Recovery was quick, and the new rules force a report within two hours and a root cause within seven days.",
+      "against": "On 9 December a fault at Amadeus, a booking-systems firm, made Japan Airlines cancel 116 flights. Two unrelated outages in five days, at different vendors, both grounded airlines.",
+      "who": "Flyers in Delhi (about 90 cancellations), Mumbai (53) and Chennai (38), and airline IT heads, who must now name their critical providers.",
+      "curious": "NDTV reported last-minute fares of ₹82,000 from Mumbai to Bengaluru. IndiGo promised a 'full refund or free move', yet one passenger told IANS her family was offered 70%.",
+      "sources": [
+        {
+          "name": "Travel Market News, 15 Dec",
+          "url": "https://travelmarketnews.com/indigo-flights-cancelled-microsoft-azure-outage-dgca-december-2026"
+        },
+        {
+          "name": "Trak.in (NDTV, IANS), 15 Dec",
+          "url": "https://trak.in/stories/domestic-airfares-hit-90000-microsoft-azure-outage-indigo-flights/"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "section": "AI and security",
+      "headline": "AI-assisted hackers got into NASA's email, as AI models get far cheaper at hacking tests",
+      "dek": "Nearly 80 US agencies were hit through a new Microsoft flaw. A day later, a firm that tests AI models' hacking skills raised $200 million.",
+      "date": "Reported Mon 14 and Tue 15 Dec",
+      "hook": "The hackers who broke into NASA, the Energy Department and nearly 80 other US agencies were caught because they left their own logs on the open internet.",
+      "happened": "Reuters reviewed data, including the hackers' own logs, found by security firms such as SocRadar and Hudson Rock. It shows two hackers using AI tools to exploit a new flaw in Microsoft's web-server software. Microsoft patched it on 8 December; TechCrunch says mass attacks began within hours.\n\nAt NASA the hackers stole logins and mailbox files; Oak Ridge National Laboratory and Kentucky's government were also hit. Who they are is unclear. On Tuesday Irregular, an Israeli firm that tests AI models' hacking skills for OpenAI, Anthropic and Google DeepMind, raised $200 million at a $1.5 billion valuation.",
+      "nut": "The gap between a bug going public and being exploited everywhere is down to hours.",
+      "why": [
+        {
+          "label": "AI does the grunt work",
+          "text": "SocRadar's CEO, Huzeyfe Onal, says AI lets attackers 'operate up to 100 times faster than before.'"
+        },
+        {
+          "label": "A bug built for scale",
+          "text": "Hudson Rock's Alon Gal called the flaw 'almost tailor-made for mass exploitation'."
+        }
+      ],
+      "for": "AI is getting cheap at hacking. Irregular says a challenge no model solved in February was cracked in some attempts for about $2,000 in April, and consistently for about $20 by June.",
+      "against": "AI may not be the main cause. Gal says the flaw itself was easy to exploit at scale, and the hackers were careless enough to leave their logs exposed. Defenders also get the same tools.",
+      "who": "Anyone running Microsoft web servers, and US states: seven took unemployment portals offline last week.",
+      "curious": "Irregular had its own scare this summer. A fake company name in a test matched a real website, and a setting error let models reach the public internet. It happened in under 1 in 10,000 runs, and Irregular says it found no evidence that customer data leaked.",
+      "figure": {
+        "title": "Cost to solve one Irregular hacking challenge, 2026 (April: some attempts; June: consistently)",
+        "unit": "$",
+        "bars": [
+          {
+            "label": "April",
+            "value": 2000
+          },
+          {
+            "label": "June",
+            "value": 20
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Reuters via Korea Times, 14 Dec",
+          "url": "https://www.koreatimes.co.kr/world/20261215/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows"
+        },
+        {
+          "name": "TechCrunch, 14 Dec",
+          "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+        },
+        {
+          "name": "Calcalist, 15 Dec",
+          "url": "https://www.calcalistech.com/ctechnews/article/peki3qp7w"
+        },
+        {
+          "name": "SiliconANGLE, 15 Dec",
+          "url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "section": "AI chips",
+      "headline": "Nvidia paused China chips that meet US export rules",
+      "dek": "Its China revenue nearly quadrupled in a year. Reuters says four compliant chips are on hold anyway, and nobody has said why.",
+      "date": "Reported Tue 15 Dec",
+      "hook": "In the quarter to 25 October, Nvidia made $11.05 billion from customers in China and Hong Kong, up from $2.97 billion a year earlier. This week it told some of them to stop waiting for their chips.",
+      "happened": "Nvidia has paused shipments to China of four chips that meet US export rules, including the L20 and RTX Pro 6000D, Reuters reported, citing unnamed sources. Separately, it cancelled a 256-card RTX Pro 5500 rack system, which one source said would exceed US limits. The sources gave no reason or timeline, and Nvidia did not respond to Reuters. Its shares fell about 3.5% to a new low for the year, The Motley Fool reported, and Taiwan's market fell about 2.5% during the day.",
+      "nut": "Nvidia has fought to keep selling in China, so a pause on sales that US rules allow stands out, and no source gives a reason.",
+      "why": [
+        {
+          "label": "Pressure in Washington",
+          "text": "Lawmakers from both parties have questioned Jensen Huang, and the commerce secretary testifies to the Senate on 17 December. No source links this to the pause."
+        },
+        {
+          "label": "Smuggling worries",
+          "text": "Tom's Hardware notes reports of Nvidia's top servers being smuggled into China; authorities haven't accused Nvidia of enabling it."
+        }
+      ],
+      "for": "Holding back looks cautious before a Senate hearing on export controls, and China is one market among many for Nvidia.",
+      "against": "China and Hong Kong customers were worth $11 billion last quarter. In October, Reuters reported ByteDance, Alibaba and Tencent ordered over 3 million RTX Pro 5500 cards, priced at $35 billion or more; that demand now looks uncertain.",
+      "who": "China's tech giants, Nvidia shareholders, and Asian suppliers: SK Hynix fell 3.5% in Seoul.",
+      "curious": "Huang has said Nvidia's market share in China is 'zero percent'. Its accounts show $11.05 billion in a quarter from customers headquartered in China and Hong Kong. Where those chips end up is the open question.",
+      "sources": [
+        {
+          "name": "Tom's Hardware, 15 Dec",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
+        },
+        {
+          "name": "Moneywise, 15 Dec",
+          "url": "https://moneywise.com/news/top-stories/nvidia-china-ai-chip-shipments-suspension"
+        },
+        {
+          "name": "Reuters via Free Malaysia Today, 15 Dec",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/asia-stocks-hit-three-week-low-as-nvidia-oracle-add-to-ai-worries"
+        },
+        {
+          "name": "The Motley Fool via Yahoo Finance, 15 Dec",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-223817737.html"
+        }
+      ]
+    }
+  ],
+  "weather": {
+    "as_of": "Tuesday 15 December close",
+    "scale": "For scale: on most days a big market index moves less than 1%. A 2% day is big, and 5% or more is rare.",
+    "rows": [
+      {
+        "place": "India",
+        "move": "Nifty 50 down 0.12% to 25,900.60 and Sensex down 0.17%, as bank shares fell about 0.5% while carmakers rose 0.8%. The rupee rose 0.2% to 92.00 a dollar on cheaper oil and the US trade deal."
+      },
+      {
+        "place": "US",
+        "move": "S&P 500 down 1.30%, a sizeable fall though short of a 2% day, and the tech-heavy Nasdaq down 0.87% after wholesale prices outside food and energy rose twice as fast as expected, raising the odds of another Fed rate rise. The Dow fell 1.62%, wiping out its gains for the year."
+      },
+      {
+        "place": "Taiwan and Korea",
+        "move": "Taiwan's market fell about 2.5% and Korea's Kospi about 2.4% during the day, as chip stocks slid on Nvidia's China pause and worries about AI spending."
+      },
+      {
+        "place": "Oil",
+        "move": "Brent crude down 1.2% to about $83.75 a barrel on Tuesday, per PTI."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Kotak Neo, 15 Dec",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-15-december-2026-bse-sensex-and-nifty-50-end-in-negative-broader-markets-finish-mixed/"
+      },
+      {
+        "name": "The Sen Times (PTI), 15 Dec",
+        "url": "https://thesentimes.com/rupee-rises-17-paise-to-settle-at-92-against-us-dollar/"
+      },
+      {
+        "name": "The Motley Fool via Yahoo Finance, 15 Dec",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-223817737.html"
+      },
+      {
+        "name": "Reuters via Free Malaysia Today, 15 Dec",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/asia-stocks-hit-three-week-low-as-nvidia-oracle-add-to-ai-worries"
+      }
+    ]
+  },
+  "money_story": {
+    "title": "Wholesale prices fell. So why did stocks drop?",
+    "body": "On Tuesday the US published its producer price index for November, which tracks what businesses charge each other before goods reach shops. The headline number fell 0.1%, the first monthly fall since June, mostly because petrol got 15.6% cheaper. Good news, you'd think. Stocks fell anyway. The reason sits one line lower: prices excluding food and energy rose 0.4% in a month, twice the 0.2% forecasters expected, and were 4.9% higher than a year earlier. Investors care about that line because it shows whether price rises are spreading beyond oil. As Monday's paper reported, the Fed raised rates on 9 December to a range of 4.00% to 4.25%. After Tuesday's data, markets put the odds of another quarter-point rise at its next meeting at about 80%, according to FXStreet. Higher rates make borrowing dearer and make profits far in the future worth less today, which hurts companies valued on those future profits. Oracle jumped about 10% on strong results and still couldn't lift the market: the Dow fell 1.62% and gave back all its gains for 2026.",
+    "takeaway": "The market looks past the price that moved most to the price that will keep moving. Energy swings with wars and weather; everything else tells you whether inflation has settled in.",
+    "term": {
+      "word": "Core inflation",
+      "meaning": "Inflation with food and energy taken out, because their prices jump around for reasons that often reverse. Central banks watch it to see the underlying trend. Example from Tuesday: US producer prices overall fell 0.1% in November, but core rose 0.4%. Cheaper petrol hid the fact that most other prices were still climbing."
+    },
+    "sources": [
+      {
+        "name": "FXStreet, 15 Dec",
+        "url": "https://www.fxstreet.com/analysis/us-ppi-surprise-fuels-80-fed-rate-hike-odds-gold-reclaims-3-700-as-bitcoin-slides-below-45-000-202612151735"
+      },
+      {
+        "name": "The Motley Fool via Yahoo Finance, 15 Dec",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-223817737.html"
+      }
+    ]
+  },
+  "whats_new": [
+    {
+      "name": "Skydive",
+      "maker": "OpenAI, 14 Dec",
+      "what": "A mode in the ChatGPT Mac app where ChatGPT watches your screen and clicks, types and switches apps while you talk or type. Moving your mouse takes back control.",
+      "why": "Speed. OpenAI says it responds 17 to 26 times faster than ChatGPT's earlier computer control, and finishes benchmark tasks in about 2 minutes instead of 11.",
+      "verdict": "Real but expensive. The Deep View calls it 'incredibly token hungry': by OpenAI's own figures, a Pro 100 plan's whole weekly allowance buys about 5 hours.",
+      "try": "Only on ChatGPT Pro (outside the UK, EU and Switzerland for now) or Business Premium, on a Mac. Windows is 'coming soon'.",
+      "sources": [
+        {
+          "name": "OpenAI, 14 Dec",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "name": "The Deep View",
+          "url": "https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai"
+        }
+      ]
+    },
+    {
+      "name": "Gemini agent and Gemini 4 Live",
+      "maker": "Google, 14 Dec",
+      "what": "A new Agent tab in the Gemini app that keeps one running conversation, sends a morning briefing from your Gmail and Calendar, and runs web errands in the background. Gemini Live can now start a task from a voice or video chat and keep going after you hang up.",
+      "why": "It's Google's answer to Meta's Muse and OpenAI's agents, built on top of the apps people already use.",
+      "verdict": "Promising, with a privacy cost: it can use your saved logins. Purchases and sent messages need your confirmation.",
+      "try": "The agent is rolling out in the US, Canada, Australia and South Korea, with more countries early next year. Gemini Live's upgrade is worldwide on Android and iOS, so you can try that in India.",
+      "sources": [
+        {
+          "name": "The Decoder, 14 Dec",
+          "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
+        },
+        {
+          "name": "The Neuron, 15 Dec",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Claude Home Screen widgets",
+      "maker": "Anthropic, beta, 14 Dec",
+      "what": "Describe a widget and Claude builds it for your iPhone or iPad Home Screen: your next meeting with a join button, a launch countdown with open tasks, a pickleball scoreboard.",
+      "why": "It turns a chatbot into a small app builder for people who don't code, which is interesting if you design products.",
+      "verdict": "Real but limited. Each widget can use one connected app, refreshes every 15 to 60 minutes, and stops if you don't open Claude for a week.",
+      "try": "Pro, Max or Ultra plan, iOS 26.4 or later. Long-press the Home Screen, tap Edit, then Add Widget under Claude.",
+      "sources": [
+        {
+          "name": "MacRumors, 14 Dec",
+          "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/"
+        }
+      ]
+    },
+    {
+      "name": "Kling 4.5 Preview",
+      "maker": "Kuaishou's Kling AI, 14 Dec",
+      "what": "A video model that makes clips of up to 45 seconds in one go, with dialogue, lip sync and sound. A cheaper 480p Draft Mode lets you preview before paying for 1080p.",
+      "why": "Draft Mode is the design idea: sketch cheaply, then render only the shots you keep.",
+      "verdict": "A preview, and the quality claims are Kling's own.",
+      "try": "If you have a Kling subscription, it's on the website now.",
+      "sources": [
+        {
+          "name": "TechNode, 15 Dec",
+          "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "who": "Piyush Goyal",
+      "role": "India's commerce minister",
+      "quote": "there is no commitment, it's an intention.",
+      "context": "Answering Rahul Gandhi's question about the $500 billion of US purchases in the trade deal (story 1).",
+      "url": "https://theprint.in/politics/boeing-data-oil-how-piyush-goyal-countered-rahul-gandhis-5-questions-on-india-us-trade-deal/3127183/"
+    },
+    {
+      "who": "Dan Lahav",
+      "role": "Co-founder and CEO, Irregular",
+      "quote": "We need to advance our ability to defend and maintain control faster than AI advances its ability to cause harm.",
+      "context": "On his firm's $200 million raise on Tuesday, a day after reports of an AI-assisted hacking wave on US agencies (story 3).",
+      "url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/"
+    },
+    {
+      "who": "Dean Ball",
+      "role": "AI policy writer",
+      "quote": "loss of control is a binary condition: a deployer either has control over their agents, or it does not.",
+      "context": "In an essay published on OpenAI's site, which notes the views are his own, arguing that insurers could price the risk of AI labs losing control of their agents.",
+      "url": "https://openai.com/index/is-insurance-the-answer/"
+    },
+    {
+      "who": "Thibault Sottiaux",
+      "role": "Head of core product and platform, OpenAI",
+      "quote": "As the models become more intelligent and capable, we also deeply feel the limitations of today's systems of interactions.",
+      "context": "Explaining Skydive, OpenAI's voice-driven computer control, to The Deep View.",
+      "url": "https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai"
+    }
+  ],
+  "mba": {
+    "read": {
+      "title": "The case: do you let rivals' AI live inside your app?",
+      "body": "You run WhatsApp. Startups like Instinct and Twin have built personal AI assistants that people message through your business platform. On 23 November you launched Meta's own agent, Muse, in the UK. On 14 December you began removing outside personal assistants from WhatsApp in most countries. That same day Britain's competition regulator, the CMA, five days into an investigation, ordered you to keep rivals on the terms they had on 8 December. The European Commission did much the same in June. Twin's chief executive, Hugo Mercier, says you are trying to kill rivals. Meta says 'there is no reason for the CMA to intervene', and that the regulator wrongly treats WhatsApp's business tools as a key route for chatbots. Is a platform protecting its product, or using its reach to pick the winner in AI assistants?",
+      "source": {
+        "name": "The Next Web, 14 Dec",
+        "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"
+      }
+    },
+    "learn": {
+      "title": "Days sales outstanding",
+      "body": "Monday's first issue taught vendor financing. Here is how it shows up in the accounts. The Financial Times reports that Nvidia gave Amazon 364 days to pay for its most advanced chips, worth tens of billions of dollars, and gave Meta 90 days. Days sales outstanding, or DSO, measures how long a company waits, on average, to be paid after it sells something. TNW reports Nvidia's DSO rose from 45 to 60 days in a single quarter. Why care? A sale is booked as revenue on delivery, but the cash arrives later, and the wait costs money: The Company Chronicle works out that waiting a year on $10 billion, with one-year Treasury bills paying 4.69%, gives up about $470 million of interest. Rising DSO can mean a firm is being generous to keep its biggest customers. Amazon and Meta both design their own chips, so Nvidia has reason to keep them happy.",
+      "note": "The FT report was read through TNW and The Company Chronicle, which use different measures of Nvidia's receivables."
+    },
+    "question": {
+      "prompt": "Should a messaging app be allowed to favour its own AI assistant over rivals' on its own platform?",
+      "side_a": "Meta built WhatsApp and pays to run it; forcing it to host competitors punishes the company that made the audience.",
+      "side_b": "When billions of conversations run through one app, letting its owner choose which AI assistant gets in decides the market before users can."
+    }
+  },
+  "blind_spot": "No product or design story today: Figma's recent updates date from 3 to 10 December, and nothing newer held up. The IndiGo story relies on aggregators of NDTV, IANS and PTI because CNBC's and Reuters' pages didn't open, and the Nvidia story rests on Reuters' unnamed sources. The Asian market moves are mid-session figures. Left out: OYO's IPO closed about 1.89 times subscribed by IPO Watch's last count, with listing due Friday; Perplexity and Exa raised at $35 billion and $7 billion; and India's expected trade deal with the EU, which deserves its own look when it's signed."
+}
