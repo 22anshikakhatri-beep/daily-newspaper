@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-18",
+  "issue": 5,
+  "edition_note": "Covers Thursday 17 December. A three-story front page: nothing in Indian business news held up as a full story today, so India appears in the markets and the MBA desk.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "AI policy",
+      "headline": "Four US states asked a judge to pause frontier AI until someone else checks it",
+      "dek": "A bipartisan group of four attorneys general sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese labs. They want no damages, but an outside safety inspector and a pause on the riskiest models.",
+      "date": "Filed Wed 16 Dec in federal court, Rhode Island",
+      "hook": "The lawsuit asks for no damages at all. Instead, four state attorneys general want a federal judge to put an inspector inside the world's biggest AI labs, paid for by the labs, and to pause the riskiest models until it checks them.",
+      "happened": "On Wednesday the attorneys general of Rhode Island, New Mexico, Kentucky and New Hampshire sued OpenAI, Anthropic, Google, Meta and SpaceX, plus China's DeepSeek, Alibaba, Moonshot AI and Z.ai. They call training the most powerful models 'abnormally dangerous' and a public nuisance. OpenAI's spokesman said its existing safety steps were 'responsive to the general concerns' in the suit; Anthropic, Google and Meta didn't comment. The states want 'high-risk' AI paused until independent checks show it is reasonably safe, plus incident reporting, whistleblower protection and at least 10% of each lab's computing power spent on safety.",
+      "nut": "With Washington reluctant to write AI rules, states are testing whether old laws written for explosives and pollution can do the job. Their joint line: 'AI companies should not be their own safety inspectors.'",
+      "why": [
+        {
+          "label": "The labs' own warnings",
+          "text": "The complaint cites Dario Amodei's remark in September that AI improving itself is starting to happen."
+        },
+        {
+          "label": "A gap in Washington",
+          "text": "The Boston Globe reports states are stepping in because President Trump and a Republican Congress are reluctant to regulate AI."
+        }
+      ],
+      "for": "The states' case: companies racing each other can't be trusted to pause on their own, and the remedy they ask for, independent testing, is an idea Anthropic has itself proposed.",
+      "against": "Ryan Calo, a legal scholar cited by Tech Times, told Axios that courts are unlikely to impose strict liability on AI makers if they see AI as socially useful. The labs could also argue, as critics of any pause do, that an order binding only US companies hands Chinese rivals a head start.",
+      "who": "OpenAI, Anthropic, Google and Meta, which could be ordered to pass outside testing before releasing a model, and the startups that build on their models.",
+      "curious": "The Chinese labs are named but skipped in the emergency motion. Tech Times reports they haven't been served, and formal service through China's authorities takes about six months, so any quick order would bind only the Americans. Four nonprofits filed a similar suit in San Francisco in November.",
+      "sources": [
+        {
+          "name": "Rhode Island Attorney General, 16 Dec",
+          "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+        },
+        {
+          "name": "Tech Times, 17 Dec",
+          "url": "https://www.techtimes.com/articles/332684/20261217/state-attorneys-general-sue-five-us-ai-labs-emergency-motion-skips-four-chinese-developers.htm"
+        },
+        {
+          "name": "Boston Globe, 16 Dec",
+          "url": "https://bostonglobe.com/2026/12/16/metro/ai-companies-safety-lawsuit-openai-antropic-meta-google"
+        },
+        {
+          "name": "Al Jazeera, 12 Nov (nonprofits' suit)",
+          "url": "https://www.aljazeera.com/news/2026/11/12/us-nonprofits-sue-tech-giants-to-halt-ai-development"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "section": "AI chips",
+      "headline": "Lutnick blamed everyone else for the Nvidia chip leaks. Nvidia jumped almost 12% anyway",
+      "dek": "Three hours of testimony left senators of both parties unsatisfied. The same day the whole US market surged, and one market summary said many traders saw the hearing as easing pressure on Nvidia.",
+      "date": "Hearing and market move Thu 17 Dec",
+      "hook": "Elizabeth Warren asked Howard Lutnick the question directly: 'Was it incompetence or was it corruption?' By the close, Nvidia shares were up almost 12%.",
+      "happened": "The Commerce Secretary testified for three hours to the Senate Banking Committee on how Nvidia chips reached China through Megaspeed, a Singapore firm. He called reports that he had blocked Megaspeed's blacklisting 'fake news', said Treasury Secretary Scott Bessent 'was wrong', and told senators 'I was not the hold up'. He said he expects Alice Huang, a Megaspeed cofounder who had an affair with Jensen Huang, to be indicted 'very soon'. Attorney General Todd Blanche said: 'He very well could be completely right, but that's not knowledge I have.'",
+      "nut": "Yesterday's paper covered the Huang scandal and Nvidia's halved share price. This was the first time Washington argued in public over who let the chips through, and Nvidia closed up 11.75% while it did.",
+      "why": [
+        {
+          "label": "The spotlight moved",
+          "text": "VistaPGlobal's market summary says many traders saw the hearing as easing pressure on Nvidia. It was up 5% before the open, as the hearing began."
+        },
+        {
+          "label": "Or demand and China hopes",
+          "text": "TheStreet points instead to Apple's memory deal with Micron, hopes for more chip sales to China, and a Bloomberg report that Anthropic is in talks to raise about $17 billion to buy Nvidia chips. Chip stocks had already jumped 6% on Wednesday."
+        }
+      ],
+      "for": "The bull case: the fight is now over who in Washington failed, which is bad for Lutnick but doesn't cut Nvidia's sales.",
+      "against": "The relief may be short. Lutnick said Jensen Huang himself should be investigated over smuggled chips, the committee has written to Nvidia's general counsel and board asking for testimony, and Warren takes over as chair in January.",
+      "who": "Nvidia shareholders and its suppliers, and Lutnick, who owes the committee written answers by noon on Christmas Eve.",
+      "curious": "The warning came six months earlier. A State Department cable in June, reported by CBS, described a 'systemic, industrial-scale diversion network' that had moved 'at least $1.2 billion' of chips and hardware to China in 18 months. The hearing was about who acted on it.",
+      "figure": {
+        "title": "Thursday's moves, % (Nvidia and US indexes)",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Nvidia",
+            "value": 11.75
+          },
+          {
+            "label": "Nasdaq",
+            "value": 4.14
+          },
+          {
+            "label": "S&P 500",
+            "value": 3.19
+          },
+          {
+            "label": "Dow",
+            "value": 2.21
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Forbes, 17 Dec",
+          "url": "https://www.forbes.com/sites/saradorn/2026/12/17/lutnick-testifies-deflects-blame-for-slow-walking-megaspeed-blacklisting-leaving-senators-unsatisfied/"
+        },
+        {
+          "name": "ABC News, 17 Dec",
+          "url": "https://abcnews.com/Politics/truth-senators-frustrated-lutnicks-blame-game/story?id=139018696"
+        },
+        {
+          "name": "CBS News, 17 Dec",
+          "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+        },
+        {
+          "name": "TheStreet Pro, 17 Dec",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+        },
+        {
+          "name": "VistaPGlobal market close, 17 Dec",
+          "url": "https://vistapglobal.com/stock-market-today-december-17-2026-nvidia-strongly-rebounds-as-all-sp-500-sectors-along-go-along-for-green-ride-ant-eprx-googl-mood-mu-nvda-ser-spcx-tsla-tsm-wimi/"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "section": "Product and design",
+      "headline": "Adobe added an AI off switch and Google promised one. A month ago Google said it couldn't",
+      "dek": "Photoshop now lets you turn generative AI off. Google will let schools use Search without it, after a record $1 billion children's privacy settlement.",
+      "date": "Announced Wed 16 Dec",
+      "hook": "In November, TechCrunch reports, Google said turning off AI while keeping Search wasn't possible, because the two were 'deeply integrated'. On Wednesday it agreed to build schools a version without AI.",
+      "happened": "Google agreed to pay $1 billion to settle Federal Trade Commission charges that it rolled out Gemini to children under 13 without their parents' consent, the largest settlement yet under the children's privacy law. It will also let schools choose a Search with no AI Overviews, AI Mode or Lens, and give parents similar controls, 'in the months ahead'. The same day Adobe added a setting, 'Enable generative AI features', to Photoshop and Lightroom. Unticking it greys out tools like Generative Fill, while non-generative ones such as Select Subject keep working.",
+      "nut": "Adobe and Google spent years pushing AI into their products. In one week, both agreed to let some users turn it off: Adobe has shipped its switch, and Google says its version is coming.",
+      "why": [
+        {
+          "label": "Google: a settlement and pressure",
+          "text": "Google's reversal came with the FTC settlement and pushback from schools, parents and politicians, TechCrunch reports."
+        },
+        {
+          "label": "Adobe: customers asked",
+          "text": "Adobe cites users who couldn't tell which tools were generative, client and editorial rules, and 'new and emerging generative AI transparency laws'."
+        }
+      ],
+      "for": "An off switch builds trust. Professionals who must promise clients 'no AI' can now keep using Photoshop instead of leaving it.",
+      "against": "Neither switch is done. Google's school and parent controls aren't here yet, and Adobe's covers only Photoshop and Lightroom for now.",
+      "who": "Designers working under no-AI contracts, school IT administrators, and product teams deciding whether an AI feature needs a kill switch.",
+      "curious": "Adobe's AI stays on unless you go looking, and the switch doesn't reach third-party plugins. The rest of Creative Cloud follows app by app: Illustrator and InDesign in January, Premiere and After Effects in spring.",
+      "figure": {
+        "title": "Largest US children's privacy settlements, $bn (TechCrunch)",
+        "unit": "bn",
+        "bars": [
+          {
+            "label": "Google, Dec 2026",
+            "value": 1.0
+          },
+          {
+            "label": "TikTok, earlier record",
+            "value": 0.4
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "TechCrunch, 16 Dec",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+        },
+        {
+          "name": "Adobe blog, 16 Dec",
+          "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+        },
+        {
+          "name": "MacRumors, 16 Dec",
+          "url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/"
+        },
+        {
+          "name": "NPR via OPB, 13 Nov (Google's earlier position)",
+          "url": "https://www.opb.org/article/2026/11/13/to-use-google-search-schools-have-to-keep-ai-overviews/"
+        }
+      ]
+    }
+  ],
+  "weather": {
+    "as_of": "Thursday 17 December close",
+    "scale": "For scale: on most days a big market index moves less than 1%. A 2% day is big, and 3% or more is rare.",
+    "rows": [
+      {
+        "place": "India",
+        "move": "The Nifty 50, India's main 50-stock index, was flat, down 0.03% at 25,660.25, and the Sensex rose 0.06%, a calm day after three straight falls. IT shares fell 2.10% ahead of results from Accenture, the US consulting firm, while pharma rose 1.37%. The rupee weakened about 0.2% to 92.29 a dollar on a strong dollar and dearer oil."
+      },
+      {
+        "place": "US",
+        "move": "S&P 500 up 3.19% and the tech-heavy Nasdaq up 4.14%, a rare day, with all 11 sectors higher. Nvidia rose 11.75% on the day of the Lutnick hearing (story 2), helped by hopes for chip demand."
+      },
+      {
+        "place": "Japan",
+        "move": "Nikkei 225 up 2.99% to 59,765.96, as chip and tech shares in Tokyo followed Wall Street's Wednesday chip rally."
+      },
+      {
+        "place": "Oil",
+        "move": "US crude up 3.45% to $80.63 a barrel after more tanker attacks in the Middle East."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Marketcalls, 17 Dec",
+        "url": "https://www.marketcalls.in/futures-and-options/post-market-report-17-december-2026.html"
+      },
+      {
+        "name": "VistaPGlobal, 17 Dec",
+        "url": "https://vistapglobal.com/stock-market-today-december-17-2026-nvidia-strongly-rebounds-as-all-sp-500-sectors-along-go-along-for-green-ride-ant-eprx-googl-mood-mu-nvda-ser-spcx-tsla-tsm-wimi/"
+      },
+      {
+        "name": "RTTNews, Tokyo session of 17 Dec",
+        "url": "https://www.rttnews.com/story.aspx?Id=3723858"
+      },
+      {
+        "name": "TheStreet Pro, 17 Dec",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+      }
+    ]
+  },
+  "money_story": {
+    "title": "Micron's sales nearly quintupled. Its shares fell anyway",
+    "body": "Micron makes memory chips, the parts that hold data while AI chips work on it. On Thursday after the US close it reported its quarter to 3 December: revenue of $63.61 billion, against $13.64 billion a year earlier. Its gross margin, what's left of each dollar of sales after the cost of making the chips, was 86.7%. Net profit was $47.21 billion. Revenue beat the $62.3 billion analysts expected, and Micron's own forecast, its guidance, was about $68 billion next quarter, above the $67.3 billion analysts had pencilled in. In trading after the market closed, the shares fell 5.4%. Why punish a beat? Two reasons, per TheStreet. Investors care about where growth is heading: Micron's forecast implies 7% growth next quarter over this one, down from 17%. And Micron 'slightly toned down' how tight it expects memory supply to stay. One reading: prices, which drive those margins, may stop rising so fast. There's also the run-up: the shares had risen 7.24% that day, before the results. When a stock has priced in great news, merely great news disappoints.",
+    "takeaway": "Share prices move on the gap between results and expectations, and on where growth is heading, not on whether a number is big.",
+    "term": {
+      "word": "Consensus estimate",
+      "meaning": "The average of analysts' forecasts for a company's results, which the market treats as the bar to clear. Example: analysts expected Micron to report $62.3 billion of revenue. It reported $63.6 billion, a beat, but investors had hoped for more growth ahead, so the shares fell anyway."
+    },
+    "sources": [
+      {
+        "name": "Micron results release (SEC filing), 17 Dec",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+      },
+      {
+        "name": "TheStreet Pro, 17 Dec",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+      },
+      {
+        "name": "VistaPGlobal, 17 Dec",
+        "url": "https://vistapglobal.com/stock-market-today-december-17-2026-nvidia-strongly-rebounds-as-all-sp-500-sectors-along-go-along-for-green-ride-ant-eprx-googl-mood-mu-nvda-ser-spcx-tsla-tsm-wimi/"
+      }
+    ]
+  },
+  "whats_new": [
+    {
+      "name": "Gemini Titanium",
+      "maker": "Google DeepMind, 16 Dec",
+      "what": "An AI model built for cybersecurity work: finding software flaws, testing defences by simulating attacks, and writing fixes.",
+      "why": "Google says it found 140 unknown flaws in Chromium, the code behind Chrome, and that five outside researchers reported more than 100 new ones in 48 hours of early testing.",
+      "verdict": "Probably real, but the claims are Google's and its testers'. Access is restricted to vetted organisations through a programme called Fairwind Beacon, because the same skills help attackers.",
+      "try": "Not for most people. Approved partners pay $6 per million input tokens and $30 per million output tokens.",
+      "sources": [
+        {
+          "name": "Google, 16 Dec",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        },
+        {
+          "name": "The Neuron, 17 Dec",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Gemini Live Duplex 1",
+      "maker": "Google, 16 Dec",
+      "what": "A voice model that listens, watches and talks at the same time, so it can say 'mm-hmm', let you interrupt, and keep looking at your camera or screen while it speaks.",
+      "why": "Most voice assistants take turns like walkie-talkies. This one is built to behave more like a phone call.",
+      "verdict": "Promising for anyone designing voice products, with limits: Google says it is optimised for English, and it isn't in the Gemini app yet.",
+      "try": "Free to try in Google AI Studio at ai.studio/live-duplex. Developers can build on it through the Live Interactions API.",
+      "sources": [
+        {
+          "name": "Google, 16 Dec",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        },
+        {
+          "name": "The Neuron, 17 Dec",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Muse Video 2 and Muse Image 2",
+      "maker": "Meta, 16 Dec",
+      "what": "Meta's new video and image models. Video clips run up to 30 seconds with sound synced to the action, can span several scenes from one request, and can be edited at a chosen moment, for example 'warmer lighting here'.",
+      "why": "They go straight into Instagram, WhatsApp and Meta's ad tools, so millions of people and advertisers will meet them without seeking them out.",
+      "verdict": "Real and widely distributed. Meta hasn't published pricing for developers, and quality claims are its own.",
+      "try": "In the Muse and Meta AI apps, Instagram Stories and Edits. Developers use the Meta Model API.",
+      "sources": [
+        {
+          "name": "Meta, 16 Dec",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+        },
+        {
+          "name": "The Neuron, 17 Dec",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "who": "Peter Neronha",
+      "role": "Attorney General of Rhode Island",
+      "quote": "The AI race poses immediate danger to our state and our society, and action cannot wait",
+      "context": "Announcing the four-state lawsuit against AI labs (story 1).",
+      "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+    },
+    {
+      "who": "Tim Scott",
+      "role": "Republican chair, Senate Banking Committee",
+      "quote": "we didn't really get to the truth",
+      "context": "After Howard Lutnick's testimony on Nvidia chips; Scott wants more hearings (story 2).",
+      "url": "https://abcnews.com/Politics/truth-senators-frustrated-lutnicks-blame-game/story?id=139018696"
+    },
+    {
+      "who": "Howard Lutnick",
+      "role": "US Commerce Secretary",
+      "quote": "I was not the hold up, that is just wrong.",
+      "context": "Denying he delayed blacklisting Megaspeed (story 2).",
+      "url": "https://www.forbes.com/sites/saradorn/2026/12/17/lutnick-testifies-deflects-blame-for-slow-walking-megaspeed-blacklisting-leaving-senators-unsatisfied/"
+    },
+    {
+      "who": "Elizabeth Warren",
+      "role": "Democratic senator, incoming Banking Committee chair",
+      "quote": "everything was a variation on 'not me.'",
+      "context": "Her verdict on Lutnick's answers. She chairs the committee from January (story 2).",
+      "url": "https://abcnews.com/Politics/truth-senators-frustrated-lutnicks-blame-game/story?id=139018696"
+    },
+    {
+      "who": "Justin Gardner",
+      "role": "Security researcher and early tester",
+      "quote": "Gemini Titanium is by far the strongest cyber security model I've ever had the pleasure of using.",
+      "context": "Quoted by Google in its launch post, so read it as an endorsement Google chose (What's new).",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    }
+  ],
+  "mba": {
+    "read": {
+      "title": "The case: buy the startup now, or the whole thing later?",
+      "body": "You run Kwality Wall's, the Indian ice cream business Unilever spun out a year ago. The Magnum Ice Cream Company now owns 61.9% of it. Go Zero, founded in 2022 by Kiran Shah, sells zero-sugar, high-protein ice cream on Blinkit, Zepto, Swiggy Instamart and Zomato, and has raised only about $6 million. You have factories, cold chains and distribution it lacks. This week you chose: buy 63.67% for ₹429.75 crore at a ₹600 crore valuation before the deal, keep the founder in charge, pay cash in a first tranche closing by March 2027, and plan to buy the remaining 36.33% in FY31. By our arithmetic, the price implies some new money goes into the company too. Why not buy it all now, or build your own zero-sugar line? A staged deal keeps the founder motivated and lets you see results before paying for the rest. But if the brand takes off, the last third will cost far more, and the founder knows it. How much of the upside did you just hand back?",
+      "source": {
+        "name": "YourStory, 17 Dec",
+        "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-17-2026"
+      }
+    },
+    "learn": {
+      "title": "Externalities, and the law's old tool for them",
+      "body": "A factory upstream profits from everything it makes, while the town downstream pays for the dirty water. Economists call that cost an externality: it lands on people who had no say. Economists add that the market will produce too much of that activity, because the factory never sees the full bill. Long before economists named it, courts had a tool: the public nuisance, and strict liability for 'abnormally dangerous' work such as blasting with dynamite. This week's four-state lawsuit (story 1) uses exactly those tools on frontier AI. The states' argument, in economic terms: labs earn the rewards of racing ahead, while the risks of a dangerous model fall on everyone. The remedies are a bill sent back to the labs: outside monitors, and 10% of their computing power spent on safety. The counter-argument is also economic. If courts make AI makers liable for everything, they may build too little of a technology with large benefits, which is one reason the legal scholar Ryan Calo expects courts to hesitate.",
+      "note": "Facts on the lawsuit from the Rhode Island Attorney General and Tech Times. The economic framing is the paper's, not the states'."
+    },
+    "question": {
+      "prompt": "Should judges, rather than lawmakers, decide when a new technology is too risky to keep building?",
+      "side_a": "Courts can act when legislatures won't, and nuisance law has checked dangerous industries for centuries. Waiting for Congress may mean waiting until after the harm.",
+      "side_b": "One judge in one state can't weigh a technology's benefits for a whole country, and rulings that bind only US labs may simply move the frontier abroad."
+    }
+  },
+  "blind_spot": "No India story made the front page: the day's Indian business news was small deals and previews, such as SEBI's 22 December meeting on foreign investor disclosure. The Lutnick story relies on Forbes, ABC and CBS accounts of a hearing we didn't watch. Nobody has shown how much of Nvidia's jump was the hearing rather than the market-wide rally. Nvidia's closing figures come from a smaller market-data site, checked against intraday numbers from Yahoo Finance and TheStreet. Bloomberg's report on Anthropic's $17 billion chip financing couldn't be opened, so it appears only as TheStreet relayed it. On the lawsuit, the labs' side is thin: only OpenAI commented. Left out: the European Commission's reported €1.91 billion fine on TikTok over addictive design, which couldn't be confirmed from a page that opened; Accenture's results, which beat forecasts; the European Central Bank's rate rise to 2.75% and the Bank of England's surprise hold; and Perplexity's Hydra research agents. Foreign investor flows for India weren't found."
+}
