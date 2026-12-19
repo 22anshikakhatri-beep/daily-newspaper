@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-19",
+  "issue": 6,
+  "edition_note": "Covers Thursday 17 and Friday 18 December. Four stories today, one of them from India.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "AI chips",
+      "headline": "A day after senators grilled Lutnick, the US blacklisted 47 firms, with cloud renters in China's neighbours at the centre",
+      "dek": "The new names include Megaspeed's Indonesian arm and Singapore and Malaysia cloud firms accused of renting computing power to Chinese users. Only three of the entries are under China itself.",
+      "date": "Announced Fri 18 Dec; formal notice due Tue 22 Dec",
+      "hook": "By Senator Chris Van Hollen's count, the US had added seven companies to its main trade blacklist all year. On Friday it added 47.",
+      "happened": "The Commerce Department put 47 entities in 12 countries and territories on its Entity List, a day after Commerce Secretary Howard Lutnick faced the Senate Banking Committee. Selling them US technology now needs a licence, which officials will presume to refuse. The list includes Megaspeed's Indonesian arm (Megaspeed itself was listed on 23 November) and Aolani Cloud and ZData in Malaysia and Singapore. Megaspeed says its business is lawful; the rule doesn't accuse Nvidia.",
+      "nut": "The gap being closed isn't chips smuggled in boxes. Several firms are cited for providing computing power to 'remote end users of concern': renting US chips in Southeast Asian data centres to customers who can't buy them.",
+      "why": [
+        {
+          "label": "Political heat",
+          "text": "Van Hollen contrasted this year's seven with 494 in 2024, as CNBC quoted him, and CSIS counted a gap of at least eight months without additions into mid-2026. Commerce didn't link Friday's timing to the hearing."
+        },
+        {
+          "label": "A loophole that moved",
+          "text": "November rules already require licences to ship top AI chips to several Southeast Asian countries. Renting needs no shipment, so listing the renters covers what those rules miss."
+        }
+      ],
+      "for": "Going after cloud middlemen targets how US chips actually reach Chinese users today, and a presumption of denial works close to a ban.",
+      "against": "Lists chase names while networks re-form: Megaspeed was listed four weeks ago and an affiliate needed listing now. Shipments already on their way can arrive under the old terms until 19 January.",
+      "who": "Cloud renters named on the list, such as Aolani Cloud, ZData and Singapore's Novagate Cloud with five affiliates, plus Ubitus, a Tokyo cloud company Nvidia has backed, listed with Taiwanese names.",
+      "curious": "Singapore has 13 entries, Taiwan 12 and Malaysia 9; China has three, though some firms appear under more than one place. The full legal text, with every name and address, is published only on Tuesday.",
+      "figure": {
+        "title": "Entries on Friday's list, by place (TNW)",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Singapore",
+            "value": 13
+          },
+          {
+            "label": "Taiwan",
+            "value": 12
+          },
+          {
+            "label": "Malaysia",
+            "value": 9
+          },
+          {
+            "label": "China",
+            "value": 3
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Next Web, 18 Dec",
+          "url": "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities"
+        },
+        {
+          "name": "IANS via Social News XYZ, 18 Dec",
+          "url": "https://www.socialnews.xyz/2026/12/18/us-blacklists-47-entities-including-megaspeed-indonesia-over-ai-chip-diversion-to-china/"
+        },
+        {
+          "name": "ExplainX, 18 Dec (Van Hollen figures, citing CNBC)",
+          "url": "https://explainx.ai/blog/commerce-47-entity-list-megaspeed-indonesia-aolani-zdata-lutnick-van-hollen-december-2026"
+        },
+        {
+          "name": "CSIS, 29 June",
+          "url": "https://www.csis.org/analysis/entity-list-additions-cool-their-slowest-pace-2008"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "section": "AI and science",
+      "headline": "Claude agents proposed 270 biology hypotheses. Anthropic will pay scientists up to $100 million to test them",
+      "dek": "Four have early support from Anthropic's own lab. None has been peer reviewed, and at least one may not be new.",
+      "date": "Published Thu 17 Dec",
+      "hook": "Some viruses, Anthropic's agents suspect, read their genetic code eight or more letters at a time instead of the usual three. Nobody has shown it yet. That's the point.",
+      "happened": "On Thursday Anthropic published Claude Conjectures, an open catalog of 270 biology claims. Thousands of Claude agents spent about two months on public DNA and protein data, producing about 2.3 million leads; other agents checked them, and human scientists refined the best into the final 270, Tech Times reports. Academic and nonprofit labs can apply for $120,000 in cash plus $100,000 in Claude credits per conjecture, from a pot of up to $100 million, and must publish results within six months, failures included. Anthropic's own lab reports early evidence for four.",
+      "nut": "Most AI-for-science announcements claim a discovery. This one hands over 270 guesses and asks other people to try to break them.",
+      "why": [
+        {
+          "label": "Better models",
+          "text": "Matt Durrant, who co-leads the lab, told Fortune output jumped when a new model and tools arrived about two months ago."
+        },
+        {
+          "label": "Scientists as judges",
+          "text": "Grants put outside labs, which own their results and publish as they choose, in charge of deciding which ideas hold up, Anthropic says."
+        }
+      ],
+      "for": "Stanford's Michael Fischbach told Fortune the conjectures 'could have a massive impact'. Cheap hypotheses, an open catalog and published failures are good scientific habits.",
+      "against": "None is peer reviewed. All the technical paper's authors work for Anthropic, which has filed provisional patents on two findings, and one conjecture overlaps a 2014 doctoral thesis, Tech Times reports.",
+      "who": "Academic biology labs short of grant money, and rivals such as Isomorphic Labs, which raised $5 billion last month but has no drug in human trials, Fortune notes.",
+      "curious": "The four early successes aren't a fair score: three came from older, weaker models, the paper says. And funding all 270 at $220,000 each would cost $59.4 million, Tech Times notes, well under the $100 million headline.",
+      "sources": [
+        {
+          "name": "Anthropic, 17 Dec (method, grants)",
+          "url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "name": "Fortune, 17 Dec",
+          "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
+        },
+        {
+          "name": "Tech Times, 18 Dec",
+          "url": "https://www.techtimes.com/articles/332744/20261218/anthropic-posts-270-claude-biology-conjectures-only-four-have-lab-support-three-older-models.htm"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "section": "Product and design",
+      "headline": "Europe fined TikTok €1.91 billion for building a 'slot machine' and ordered it to switch off infinite scroll",
+      "dek": "The record penalty under the EU's platform law is for design choices, not content. TikTok must hand in a plan by May and says it will appeal.",
+      "date": "Fined Thu 17 Dec, Brussels",
+      "hook": "Henna Virkkunen reached for a casino: 'The app functions like a slot machine, that even minors can access 24/7.'",
+      "happened": "On Thursday the European Commission, where Virkkunen is the executive vice-president for tech, fined TikTok €1.91 billion under the Digital Services Act. It found TikTok failed to limit the effects of infinite scroll, autoplay and personalised feeds on users' wellbeing, especially minors'. TikTok must switch off infinite scroll and similar features, add screen-time breaks that work and keep minors off at night, with an action plan due by the end of May 2027. TikTok says it 'strongly disagrees' and will appeal.",
+      "nut": "Regulators usually fine platforms over data or what users post. This one fines a design pattern that product teams across the industry have copied.",
+      "why": [
+        {
+          "label": "The teen numbers",
+          "text": "The Commission says 15% of minors on TikTok spend more than four hours a day there, and 29% of 13 to 17 year olds spend far more time than they mean to, often at night."
+        },
+        {
+          "label": "Or politics",
+          "text": "TikTok argues the Commission acted for 'political reasons rather than objective evidence', TechCentral reports."
+        }
+      ],
+      "for": "Years of opt-in wellbeing tools didn't change the default, which is the feed. A new default is the only fix that reaches the teenager who never opens settings.",
+      "against": "Courts may disagree: in 2024 an EU court annulled Google's €1.49 billion AdSense fine. And the order has softened since February's preliminary findings, which reportedly covered the recommendation system.",
+      "who": "Teams that design endless feeds for Europeans, from short-video apps to news apps, and TikTok's 189 million EU users.",
+      "curious": "The money may never arrive. TikTok can pay provisionally or post a guarantee, and the cash reaches the EU budget only if the fine survives the courts, where cases took about 19 months on average in 2025.",
+      "figure": {
+        "title": "Largest Digital Services Act fines, € million (TechCentral)",
+        "unit": "",
+        "bars": [
+          {
+            "label": "TikTok, Dec 2026",
+            "value": 1910
+          },
+          {
+            "label": "AliExpress, 2026",
+            "value": 550
+          },
+          {
+            "label": "X, Dec 2025",
+            "value": 120
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "TechCentral.ie, 18 Dec",
+          "url": "https://www.techcentral.ie/tiktoks-e1-91bn-fine-dont-hold-your-breath-for-the-cash-or-the-end-of-infinite-scroll/"
+        },
+        {
+          "name": "PPC Land, 17 Dec",
+          "url": "https://ppc.land/eu-fines-tiktok-eur1-91bn-over-an-app-that-functions-like-a-slot-machine/"
+        },
+        {
+          "name": "Quartz, 17 Dec",
+          "url": "https://qz.com/tiktok-eu-fine-addictive-design-digital-services-act-121726"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "section": "India",
+      "headline": "India may let foreigners own 49% of its state banks. They'd still get only 10% of the vote",
+      "dek": "State bank shares jumped on reports of a bill due in Parliament's winter session. A year ago the government said it had no such plan.",
+      "date": "Reported Thu 17 and Fri 18 Dec",
+      "hook": "On 2 December 2025, India's junior finance minister told Parliament the government was 'not considering any proposal' to raise the foreign investment limit in state-run banks. On Friday, their shares jumped on reports that it will more than double it.",
+      "happened": "A Rajya Sabha bulletin lists the Banking Corporate Governance Reforms Bill, 2026, meant to 'reduce operational rigidities' and widen state banks' access to global capital. A CNBC-TV18 report, relayed by Upstox, said it would raise the foreign limit to 49% from 20%, with foreign voting rights capped at 10%. Private banks already allow 74%. Parliament's winter session starts on 21 December. The Nifty PSU Bank index rose 2.83%, and Bank of India was up 3.46% at one point.",
+      "nut": "The bill's stated aim is better access to global capital for state banks. The government wants that money without giving up control, and the 10% voting cap is how it hopes to get both.",
+      "why": [
+        {
+          "label": "Capital without control",
+          "text": "Foreign investors would get a bigger share of the profits, while the state keeps the say through the voting cap."
+        },
+        {
+          "label": "Or a signal",
+          "text": "One reading: the cap isn't binding yet. Foreign holdings at end-September were 12.27% at Canara Bank and 11.07% at SBI, below even today's 20%. Investors may be paying for a government readier to share."
+        }
+      ],
+      "for": "Long-term foreign owners bring capital, scrutiny and technology, and private banks show foreign money needn't mean foreign control.",
+      "against": "Why would a big investor supply up to 49% of the money for 10% of the say? And this is a report, not a bill text: nobody has published the 49% in writing.",
+      "who": "Shareholders in SBI, PNB, Bank of India and Canara Bank, and foreign pension and sovereign funds wanting India exposure.",
+      "curious": "The bulletin already lists the bill for 'consideration and passage' in the Rajya Sabha after the Lok Sabha approves it, though it hasn't been introduced, Free Press Journal notes.",
+      "sources": [
+        {
+          "name": "PTI via ETV Bharat, 18 Dec",
+          "url": "https://www.etvbharat.com/en/business/govt-to-introduce-bill-to-align-psu-banks-governance-with-modern-global-standards-enn26121708356"
+        },
+        {
+          "name": "Upstox, 18 Dec",
+          "url": "https://upstox.com/news/market-news/stocks/sbi-union-bank-shares-jump-as-report-on-higher-foreign-investment-limit-lifts-psu-bank-stocks/article-205273/"
+        },
+        {
+          "name": "Business Today, 18 Dec",
+          "url": "https://www.businesstoday.in/markets/stocks/story/boi-pnb-union-bank-indian-bank-sbi-shares-surge-on-fdi-limit-hike-report-key-details-574293-2026-12-18"
+        },
+        {
+          "name": "Free Press Journal, 18 Dec",
+          "url": "https://www.freepressjournal.in/business/government-eyes-major-banking-overhaul-proposed-49-fdi-limit-could-unlock-global-capital-for-psu-banks"
+        },
+        {
+          "name": "Business Standard, 2 Dec 2025 (earlier denial)",
+          "url": "https://www.business-standard.com/amp/industry/news/no-plan-to-lift-fdi-cap-in-public-sector-banks-beyond-20-mos-finance-125120200903_1.html"
+        },
+        {
+          "name": "Marketcalls, 18 Dec",
+          "url": "https://www.marketcalls.in/futures-and-options/post-market-report-18-december-2026.html"
+        }
+      ]
+    }
+  ],
+  "weather": {
+    "as_of": "Friday 18 December close",
+    "scale": "For scale: on most days a big market index moves less than 1%. A 2% day is big, and 3% or more is rare.",
+    "rows": [
+      {
+        "place": "India",
+        "move": "The Nifty 50, India's main 50-stock index, rose 0.58% to 25,808.10 and the Sensex 0.44%, a normal-sized rise that ended three days of falls. Pharma rose 1.64% as worries about US tariffs eased after India-US trade talks, and state banks rose 2.83% (story 4). The rupee slipped about 0.2% to 92.31 a dollar."
+      },
+      {
+        "place": "US",
+        "move": "S&P 500 up 1.5% to 7,301, a strong day, and the tech-heavy Nasdaq up 1.9%, the S&P's third straight gain of 1% or more and 5.9% over three days. All 11 sectors rose, led by energy and consumer shares, with Carnival's results lifting cruise lines on a day of record options expiry. Micron and Nike each fell about 6% after results."
+      },
+      {
+        "place": "Japan",
+        "move": "The Bank of Japan raised its interest rate to 1.5%, its highest in 31 years, as expected. The Nikkei 225 still rose 1.20% to 60,482.35, following Wall Street's chip rally, and the yen stayed weak at about 161 a dollar."
+      },
+      {
+        "place": "Oil",
+        "move": "Brent crude fell about 3% to $86.96 a barrel by India's close, giving back part of Thursday's roughly 4% jump; our sources gave no single cause. US crude ended little changed near $81."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Marketcalls, 18 Dec",
+        "url": "https://www.marketcalls.in/futures-and-options/post-market-report-18-december-2026.html"
+      },
+      {
+        "name": "TheStreet Pro, 18 Dec",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+      },
+      {
+        "name": "AP via La Nación, 18 Dec",
+        "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+      },
+      {
+        "name": "Reuters via Lufkin Daily News, 18 Dec",
+        "url": "https://lufkindailynews.com/news_reuters/business/asian-stocks-gain-after-us-tech-rally-yen-frail-as-boj-hikes/article_adff8876-0d9a-580c-bee9-387d2180eae0.html"
+      },
+      {
+        "name": "ChainCatcher, 18 Dec (Tokyo close)",
+        "url": "https://www.chaincatcher.com/en/article/2313996"
+      }
+    ]
+  },
+  "money_story": {
+    "title": "Nike says part of its shrinking is deliberate. Investors want to see the growth first",
+    "body": "Nike reported its quarter to 30 November on Thursday evening. Revenue fell 11% to $11.02 billion, a little below the $11.10 billion analysts expected. In Greater China it fell 29%, and sales to retailers there fell 39%. Net profit dropped 31% to $543 million, partly because the tax rate jumped to 31.5% from 20.7% when Nike set aside a reserve against tax assets in China. On Friday the shares fell about 6%, on a day the S&P 500 rose 1.5%.\n\nHere is the odd part: Nike says much of this is deliberate. 'We're prioritizing quality of revenue over volume,' said the CEO, Elliott Hill. In China it had more than 2,000 'undifferentiated' outlets and is cancelling orders for slow-selling shoes. The logic: shoes sold through too many shops at too many discounts teach customers to wait for a sale, and that damages the brand. Gross margin edged up to 40.8% thanks to lower tariffs and costs, though heavier discounts ate some of the gain.\n\nNike still expects revenue for the year to fall by a high single-digit percentage, and the finance chief talked about a return to growth in fiscal 2028 and 2029. Investors are wary for a reason. A year ago, the day after that year's December results, the shares closed at $58.70. After Friday's fall they are near $32, by our arithmetic from Thursday's $34.01 close.",
+    "takeaway": "A company can choose smaller sales to protect its brand, but the market tends to pay for that only once growth comes back.",
+    "term": {
+      "word": "Gross margin",
+      "meaning": "The share of each sale left after paying to make the product, before marketing, staff and other costs. Example: Nike's 40.8% means that from a $100 pair of shoes, about $40.80 is left over. Discounts push it down; this quarter lower tariffs pushed it up."
+    },
+    "sources": [
+      {
+        "name": "Nike results release (SEC filing), 17 Dec",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm"
+      },
+      {
+        "name": "Stock Analysis, 17 Dec",
+        "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/"
+      },
+      {
+        "name": "Nike earnings call transcript, 17 Dec",
+        "url": "https://stockanalysis.com/stocks/nke/transcripts/761569-q2-2027/"
+      },
+      {
+        "name": "TheStreet Pro, 18 Dec",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+      },
+      {
+        "name": "Motley Fool via Yahoo Finance, 19 Dec 2025 (a year earlier)",
+        "url": "https://finance.yahoo.com/news/stock-market-today-dec-19-223809585.html"
+      }
+    ]
+  },
+  "whats_new": [
+    {
+      "name": "Mistral 5 Nano and Flash (preview)",
+      "maker": "Mistral, with Nvidia, 17 Dec",
+      "what": "Two open-weight models (free to download and run on your own computers) from France's main AI lab. Nano is smaller and cheap to run: it switches on 7 billion of its 95 billion parameters, the model's internal settings, for each request, and fits on a single Nvidia data-centre chip. Flash is bigger, 422 billion in total with 24 billion active.",
+      "why": "Mistral says these two take two of the top five spots among open-weight models on the Artificial Analysis index, and they're cheap: Nano costs $0.30 per million tokens of output, roughly 750,000 words.",
+      "verdict": "Real but early. Mistral calls them previews, the benchmarks are partly its own, and the licence asks very large companies to pay.",
+      "try": "On Mistral's platform, OpenRouter or Hugging Face. Nano is the one a small team could host.",
+      "sources": [
+        {
+          "name": "Mistral, 17 Dec",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "name": "The Neuron, 18 Dec",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Spin",
+      "maker": "Suno, 17 Dec",
+      "what": "A way to make AI music without typing a prompt. You start from a mood, then add instruments, change tempo or style with sliders and a style grid, and hear changes in near real time.",
+      "why": "It swaps the blank prompt box for controls, a design bet many AI products are weighing. Chief product officer Jack Brody says it helps users who don't know where to start.",
+      "verdict": "Worth studying for anyone designing AI products, whatever you think of AI music. Suno faces several lawsuits, and its plan to label human-made versus fully AI tracks isn't settled.",
+      "try": "In Suno's iOS and Android apps, for all users, with a separate Spin allowance on each plan.",
+      "sources": [
+        {
+          "name": "TechCrunch, 17 Dec",
+          "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/"
+        },
+        {
+          "name": "The Neuron, 18 Dec",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Inkling Interaction",
+      "maker": "Thinking Machines Lab, 17 Dec",
+      "what": "A model that stays on during a call, following your voice, camera and screen, and can hand off tasks such as searching or building a page to other agents without stopping the conversation.",
+      "why": "It's the second always-on voice model in two days, after Google's Gemini Live Duplex (Friday's What's new), and it can run other agents while it talks.",
+      "verdict": "Promising, with honest limits the company lists itself: it samples video once a second, often waits for you to finish talking before acting, and may guess at text it can't read clearly.",
+      "try": "A free playground for adults in the US: 15 sessions a day, six minutes each, and you must verify a card. The developer API is waitlist-only.",
+      "sources": [
+        {
+          "name": "Thinking Machines Lab, 17 Dec",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+        },
+        {
+          "name": "The Neuron, 18 Dec",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "who": "Henna Virkkunen",
+      "role": "European Commission executive vice-president for tech",
+      "quote": "To protect EU users' well-being, TikTok must now adapt its design and set effective usage boundaries and safeguards.",
+      "context": "Announcing the €1.91 billion fine (story 3).",
+      "url": "https://ppc.land/eu-fines-tiktok-eur1-91bn-over-an-app-that-functions-like-a-slot-machine/"
+    },
+    {
+      "who": "Elliott Hill",
+      "role": "Nike CEO",
+      "quote": "While we believe these changes will create long-term value, the benefits will not be immediate.",
+      "context": "On the earnings call, on Nike's cuts to outlets and orders (money story).",
+      "url": "https://stockanalysis.com/stocks/nke/transcripts/761569-q2-2027/"
+    },
+    {
+      "who": "Matt Durrant",
+      "role": "Co-lead of Anthropic's biology lab",
+      "quote": "It's honestly mind-boggling.",
+      "context": "Describing to Fortune how much the agents produced once a newer model arrived (story 2). An insider's view, not an independent one.",
+      "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
+    },
+    {
+      "who": "Jack Brody",
+      "role": "Suno chief product officer",
+      "quote": "a lot of the things that come out of Spin are really going to feel like there was a lot of human effort behind them.",
+      "context": "On Suno's new no-prompt music tool (What's new). Suno is planning a label for tracks with human involvement.",
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/"
+    }
+  ],
+  "mba": {
+    "read": {
+      "title": "The case: sell the chips, or keep them and charge rent?",
+      "body": "You run Nvidia. For years you sold chips and servers outright: the buyer paid, owned the hardware and carried the risk. Now US officials say some of that computing, bought by cloud firms in Southeast Asia, ended up serving Chinese customers Washington wants cut off. On 10 December, the newsletter AI Weekly reports, Jensen Huang told the House Intelligence Committee Nvidia would keep ownership of overseas servers for their whole useful life. This week Bloomberg reported the terms Nvidia is proposing for its Vera Rubin 200 systems outside the US: Nvidia keeps the servers, takes roughly the first $5 an hour of rental income, the cloud provider keeps the band up to about $8 (roughly $3, by our arithmetic), and the two split anything above that. Nvidia wants multi-year commitments and may rent back idle machines. The details could still change. Owning the servers gives you control over who uses them and a steady stream of income. It also loads billions of dollars of hardware onto your own books, squeezes the margins of the cloud firms that are your customers, and makes you answerable for every machine. Have you made yourself safer, or made yourself the one to blame when something slips through?",
+      "source": {
+        "name": "Bloomberg via Yahoo Finance, 17 Dec",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-proposes-revenue-sharing-terms-184055921.html"
+      }
+    },
+    "learn": {
+      "title": "Owning a company isn't the same as controlling it",
+      "body": "Finance splits ownership into two bundles: the right to a share of the profits (cash-flow rights) and the right to decide (control rights). Usually they travel together, one share, one vote. India's state-bank proposal (story 4) pulls them apart. Foreign investors could own up to 49% of a bank and collect 49% of the dividends, but their votes would be capped at 10%. The government keeps control with a minority of the new money at risk. Founders at some tech companies do the same thing with dual-class shares, keeping most of the votes with a smaller slice of the equity. The split often shows up in the price: investors who can't vote out bad managers tend to pay less for each share. So the question for India's bankers is whether foreign funds will see the 10% cap as protection against a messy fight for control, or as a reason to pay less.",
+      "note": "Facts on the bill from PTI, Upstox and Free Press Journal. The framing is the paper's."
+    },
+    "question": {
+      "prompt": "Should a chipmaker be responsible for where its chips end up after it sells them?",
+      "side_a": "The maker knows its customers best, profits from every sale, and can spot strange patterns earliest. If it can keep control, as renting allows, it should carry the duty.",
+      "side_b": "Enforcing export law is the government's job. Making a company the enforcer hands it power over who in the world gets computing, and punishes it for its buyers' crimes."
+    }
+  },
+  "blind_spot": "The blacklist story is built from trade press, a wire report and an explainer site, not the government's notice, which is formally published on Tuesday. Van Hollen's numbers reach us second-hand. On Claude Conjectures, WIRED's critical reporting couldn't be opened and appears only as Tech Times relayed it, and the outside scientists Fortune quotes saw the work in advance. The state-bank story rests on unnamed reports and a parliamentary bulletin: nobody has published the bill's text. Daily foreign investor flows for India weren't in any source we opened. Left out: a new Google model, Gemini Helium, and OpenAI's GPT-Live-1.2, which we found only in aggregators; Netflix's reported $3.75 billion to $4 billion deal for US World Cup rights, first reported on 11 December; Block's $964 million penalty over Cash App; and Blume Ventures closing its fifth fund at ₹2,400 crore."
+}
