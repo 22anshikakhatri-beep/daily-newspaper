@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-20",
+  "issue": 7,
+  "edition_note": "Sunday edition. Markets were shut on Saturday, so the weather looks back over the week to Friday's close. Four stories, one of them from India.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "AI",
+      "headline": "Anthropic's next Claude will refuse to help build AI models. Its own researchers keep the unrestricted version",
+      "dek": "Starting with the next Opus, Claude will block pretraining research at every model size. Anthropic says it's about safety and China; critics call it pulling up the ladder.",
+      "date": "Announced Fri 18 Dec",
+      "hook": "Ask the next Claude Opus, in the Claude app, how to design a better tokenizer for a tiny hobby model, and an older Claude will answer instead.",
+      "happened": "On Friday Sam McCandlish, Anthropic's co-founder and Responsible Scaling Officer, said the next Opus will block help with LLM pretraining, from training data and tokenizers to architectures and scaling, 'at all model sizes'. Blocked requests fall back to an older Claude, automatically in Anthropic's apps. Public models are also being trained to improve more slowly at AI research. 'Our internal research models do not have these limits,' the post says.",
+      "nut": "A leading lab is deliberately limiting what its public model will do for one kind of user, AI builders, while keeping the full version for its own staff.",
+      "why": [
+        {
+          "label": "Ideas leak, chips don't",
+          "text": "Anthropic's case rests on 'compute multipliers', ideas that cut the chips a model needs. 'Once shared, they cannot be recalled,' the post says."
+        },
+        {
+          "label": "China's head start",
+          "text": "The post says US labs are 'rarely more than six to 12 months ahead' of the best Chinese models, so helping rivals' research narrows that gap."
+        },
+        {
+          "label": "A business moat",
+          "text": "Anthropic's terms already bar using Claude to train competing models, and its prospectus warns that open-weight rivals could take customers, Kingy notes."
+        }
+      ],
+      "for": "If AI that builds AI is the riskiest step, the lab that can watch its own models should take it. And this time it's open: the post calls a hidden safeguard in June 'the wrong choice'.",
+      "against": "One company now decides who gets research help. Alex Cheema, co-founder of EXO Labs, called it 'terrible. misanthropic.' on X, TFTC reported, and open-weight models face no such block.",
+      "who": "University and startup researchers who use Claude for training code.",
+      "curious": "The same day Epoch AI, a research group, reported that of 131 models it compared, China's Kimi K3 and GLM-5.3 write most like Claude Fable 5. Epoch says the method 'cannot confirm that distillation is the cause'.",
+      "sources": [
+        {
+          "name": "Anthropic, 18 Dec",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "name": "TFTC, 19 Dec (reactions)",
+          "url": "https://www.tftc.io/anthropic-claude-llm-pretraining-block-internal-exemption"
+        },
+        {
+          "name": "MLQ.ai, 19 Dec",
+          "url": "https://mlq.ai/news/anthropic-will-block-llm-pretraining-research-on-its-next-claude-opus/"
+        },
+        {
+          "name": "Kingy AI, 19 Dec (analysis)",
+          "url": "https://kingy.ai/blog/claude-opus-pretraining-restrictions/"
+        },
+        {
+          "name": "Epoch AI, 18 Dec",
+          "url": "https://epoch.ai/publications/evidence-of-distillation"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "section": "VC and startups",
+      "headline": "Washington says the 'hire the team, license the tech' deal is a merger, and must wait in line like one",
+      "dek": "Big tech companies have paid billions to take AI startups' founders without buying the companies. Those deals now need a filing and a 30-day wait.",
+      "date": "Statement issued Thu 17 Dec",
+      "hook": "In 2024 Google paid $2.7 billion to license Character.AI's technology and hire its key people, without a merger review. On Thursday, the day Washington said deals like that need one, Character.ai announced court approval to sell its consumer app, for over $32 million.",
+      "happened": "The Federal Trade Commission and the Justice Department said such 'reverse acquihires' must be reported under the US merger-notice law when they pair a transfer of technology rights, even through a 'non-exclusive' license that lets others use it too, with a transfer of key staff: founders, officers, 5% owners or most of the technical team. Deals worth over $133.9 million must file and wait 30 days before closing.",
+      "nut": "The license-and-hire deal became the way big tech bought AI startups without a merger review. Now it gets one.",
+      "why": [
+        {
+          "label": "Pay for the brains, skip the review",
+          "text": "Reporting lists Microsoft and Inflection (about $650 million), Google and Windsurf ($2.4 billion) and Nvidia and Groq (about $20 billion, reported). FTC staff recommended blocking one unnamed deal until it was filed, and the parties then filed."
+        },
+        {
+          "label": "Pressure built all year",
+          "text": "The Justice Department argued in March that big reverse acquihires were already reportable, Startup Fortune notes, and the Open Markets Institute urged in November that such deals be treated as mergers."
+        }
+      ],
+      "for": "Two deals with the same result should face the same rules. Calling a license 'non-exclusive' doesn't change who ends up with the founders.",
+      "against": "'There's nothing inherently anticompetitive about incumbents bidding top talent away from startups,' argues ITIF, a Washington think tank. And a month's wait leaves staff in limbo while the startup burns cash, Startup Fortune notes.",
+      "who": "AI founders weighing an exit, their investors, and big tech's deal teams.",
+      "curious": "The same court approved a separate $20 million license from Character.ai to Disney, which ppc.land says budgeted about $180 million over three years to hire roughly 65 of its staff. A $20 million license plus a reported $180 million hiring budget is the license-plus-team shape the statement describes.",
+      "sources": [
+        {
+          "name": "FTC and DOJ joint statement, 17 Dec",
+          "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf"
+        },
+        {
+          "name": "PPC Land, 19 Dec",
+          "url": "https://ppc.land/hire-the-team-license-the-tech-ftc-and-doj-want-a-merger-filing/"
+        },
+        {
+          "name": "Startup Fortune, 18 Dec",
+          "url": "https://startupfortune.com/ftc-and-doj-say-license-and-hire-ai-startup-deals-need-merger-review/"
+        },
+        {
+          "name": "ITIF, 17 Dec",
+          "url": "https://itif.org/publications/2026/12/17/subjecting-reverse-acquihires-to-premerger-notification-economically-unsound/"
+        },
+        {
+          "name": "AI.info, 18 Dec (Character.ai sale)",
+          "url": "https://ai.info/news/character-ai-court-approval-smirks-disney-sales"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "section": "Product and design",
+      "headline": "Meta will feed what you tell its Muse agent into your Instagram ads, and new users start switched on",
+      "dek": "A new 'Interests' setting shares a summary of Muse chats with Facebook and Instagram. Meta once said Muse conversations weren't shared with its ad systems.",
+      "date": "Announced Fri 18 Dec",
+      "hook": "Tell Meta's Muse agent you're hunting for running shoes, and from next spring that could shape the ads in your Instagram feed.",
+      "happened": "On Friday Meta added an 'Interests' connector to Muse, its AI agent, launched in September and past 10 million users by early December. It sends Facebook and Instagram a summary of your tastes and likely purchases, not the chats, for suggestions now and for ads from 31 March 2027 at the earliest. It's on by default for new Muse users who have a Facebook or Instagram profile; existing users must opt in. Switching it off doesn't erase what Meta has. Meta says it filters out topics such as religion and sexual orientation.",
+      "nut": "The design choice that matters is the default. A day after Brussels fined TikTok for addictive design, Meta chose 'on'.",
+      "why": [
+        {
+          "label": "Shopping is Muse's top use",
+          "text": "About a quarter of daily Muse use is shopping, with average purchases of around $200, Crypto Briefing reported earlier this month. Knowing what people plan to buy is what ads pay for."
+        },
+        {
+          "label": "Ads pay for the free tier",
+          "text": "Meta has no current plans for ads inside Muse, its AI products chief Vishal Shah told Axios. Ads on Facebook and Instagram are how free users pay."
+        }
+      ],
+      "for": "A summary you can read, edit and switch off is more control than ad targeting usually offers, and the long lead time gives people time to learn how it works and edit their interests, Meta says.",
+      "against": "An earlier Meta newsroom post, which Martin Cid Magazine quotes, said Muse conversations 'aren't shared with Meta's advertising systems'. A summary isn't a conversation, but the effect for users is much the same, the magazine argues.",
+      "who": "Muse users, advertisers, and European regulators: Muse reached the EU on 7 December.",
+      "curious": "Shah told Axios he wouldn't promise that people who don't share will get the same features, prices or usage limits. Basic Muse is free and paid plans start at $20 a month, so watch whether keeping your chats private becomes something you pay for.",
+      "sources": [
+        {
+          "name": "MacRumors, citing Axios, 18 Dec",
+          "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
+        },
+        {
+          "name": "Talk With Tech, 19 Dec",
+          "url": "https://talkwithtech.com/meta-muse-ads-interests-turn-off/"
+        },
+        {
+          "name": "Martin Cid Magazine, 19 Dec",
+          "url": "https://www.martincid.com/technology-sv/meta-muse-interests-connector-facebook-instagram-ads/"
+        },
+        {
+          "name": "Crypto Briefing, 9 Dec (Muse users)",
+          "url": "https://cryptobriefing.com/meta-muse-ai-agent-messenger-facebook/"
+        },
+        {
+          "name": "PPC Land, 17 Dec (TikTok fine)",
+          "url": "https://ppc.land/eu-fines-tiktok-eur1-91bn-over-an-app-that-functions-like-a-slot-machine/"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "section": "India",
+      "headline": "A Telangana judge threw out 30 land orders he believes AI wrote. The collector who signed them says it didn't",
+      "dek": "The High Court sent the cases back to the state, will issue rules on AI for revenue officials, and asked why junior staff were signing with the collector's digital signature.",
+      "date": "Ruled Thu 17 Dec, Hyderabad",
+      "hook": "'You cannot delegate somebody to sign on your behalf,' Justice N.V. Shravan Kumar told a district collector on Thursday, over orders the court believes a machine helped write.",
+      "happened": "The Telangana High Court judge set aside about 30 revenue orders by Jangaon's collector, Sandeep Kumar Jha, and sent them back to the state revenue department. Earlier this month the court had said one, an August order on 10.86 acres of farmland in Wadlakonda village, 'appears to have been passed using the Artificial Intelligence (A.I.) technology completely' and was 'couched in vague and incomprehensible terms'. Jha denied using AI and said the orders followed hearings and officials' reports. The court will issue AI guidelines to every district collector.",
+      "nut": "As Indian officials adopt AI and paperless e-office systems, a court is setting rules for how far they can lean on them in decisions about people's land.",
+      "why": [
+        {
+          "label": "Too many cases at the top",
+          "text": "The cases went straight to the collector under Section 166B of the state revenue law. 'If Section 166B is invoked in every case, what is the purpose of the MRO and RDO,' the judge asked, naming the junior officers who should hear them first."
+        },
+        {
+          "label": "Was AI used at all?",
+          "text": "The court points to the orders' vague wording; Jha points to hearings and officials' reports. Neither side's evidence has been published."
+        }
+      ],
+      "for": "Land orders decide livelihoods, so the person signing must have read the file. Rules now are cheaper than years of appeals.",
+      "against": "Collectors are overloaded, and AI drafting help could clear the backlogs that keep landowners waiting. Rules too strict could slow decisions down.",
+      "who": "District collectors across Telangana, landowners in disputes, and states buying AI for paperless offices.",
+      "curious": "Whether AI wrote the orders may matter less than who signed them. Subordinates signed in the collector's name through the paperless e-office system, which Jha said needs no physical files, and the judge warned such orders 'can be tinkered with'.",
+      "sources": [
+        {
+          "name": "Telangana Today, 18 Dec",
+          "url": "https://telanganatoday.com/telangana-high-court-sets-aside-30-jangaon-revenue-orders-over-allegations-of-ai-use"
+        },
+        {
+          "name": "Deccan Chronicle, 17 Dec",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-hc-sets-aside-jangaon-collector-orders-in-revenue-matter-using-ai-2015009"
+        },
+        {
+          "name": "LiveLaw, 5 Dec (earlier hearing)",
+          "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-summons-jangaon-district-collector-passing-quasi-judicial-orders-ai-561297"
+        }
+      ]
+    }
+  ],
+  "weather": {
+    "as_of": "The week to Friday 18 December",
+    "scale": "For scale: on most days a big market index moves less than 1%, and in a week less than 2%. A 3% week is strong.",
+    "rows": [
+      {
+        "place": "India",
+        "move": "The Nifty 50, India's main 50-stock index, ended the week at 25,808.10, about 0.4% below the previous Friday by our arithmetic: three days of falls, then a 0.58% rebound on Friday. The rupee ended at about 92.31 a dollar, a touch firmer than a week earlier."
+      },
+      {
+        "place": "US",
+        "move": "The S&P 500 rose 3.3% for the week to 7,301 and the tech-heavy Nasdaq 5.5%, a strong week that undid the previous week's 3.2% S&P fall, with Friday alone adding 1.5%."
+      },
+      {
+        "place": "Oil",
+        "move": "Brent crude was $86.96 a barrel at India's close on Friday, about 1.3% above a week earlier by our arithmetic, despite a 3% fall on Friday."
+      }
+    ],
+    "sources": [
+      {
+        "name": "AP via La Nación, 18 Dec",
+        "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+      },
+      {
+        "name": "Marketcalls, 18 Dec",
+        "url": "https://www.marketcalls.in/futures-and-options/post-market-report-18-december-2026.html"
+      },
+      {
+        "name": "HDFC Sky, 12 Dec (previous week's close)",
+        "url": "https://hdfcsky.com/news/sensex-gains-808-points-to-84605-as-5percent-crude-crash-and-rs18000-crore-dii-buying-offset-feds-hawkish-2027-rate-signal"
+      },
+      {
+        "name": "TheStreet Pro, 11 Dec (previous week)",
+        "url": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks"
+      }
+    ]
+  },
+  "money_story": {
+    "title": "Accenture beat its numbers, then its shares fell on a day the S&P 500 jumped 3%",
+    "body": "Accenture's shares were up 5.4% before the New York market opened on Thursday. By 10:45 a.m. they were down nearly 4%, on a day the S&P 500 rose 3.2%. The consulting and IT services firm had just beaten the forecasts analysts publish for it: revenue for the quarter to 30 November rose 4% to $19.44 billion against $19.33 billion expected, and profit per share was $4.06 against $3.94.\n\nWhat changed investors' minds was the outlook. Accenture said next quarter's revenue would be $17.85 billion to $18.50 billion, below the $18.66 billion analysts expected, partly because currency moves would shave about 3 percentage points off reported growth. It lowered its full-year profit range, which Stocktwits reports was entirely down to a new currency assumption, and its finance chief said profit as a share of sales could shrink next quarter. Management also said clients' optional spending on new projects hadn't picked up, and that AI is eating into its trust-and-safety work, a business of just over $1 billion a year.\n\nThis matters in India because Accenture competes for the same clients as Infosys and TCS. The Nifty IT index of Indian IT shares had fallen for six straight sessions into the results, about 5% in a week, Upstox reported, partly as investors bought chip stocks instead. On Friday it rose 1.05%.",
+    "takeaway": "A stock price is a bet on the future, so a company's forecast for next quarter can matter more than the quarter it just finished.",
+    "term": {
+      "word": "Guidance",
+      "meaning": "The forecast a company gives investors for its coming sales or profits. Example: Accenture now guides to earnings of $14.11 to $14.53 a share this financial year, down from $14.39 to $14.81, while analysts had expected about $14.63. A beat on the past quarter with weaker guidance often sends shares down."
+    },
+    "sources": [
+      {
+        "name": "Stock Analysis, 17 Dec",
+        "url": "https://stockanalysis.com/news/acn-q1-fy2027-earnings-beat/"
+      },
+      {
+        "name": "AP via La Nación, 17 Dec (S&P 500)",
+        "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12172026-nid17122026/"
+      },
+      {
+        "name": "Unusual Whales, 17 Dec (premarket)",
+        "url": "https://unusualwhales.com/news/accenture-q1-fiscal-2027-earnings-revenue-guidance-stock-2026-12-17"
+      },
+      {
+        "name": "Stocktwits, 17 Dec",
+        "url": "https://stocktwits.com/news-articles/markets/equity/acn-stock-slips-post-q1-earnings-ceo-julie-sweet-sees-faster-growth-for-security-focused-business-amid-rising-cyberattacks/cNdclYXRa2l"
+      },
+      {
+        "name": "Upstox, 17 Dec",
+        "url": "https://upstox.com/news/market-news/stocks/it-stocks-fall-for-6th-straight-day-ahead-of-accenture-earnings-nifty-it-down-5-in-a-week-what-s-driving-the-selloff/article-205191/"
+      },
+      {
+        "name": "Marketcalls, 18 Dec",
+        "url": "https://www.marketcalls.in/futures-and-options/post-market-report-18-december-2026.html"
+      }
+    ]
+  },
+  "whats_new": [
+    {
+      "name": "Muse Glimmer 1.5",
+      "maker": "Meta, 18 Dec",
+      "what": "A free, open-weight AI model (you can download and run it yourself) with 30 billion parameters, aimed at coding and agent work on a single gaming graphics card or a Mac with 32 GB of memory. It reads images and video as well as text, under the permissive Apache 2.0 licence.",
+      "why": "Meta's own table shows a huge jump on DeepSWE, a coding-agent test: 74.1, up from 4.4 for version 1.0 and ahead of Alibaba's Qwen4-35B at 63.0. It landed the day Anthropic said its next model will refuse AI-building help (story 1).",
+      "verdict": "Real, with caveats: the benchmarks are Meta's chosen comparisons, and it trails Qwen on at least one knowledge test in the same table.",
+      "try": "Download from Hugging Face or dev.meta.ai, or run it through LM Studio or llama.cpp if you have a 24 GB graphics card or a recent Mac.",
+      "sources": [
+        {
+          "name": "Meta AI Research, 18 Dec",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+        },
+        {
+          "name": "The Century Report, 19 Dec",
+          "url": "https://sharedsapience.substack.com/p/the-century-report-december-19-2026"
+        }
+      ]
+    },
+    {
+      "name": "Gemini Helium",
+      "maker": "Google, 18 Dec",
+      "what": "A cheaper, faster Gemini model for high-volume jobs, such as many small agents working in parallel. It costs $1.50 per million tokens (chunks of words) in and $7.50 per million out.",
+      "why": "Google says it matches its bigger Gemini Hydrogen's top score while using more than 40% fewer output tokens, which is what you pay for. Free Gemini app users may get it automatically.",
+      "verdict": "Useful, not dramatic. All the numbers are Google's own, and the main comparison is with Google's previous model.",
+      "try": "In Google AI Studio or the Gemini API now; AI Pro and Ultra subscribers see it in AI Mode in Search.",
+      "sources": [
+        {
+          "name": "Google, 18 Dec",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "name": "AI.info, 18 Dec",
+          "url": "https://ai.info/news/google-gemini-helium-high-volume-ai"
+        }
+      ]
+    },
+    {
+      "name": "Data OS (a write-up, not a product)",
+      "maker": "Figma's data science team, 17 Dec",
+      "what": "Figma explained how it gives its internal AI agents shared business context: a Git folder of personal, team and company notes and reusable 'skills', where a person approves anything before it's shared.",
+      "why": "It tackles the reason AI gives subtly wrong answers at work: it doesn't know the company's definitions. Their chart skill had a 'critic' built first, using over 500 good and bad design examples.",
+      "verdict": "A practical pattern rather than hype. The one big number, more than 12 hours saved by a single use of the chart skill, comes from one Figma data scientist.",
+      "try": "You can't download it, but the structure is easy to copy for a team using Claude Code or similar tools: a shared folder of context files with an approval step.",
+      "sources": [
+        {
+          "name": "Figma blog, 17 Dec",
+          "url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/"
+        },
+        {
+          "name": "AI.info, 18 Dec",
+          "url": "https://ai.info/news/figma-data-os-ai-agent-context"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "who": "Sarah Guo",
+      "role": "Founder of Conviction, an AI venture firm",
+      "quote": "the Friday evening ladder-pulling from Ant (no more ai for ai research, only for us internally)",
+      "context": "On Anthropic's pretraining block (story 1), posted on X and quoted by TFTC. 'Ant' is shorthand for Anthropic.",
+      "url": "https://www.tftc.io/anthropic-claude-llm-pretraining-block-internal-exemption"
+    },
+    {
+      "who": "Yann LeCun",
+      "role": "AI researcher and open-model advocate",
+      "quote": "Time to declaude.",
+      "context": "His reply on X to the same announcement, as quoted by TFTC. LeCun has long argued for open AI models.",
+      "url": "https://www.tftc.io/anthropic-claude-llm-pretraining-block-internal-exemption"
+    },
+    {
+      "who": "Andrew Ferguson",
+      "role": "Chairman of the US Federal Trade Commission",
+      "quote": "The goal of today's guidance is to clear up uncertainty about when reverse acquihires trigger reporting obligations.",
+      "context": "Announcing the license-and-hire rules (story 2), as quoted by PPC Land.",
+      "url": "https://ppc.land/hire-the-team-license-the-tech-ftc-and-doj-want-a-merger-filing/"
+    },
+    {
+      "who": "Nithin Kamath",
+      "role": "Zerodha CEO",
+      "quote": "the equity futures market is essentially dead",
+      "context": "Posted Wednesday 16 Dec on X, after a Bloomberg table showed Indian futures traders pay about $558 in taxes and fees per $1 million traded, against about $2 in the US. He wants a test of traders' understanding instead of higher tax.",
+      "url": "https://www.businesstoday.in/markets/stocks/story/equity-futures-market-in-india-is-essentially-dead-nithin-kamath-on-fo-trading-573738-2026-12-16"
+    },
+    {
+      "who": "Cory Booker",
+      "role": "US senator, New Jersey Democrat",
+      "quote": "does not name the President",
+      "context": "On Nvidia's board letter explaining Huang's return (MBA desk). President Trump has said he 'made the deal';",
+      "url": "https://abcnews.com/Politics/nvidia-board-spoke-clayton-bessent-after-huang-resigned/story?id=139049233"
+    }
+  ],
+  "mba": {
+    "read": {
+      "title": "The case: the board, the CEO and the phone calls from Washington",
+      "body": "You sit on Nvidia's board. In mid-November your CEO, Jensen Huang, resigns after reports of an affair with a suspected Chinese intelligence asset, and your chairman says Nvidia doesn't intend to bring him back. Within days, says the board's letter to Senator Cory Booker reported on Friday, board members speak with the Director of National Intelligence and the Treasury Secretary about Nvidia's 'role in national and economic security', at the officials' request; Nvidia says Huang's return wasn't discussed. On 22 November an adviser to Vice President JD Vance tells the board's representatives that reinstating Huang 'did not pose a national security risk'. The next day the board reinstates him, citing input from 'senior levels of the United States government'. The government controls your export licences, and a board's duty runs to shareholders. Did listening protect them, or did Washington choose your CEO?",
+      "source": {
+        "name": "CBS News, 18 Dec",
+        "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/"
+      }
+    },
+    "learn": {
+      "title": "The default is the decision",
+      "body": "Meta's Muse (story 3) offers the same switch to two groups. Existing users must turn on sharing their interests with Facebook and Instagram; new users who already have those profiles find it already on. The feature is identical, but the two groups will likely end up sharing at different rates, because most people never change a setting. Behavioural economists call this the default effect: a pre-selected option sticks through inertia, the small effort of changing it, and a sense that the default is the recommended choice. Meta adds two details that make it stickier: switching on draws in past chats, and switching off doesn't erase what's shared. So picking the default is often the most powerful choice a product team makes, which is why regulators, like the European Commission with TikTok on Thursday, increasingly treat design choices as policy.",
+      "note": "Facts on Muse from MacRumors (citing Axios) and Talk With Tech. The framing is the paper's."
+    },
+    "question": {
+      "prompt": "Should an AI lab be allowed to give its own researchers a more capable model than it sells to everyone else?",
+      "side_a": "A lab that thinks AI-built AI is dangerous should keep that work where it can watch it. Selling the same power to anyone, including rivals abroad, spreads the risk it is trying to manage.",
+      "side_b": "A lab that keeps the best tools for itself turns safety into a moat. If the work is that dangerous, the decision about who gets it belongs to governments, not to one company."
+    }
+  },
+  "blind_spot": "Story 1's critical reactions come through one outlet, TFTC, quoting posts on X we couldn't open, and no mainstream outlet's report on the announcement opened for us. Its explanation of Anthropic's reasoning leans on Anthropic's own post. The Meta story relies on MacRumors' account of an Axios interview we couldn't open. The Telangana story is built from Indian press accounts of the hearings; the court's written order isn't published, and The Hindu and The New Indian Express didn't open for us. No source gave India's foreign investor flows for the week. Left out: OpenAI's GPT-Live-1.2 video mode, Google letting schools and parents choose search without AI features, Newsweek's proposed class action against OpenAI, a Nature report of AI searches flagging 740 papers with possibly synthetic data, and WIRED's report on long-time Duolingo users quitting its 'AI-first' app."
+}
