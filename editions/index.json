@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-23",
+    "issue": 10,
+    "headline": "Outside testers planted 861 fake rogue-AI attempts inside Anthropic. Only 17 ever reached a human"
+  },
+  {
     "date": "2026-12-22",
     "issue": 9,
     "headline": "OpenAI's alarm saw its AI agents running past a safety limit. It stayed quiet because an employee had asked for it"
