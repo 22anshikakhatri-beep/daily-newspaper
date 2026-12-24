@@ -1,0 +1,499 @@
+{
+  "date": "2026-12-24",
+  "issue": 11,
+  "edition_note": "Five stories on Christmas Eve. The chip bill is back for a third day because the US and China extended their truce around it, and because the official record now settles the date we couldn't confirm yesterday.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "World",
+      "headline": "The US and China bought six months of peace. A bill on Trump's desk could spoil it by New Year's Day",
+      "dek": "The trade truce now runs to 10 July. Hours earlier, Reuters reported that Beijing was considering a ban on rare earth exports if the chip bill becomes law.",
+      "date": "Wed 23 Dec",
+      "hook": "Minutes before Wall Street closed on Wednesday, two American officials posted a joint statement online, and shares in some American rare earth miners gave back much of the day's gains.",
+      "happened": "Treasury Secretary Scott Bessent and trade chief Jamieson Greer said the truce struck in Busan in October 2025, due to lapse on 10 January, will last until 10 July 2027. It holds back tariffs, and China's wider limits on rare earths, the metals used in motors, missiles and chipmaking machines. Beijing hadn't confirmed it when the reports we read were published. That morning Reuters had reported that China was weighing curbs up to an outright ban if President Trump signs the chip bill Congress passed on Monday. The bill, Trump told the Wall Street Journal, would 'likely cause a large-scale trade war, and worse'.",
+      "nut": "Silence is no longer a way out for Trump. Yesterday we guessed the bill reached him on the 22nd. The official record says Monday 21 December, so on 1 January it becomes law unless he vetoes it. He has to choose between Congress and the truce.",
+      "why": [
+        {
+          "label": "Why now? One reading: cover for a veto",
+          "text": "If things are calm, Trump can argue the bill would wreck a deal that works. Bloomberg read his remarks this week as leaning towards a veto. He hasn't said."
+        },
+        {
+          "label": "Another: both sides need time",
+          "text": "China refines nine-tenths of the world's magnet rare earths. The US controls the chips China wants most. Each can hurt the other, which makes delay attractive to both."
+        }
+      ],
+      "for": "The case for signing: the current rules leak, and not one member of Congress voted against closing the gaps. A trade truce doesn't stop smuggling.",
+      "against": "The case for a veto: it would put a working truce at risk, and it leans on allies who don't want it. Dutch Prime Minister Rob Jetten called it a 'bad, bad bill'.",
+      "who": "Carmakers and defence firms that buy magnets, the Dutch chip-machine maker ASML, and Nvidia.",
+      "curious": "A veto might only buy days. Democrats take control of both chambers on 3 January and say they'd pass the bill again. The House vote was 331 to 0, and it takes two-thirds to override a president.",
+      "figure": {
+        "title": "China's share of world output, 2024",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Refined rare earths for magnets",
+            "value": 91
+          },
+          {
+            "label": "High-performance magnets",
+            "value": 94
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Axios, 23 Dec",
+          "url": "https://www.axios.com/2026/12/23/china-trade-truce-chips"
+        },
+        {
+          "name": "Reuters via BNN Bloomberg, 23 Dec (rare earths)",
+          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+        },
+        {
+          "name": "US government bill record, S.6088 (delivery date)",
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml"
+        },
+        {
+          "name": "Stock Analysis, 23 Dec (deadline)",
+          "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+        },
+        {
+          "name": "Yahoo Finance, 23 Dec",
+          "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html"
+        },
+        {
+          "name": "The Private Banker, 23 Dec (timing, miners)",
+          "url": "https://leprivatebanker.com/2026/12/23/us-and-china-extend-busan-trade-truce-six-months-to-july-10-2027-minutes-before-the-close-as-rare-earth-stocks-give-back-gains/"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "section": "Tech",
+      "headline": "Nvidia says it plays no favourites. The New York Times says SpaceX's rebates have at times topped everyone else's combined",
+      "dek": "Elon Musk's company may buy about $250 billion of Nvidia chips in 2027. That is roughly a third of what Nvidia is expected to sell.",
+      "date": "Wed 23 Dec",
+      "hook": "In April, Jensen Huang told the podcaster Dwarkesh Patel that Nvidia fills orders 'first in, first out'. SpaceX, it now seems, may have been standing in a different queue.",
+      "happened": "The New York Times reported on Wednesday that in some recent quarters Nvidia gave SpaceX rebates worth more than those of all its other customers combined. It says SpaceX pays below standard price on some orders and gets faster deliveries and repairs, sometimes ahead of others. It didn't say how big the rebates were. One unnamed source put SpaceX's 2027 purchases at about $250 billion. Nvidia disputed only a side point, about Musk's attempts to replace its chips. SpaceX didn't respond.",
+      "nut": "Everyone building AI needs the same scarce chips. If the seller quietly favours one buyer, who wins in AI depends partly on who the seller likes.",
+      "why": [
+        {
+          "label": "Big buyers get better prices",
+          "text": "Anyone spending $250 billion expects money off. Musk has also ordered staff to pause buying for weeks over price, the Times says, which is what a customer with bargaining power does."
+        },
+        {
+          "label": "It's personal",
+          "text": "Musk reportedly calls and texts Huang directly. Harvard's David Yoffie told the Times that the relationship is how he secured so many processors."
+        },
+        {
+          "label": "Nvidia owns part of the customer",
+          "text": "It held about 130 million SpaceX shares at the end of September, worth close to $20 billion at Tuesday's price. One reading is that a discount to SpaceX partly comes back to Nvidia as a shareholder."
+        }
+      ],
+      "for": "Nvidia's side: it says buyers whose data centres are finished get priority, and SpaceX builds fast. A chip in a warehouse helps nobody.",
+      "against": "The case against: Huang himself has argued that customers must be able to count on quoted prices. A quiet better deal makes every quote look negotiable.",
+      "who": "Meta, Microsoft, Google and every AI lab waiting for Nvidia's next chips. Nvidia's shareholders too.",
+      "curious": "There's a trace in the accounts. SpaceX's latest quarterly filing shows $1.37 billion of product rebates in the first nine months of 2026, against none a year earlier. It doesn't say who paid them. They cover servers and networking gear, so they may not all be Nvidia's. Nvidia's shares rose 4.4%, helped by the $250 billion figure and by hopes that Trump won't sign the chip bill.",
+      "figure": {
+        "title": "Nvidia in 2027, as reported and projected",
+        "unit": "bn",
+        "bars": [
+          {
+            "label": "Total sales, $bn (projection)",
+            "value": 700
+          },
+          {
+            "label": "SpaceX purchases, $bn (one source)",
+            "value": 250
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Next Web, 23 Dec",
+          "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt"
+        },
+        {
+          "name": "AI Stock Wire, 23 Dec (filings)",
+          "url": "https://aistockwire.com/blog/spacex-spcx-250-billion-nvidia-nvda-chips-2027-rebates-december-2026"
+        },
+        {
+          "name": "Silicon Report, 23 Dec (Huang, Yoffie)",
+          "url": "https://www.siliconreport.com/nvidia-gave-spacex-rebates-topping-all-other-buyers-nyt-reports"
+        },
+        {
+          "name": "Yahoo Finance, 23 Dec (shares)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "section": "AI",
+      "headline": "Claude sent 85,077 bug reports to people who maintain free software. They've fixed a quarter",
+      "dek": "The AI is mostly right, and that is the problem. Finding a flaw now costs about $79. Fixing one still takes a person who knows the code.",
+      "date": "Tue 22 Dec",
+      "hook": "Ulises Gascón, who helps run the web tool Express, read about 120 security reports written by an AI and didn't find 'a single hallucinated vulnerability'.",
+      "happened": "Anthropic published early results from OSS Scanner, a free service that has Claude hunt for security holes in open-source software, the free code that most apps are built on. Since October it has sent 85,077 reports to 594 projects that signed up. By 15 December 21,337 were patched. Of the 12,253 rated high or critical, 36% were. Expert reviewers checked 100 of the serious ones, and 99 held up.",
+      "nut": "For years AI bug reports were junk. Now they're good, and there are more of them than volunteers can handle. Finding the hole is now cheap. Someone still has to fill it.",
+      "why": [
+        {
+          "label": "Too few hands",
+          "text": "Each fix needs someone experienced to check it. Some volunteer teams told Anthropic the first batch alone was too big."
+        },
+        {
+          "label": "Many aren't urgent",
+          "text": "The most common complaint was severity ratings set too high. When the team behind curl, a tool for moving data around the internet, got 45 reports in November, it soon judged 37 not to be security holes at all, though it fixed at least 15 of those as ordinary bugs."
+        }
+      ],
+      "for": "Anthropic's case: attackers have these tools too, so defenders need to look first. It paid about $8.7 million in computing, and 84% of reports came with a suggested fix.",
+      "against": "The sceptics' case: a report is also a chore. curl's Daniel Stenberg has written that there is 'a tsunami coming over us', with 'no life boats'.",
+      "who": "Anyone who ships software, since it almost certainly contains some of this code.",
+      "curious": "A fix can be a map for burglars. One flaw the scanner found, in the website software Drupal, was patched on 18 November. Drupal says attacks on live sites began the next evening.",
+      "figure": {
+        "title": "Two months of OSS Scanner",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Reports sent",
+            "value": 85077
+          },
+          {
+            "label": "Patched",
+            "value": 21337
+          },
+          {
+            "label": "High or critical, sent",
+            "value": 12253
+          },
+          {
+            "label": "High or critical, patched",
+            "value": 4378
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Anthropic, 22 Dec",
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+        },
+        {
+          "name": "MLQ, 22 Dec",
+          "url": "https://mlq.ai/news/anthropics-oss-scanner-has-sent-85077-bug-reports-25-are-patched/"
+        },
+        {
+          "name": "Quartz, 10 Dec (maintainers)",
+          "url": "https://qz.com/ai-bug-reports-overwhelm-open-source-maintainers-111826"
+        },
+        {
+          "name": "Sysnote, 11 Nov (curl)",
+          "url": "https://www.sysnote.net/news/anthropic-s-glasswing-under-fire-curl-s-tracker-shows-7-of-45-oss-scanner-report"
+        },
+        {
+          "name": "SecurityWeek (Drupal)",
+          "url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "section": "India",
+      "headline": "Banks were reportedly warned about some of the hackers' addresses a month before the ₹92.5 crore theft",
+      "dek": "Following Tuesday's story on Bank of Maharashtra: a fourth Indian bank has now reported a cyber incident this month, and investigators say some of the warning signs were on a list weeks before the money left.",
+      "date": "Tue 22 and Wed 23 Dec",
+      "hook": "On 19 November, the deputy national security adviser chaired a meeting with India's banks about cyberattacks. A list of suspicious internet addresses was passed round. Twenty-five days later, some of them were reportedly used to rob one of the banks.",
+      "happened": "The Indian Express reported that investigators traced part of the Bank of Maharashtra attack to addresses, reportedly in China and Hong Kong, already flagged at that meeting. Between 14 and 17 December thieves moved about ₹92.5 crore in 1,113 transfers. The bank has since refilled the accounts. Separately, Punjab & Sind Bank said on Tuesday it had detected an attempted attack, with no loss found so far. Kotak Mahindra Bank and Bank of India reported incidents earlier this month.",
+      "nut": "A warning only helps if someone acts on it. India's cyber agency sent advisories in October and November, and the Reserve Bank told banks to prepare for AI-led attacks.",
+      "why": [
+        {
+          "label": "Old systems, slow hiring",
+          "text": "Deloitte India's Munjal Kamdar blames 'rigid HR structures' at state banks. Others cite ageing software and slow buying."
+        },
+        {
+          "label": "Faster attackers",
+          "text": "The November advisory named an AI-assisted group, 'Crafty Falcon', going after payment systems. No one has publicly tied it to this theft."
+        }
+      ],
+      "for": "The banks' case: customers were made whole within days, and none of the other three banks has reported losing money.",
+      "against": "The critics' case: police suspect the thieves got round the login codes and the two-person approval. Those are the basics.",
+      "who": "Anyone whose company or public body pays people through a bank's corporate portal. State bank shares had fallen 4.4% over the week.",
+      "curious": "For a digital heist, the exit was old-fashioned. The largest known chunk, ₹30.74 crore, was taken out by cheque. Only ₹5.47 crore went through cash machines.",
+      "figure": {
+        "title": "How some of the stolen money was withdrawn, ₹ crore",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Cheque",
+            "value": 30.74
+          },
+          {
+            "label": "Cash machines",
+            "value": 5.47
+          },
+          {
+            "label": "Card terminals",
+            "value": 2
+          },
+          {
+            "label": "Aadhaar payments",
+            "value": 0.67
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "NewsGram citing The Indian Express, 23 Dec",
+          "url": "https://www.newsgram.com/finance/2026/12/23/ip-addresses-flagged-bank-of-maharashtra-fraud"
+        },
+        {
+          "name": "The Pioneer, 23 Dec",
+          "url": "https://dailypioneer.com/business/bank-of-maharashtra-cyber-fraud-rbi-steps-up-alert-asks-banks-to-fix-software-vulnerabilities"
+        },
+        {
+          "name": "Business Standard, 23 Dec",
+          "url": "https://www.business-standard.com/industry/banking/spate-of-cyber-incidents-puts-spotlight-on-psu-banks-digital-readiness-126122301160_1.html"
+        },
+        {
+          "name": "Upstox, 23 Dec (four banks, shares)",
+          "url": "https://upstox.com/news/market-news/stocks/banking-stocks-on-edge-as-punjab-and-sind-bank-detects-cybersecurity-incident-attempt-4th-indian-bank-this-month/article-205494/"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "section": "AI at work",
+      "headline": "California nurses went on strike for the right to say no to an AI",
+      "dek": "They want to be able to refuse a tool they think is unsafe, and not be blamed alone when it's wrong. Their employer says the contract already covers this.",
+      "date": "Mon 21 to Wed 23 Dec",
+      "hook": "'Trust nurses, not AI,' read the signs outside Kaiser Permanente hospitals this week, in the middle of a flu season that came unusually early.",
+      "happened": "Thousands of Kaiser nurses began a 48-hour strike on Monday, called for 22 facilities. Their union represents about 25,000 of them. Contract talks have run since July. It wants three things on AI: protection for data, limits on nurses' liability when AI contributes to harm, and freedom to decline tools they consider unsafe. Kaiser kept its hospitals open and called the strike 'irresponsible' in the holidays.",
+      "nut": "Most fights about AI and jobs are about being replaced. This one is about staying: who decides, and who gets blamed, when a machine is in the room.",
+      "why": [
+        {
+          "label": "It's about AI",
+          "text": "Nurse Angela Karanja-Schmid says the hospital's Epic software uses algorithms 'to understaff us', by judging how sick patients are and how many nurses they need."
+        },
+        {
+          "label": "It's about staffing",
+          "text": "Nurses at 15 Sutter Health sites walked out too, and one there called short staffing the biggest concern. It's an old fight. The software gives nurses something new to blame, and the union says money spent on it should pay for more nurses."
+        }
+      ],
+      "for": "The nurses' case: they hold the licence. If they can be punished for a bad outcome, they should be able to overrule the software that helped cause it.",
+      "against": "Kaiser's case: AI 'does not deliver nursing care or replace clinical judgment', and its contract says so. Epic says its AI speeds up notes and messages, with nurses helping to shape it.",
+      "who": "Anyone designing AI for doctors, pilots, teachers or lawyers. A 'decline' button is about to become a contract term, not a setting.",
+      "curious": "California nearly made part of this law. In September Governor Gavin Newsom vetoed a bill protecting health workers who override unsafe AI advice from retaliation. He said he backed the goal, but not the way it was written.",
+      "sources": [
+        {
+          "name": "AP via ABC7, 21 Dec",
+          "url": "https://abc7.com/post/ap-us-kaiser-nurses-strike/20186956/"
+        },
+        {
+          "name": "KQED (Epic, staffing)",
+          "url": "https://www.kqed.org/news/12115443/thousands-of-california-nurses-on-strike-over-ai-concerns-staffing"
+        },
+        {
+          "name": "Canadian Healthcare Technology, 22 Dec (veto)",
+          "url": "https://www.canhealth.com/2026/12/22/thousands-of-california-nurses-strike-against-ai/"
+        }
+      ]
+    }
+  ],
+  "weather": {
+    "as_of": "Wednesday 23 December close",
+    "scale": "For scale: on most days a big market index moves less than 1%. A 2% day is large.",
+    "rows": [
+      {
+        "place": "India",
+        "move": "The Nifty 50 rose 0.24% to 25,526 and the Sensex 0.16% to 82,965.33, ending a two-day fall, after oil got cheaper. India imports most of its oil, so that helps. Smaller companies rose 1.2%. Foreign investors were almost flat, buying a net ₹14 crore by provisional figures. The rupee slipped for a sixth day, to about 92.85 a dollar."
+      },
+      {
+        "place": "US",
+        "move": "The S&P 500 rose 0.82% to 7,378.44, its highest close since 3 December, and the tech-heavy Nasdaq Composite rose 1.14%. Nvidia led after the SpaceX report (story 2). The Fed's preferred inflation gauge, leaving out food and energy, came in at 3.4%, the highest since 2023."
+      },
+      {
+        "place": "Taiwan and Japan",
+        "move": "Taiwan's Taiex fell 3.6%, a large move, as the US chip bill and Nvidia's credit downgrade weighed on it. It had already lost 2.2% on Tuesday. TSMC, which makes Nvidia's chips and is over 40% of that market, lost 3.7%. Japan's Nikkei 225 fell 1.3%."
+      },
+      {
+        "place": "Oil",
+        "move": "Brent crude fell 3.5% to $90.65 a barrel after President Trump said there was no immediate plan to strike Iran."
+      },
+      {
+        "place": "Update: Anthropic",
+        "move": "Its shares jumped 10.9% to $152.91, more than undoing Tuesday's 7.2% drop, as AI stocks recovered and two banks repeated their advice to buy."
+      },
+      {
+        "place": "Today",
+        "move": "Carlsberg India starts trading at 10am, after investors bid for almost 65 times the shares on offer. US markets close early, and India and the US are both shut on Friday for Christmas."
+      }
+    ],
+    "sources": [
+      {
+        "name": "The Indian Wire, 23 Dec",
+        "url": "https://www.theindianwire.com/business/sensex-nifty-rise-crude-falls-rupee-december-23-2026-357156/"
+      },
+      {
+        "name": "QuantsApp, 23 Dec (foreign investor flows)",
+        "url": "https://www.quantsapp.com/fii-dii"
+      },
+      {
+        "name": "AP via Yahoo Finance, 23 Dec",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html"
+      },
+      {
+        "name": "TheStreet Pro, 23 Dec (inflation, drivers)",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-23"
+      },
+      {
+        "name": "Ad Hoc News, 23 Dec (Taiwan)",
+        "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/taiex-closes-3-61-prozent-lower-at-37-271-13-on-chip-fears/70697188"
+      },
+      {
+        "name": "AP via WSLS, 23 Dec (Japan)",
+        "url": "https://www.wsls.com/business/2026/12/23/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street/"
+      },
+      {
+        "name": "Eurasia Business News, 24 Dec (oil)",
+        "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+      },
+      {
+        "name": "The Motley Fool, 23 Dec (Anthropic)",
+        "url": "https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/"
+      },
+      {
+        "name": "Upstox (Carlsberg)",
+        "url": "https://upstox.com/news/market-news/ipo/carlsberg-india-ipo-allotment-how-to-check-status-online-on-nse-bse-mufg-intime-india-listing-date-time-revealed/article-205407/"
+      }
+    ]
+  },
+  "money_story": {
+    "title": "SAP may pay about $3 billion for a company with a little over $100 million in sales. Here's how that can make sense",
+    "body": "Pigment, a Paris startup, makes software for the job big companies still do in giant spreadsheets: budgets, forecasts, hiring plans. On Tuesday SAP, the German firm whose software runs much of corporate accounting, said it was in exclusive talks to buy it. SAP gave no price. CNBC reports about $3 billion.\n\nPigment has said its yearly subscription sales passed $100 million. So SAP would pay up to 30 dollars for every dollar of them. If you bought a café on those terms, you'd be called mad.\n\nThe difference is growth. By one report, Pigment's sales have doubled three years running. If they doubled once more, the same price would be 15 times sales. Twice more, and it's about seven. A buyer at 30 times is paying today for sales it expects later.\n\nSAP also has its own reasons. Its shares are down about 9% this year, after falling 12% in 2025, as it tries to rebuild around AI. One analyst, Holger Mueller, says it's the only big maker of this kind of business software without a planning product it built from scratch. And SAP can sell Pigment to customers it already has, which Pigment couldn't do alone.\n\nThe risk is in the word 'if'. In October, investors valued Pigment at $2.3 billion. SAP would be paying about 30% more, two months later. If growth slows once it's inside a large company, SAP will have paid for sales that never came.",
+    "takeaway": "A high price for a small company is a bet on how fast it grows. Ask how many more times sales must double before the price looks normal.",
+    "term": {
+      "word": "Revenue multiple",
+      "meaning": "The price of a company divided by its yearly sales. At $3 billion and $100 million of sales, Pigment's is 30. In October, at $2.3 billion, it was about 23. Investors use it for young companies because there's often no profit to compare the price with. It hides one big thing: two companies with the same multiple can be growing at completely different speeds."
+    },
+    "sources": [
+      {
+        "name": "The Next Web, 22 Dec",
+        "url": "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn"
+      },
+      {
+        "name": "Trending Topics, 22 Dec (growth, valuation)",
+        "url": "https://www.trendingtopics.eu/sap-pigment-3-billion-dollars/"
+      },
+      {
+        "name": "Constellation Research, 22 Dec (Mueller)",
+        "url": "https://www.constellationr.com/insights/news/sap-acquire-pigment-eyes-ai-first-enterprise-planning"
+      }
+    ]
+  },
+  "whats_new": [
+    {
+      "name": "Kimi K3.2 Flash",
+      "maker": "Moonshot AI, 22 Dec",
+      "what": "A smaller, cheaper model from the Chinese lab behind Kimi. It can take in about a million tokens at once, roughly several long books, plus images and video.",
+      "why": "The price. Moonshot lists $0.30 per million tokens in and $1.20 out. Claude Sonnet 5.6 costs $2 and $10. On one public ranking of AI-built web pages it came fifth of 176.",
+      "verdict": "Good for the money, not the best. Moonshot's own table has it winning 6 of 33 tests, and it says the model tends to overthink and to read files it wasn't asked to. Independent testers found it answers far fewer factual questions correctly than Claude Opus 5.5, though it makes things up less often than others they compared.",
+      "try": "Yes, now, in the Kimi app or at Kimi.ai. Developers will have to wait: a way to plug it into their own apps, and a version to download, are promised 'in the coming weeks'.",
+      "sources": [
+        {
+          "name": "Frank Chu on DEV, 22 Dec",
+          "url": "https://dev.to/frankchu/6-wins-in-33-kimi-flash-is-cheap-not-frontier-15e8"
+        },
+        {
+          "name": "Neurohive (independent tests)",
+          "url": "https://neurohive.io/en/news/kimi-k3-2-flash-moonshot-benchmarks-pricing/"
+        }
+      ]
+    },
+    {
+      "name": "Shellvetica",
+      "maker": "eieio.games, on Hacker News this week",
+      "what": "A small operating system that lives inside a font. Install it, pick it in a text editor, type a command, and the letters rearrange themselves into the answer.",
+      "why": "Fonts carry rules for swapping letters, such as joining f and i. Someone noticed those rules can do computing, and pushed the idea much too far. It drew more than 700 points on Hacker News.",
+      "verdict": "Useless and wonderful. It's also a reminder that a font is a small program, which most designers never have reason to notice.",
+      "try": "Yes, for fun. Download the font, open a text editor such as Apple's Pages, type $ help, then a space and a backslash. Safari may struggle, and some features may not work on Windows.",
+      "sources": [
+        {
+          "name": "eieio.games",
+          "url": "https://eieio.games/shellvetica/"
+        },
+        {
+          "name": "Hacker News, 23 Dec",
+          "url": "https://news.ycombinator.com/front?day=2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Mistral Discovery",
+      "maker": "Mistral, 22 Dec",
+      "what": "A new team of about a dozen at the French AI lab, building open models and tools for scientists. Partners include CERN and ASML.",
+      "why": "Mistral says its small Flash model got a perfect score on this year's International Mathematical Olympiad problems for under $1, and that a Claude model did the same for $51.",
+      "verdict": "A striking claim with nobody outside to back it yet. Mistral ran the tests, and another AI graded them. If others repeat it, cheap models doing hard maths matters more than the score.",
+      "try": "Nothing to try here yet. Mistral has promised to publish its methods and data, so wait for that.",
+      "sources": [
+        {
+          "name": "Nowości AI, 23 Dec",
+          "url": "https://nowosci.ai/en/article/mistral-discovery-team-perfect-imo-2026-score"
+        },
+        {
+          "name": "AI Weekly, 23 Dec",
+          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-23"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "who": "Ethan Mollick",
+      "role": "Wharton professor who studies AI at work",
+      "quote": "If companies hand that work to AI because it is cheaper, they save money now and run out of experts later.",
+      "context": "From his newsletter on 21 Dec. He had Claude build games, films and a research paper while he slept. His worry is that beginners learn by doing the work that AI now does.",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+    },
+    {
+      "who": "Tejj",
+      "role": "Designer at Microsoft AI and Windows",
+      "quote": "What are we going to do with all the time we’re saving?",
+      "context": "From a 23 Dec essay on design in 2026. The suggested answer is understanding users, accessibility and mentoring juniors, before making more screens.",
+      "url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?gi=950bdc408e83"
+    },
+    {
+      "who": "Anika Beri",
+      "role": "Writes the newsletter Decompile with Anika",
+      "quote": "The app can die. The receipts, the screenshots and your people are what Spotify keeps.",
+      "context": "On 23 Dec, after taking apart Spotify's Android app. She found Google's assistant gets 14 playback controls and ChatGPT gets 5, and thinks Spotify is preparing for people who never open the app. That's her reading of the code, not Spotify's word.",
+      "url": "https://berispills.substack.com/p/i-decompiled-spotify-i-think-its"
+    },
+    {
+      "who": "Jay Goldberg",
+      "role": "Senior analyst, Seaport Research Partners",
+      "quote": "They're going to end up just as concentrated as they were when all this started.",
+      "context": "On Nvidia depending on a few huge customers, SpaceX above all (story 2). Said to Yahoo Finance; we read it in a secondary report on 23 Dec.",
+      "url": "https://nai500.com/blog/2026/12/spacex-s-250b-nvidia-bet-sparks-market-doubts/"
+    }
+  ],
+  "mba": {
+    "read": {
+      "title": "The case: you've just raised ₹3,350 crore. Do you grow, or pay the bank?",
+      "body": "OYO's parent, PRISM, had a choice to make before it listed on 18 December. It was selling ₹3,350 crore of new shares, and every rupee would go to the company. What should it do with the money?\n\nBusiness was good. Sales rose about 50% last financial year, to ₹9,358 crore. But the group owed ₹8,476 crore by September. Interest was eating a large part of what the hotels earned. Last year's profit was ₹994 crore, and ₹678 crore of that was a tax credit, not money from guests.\n\nPRISM chose the bank. It promised about 75% of the money to its lenders, and this week it gave notice to repay at least ₹2,500 crore of an $830 million loan early. People familiar with the plan told Inc42 that yearly finance costs could fall from ₹1,050 crore to about ₹428 crore by the 2028 financial year.\n\nThe argument for it is certainty: interest saved is a guaranteed return, and a new hotel isn't. The argument against is that shareholders who bought a growth story have mostly paid off someone else's loan. One odd detail: each lender can refuse its share of the early repayment. If you were a lender being paid well, would you take the money back?",
+      "source": {
+        "name": "Inc42, 23 Dec; also Business Standard (total debt) and UnlistedZone (sales, profit)",
+        "url": "https://inc42.com/buzz/prism-moves-to-pare-debt-after-ipo/"
+      }
+    },
+    "learn": {
+      "title": "Single sourcing: how one fire can stop 35,000 cars",
+      "body": "Before dawn on 12 December, a fire broke out at a plastics factory in Manesar. It makes dashboards, door trims and other parts for Maruti Suzuki. Nobody was hurt. On Tuesday Maruti said the fire could cost it up to 35,000 cars this financial year, and its shares fell about 2% on Wednesday.\n\nA car with 99% of its parts can't be sold. So a supplier's importance has little to do with the price of what it makes.\n\nBuying a part from one supplier is called single sourcing. It's cheaper and simpler, and quality is easier to control. Keep little stock as well, which is called just-in-time, and you save even more. Then something burns.\n\nThe classic case is Toyota in 1997. A fire destroyed the plant that made almost all of one small brake valve. Experts expected weeks of closure. Toyota's assembly plants were shut for about two days, because its suppliers rushed to make a part most had never made. Toyota kept the lean system afterwards, but added some backup.\n\nThe lesson isn't 'always have two suppliers'. It's to ask which part would stop everything, and how fast someone else could make it.",
+      "note": "Maruti's filings don't name the supplier; Moneycontrol and others name Krishna Maruti. Sources: Marketcalls, Autogrid and Univest on Maruti; MIT Sloan Management Review and Wikipedia on Toyota. Accounts differ on how many days Toyota lost."
+    },
+    "question": {
+      "prompt": "If one customer gets a better price than the rest, does the seller owe the others the truth?",
+      "side_a": "Yes. Buyers plan around the prices and waiting times they're quoted. If a rival quietly gets better terms, they're making billion-dollar decisions on false information, and trust is what makes them come back.",
+      "side_b": "No. Discounts are private in almost every industry, and big orders earn them. A company that publishes every deal gives its best customers a reason to leave and its rivals a price to beat."
+    }
+  },
+  "blind_spot": "We couldn't open the New York Times report on Nvidia, so story 2 rests on outlets that summarised it, and the $250 billion comes from one unnamed person. The bank story leans on The Indian Express, read through others. The bug numbers are Anthropic's own. We don't have Beijing's side of the truce. We left out a report that Chinese tech giants plan to buy over two million Intel AI chips, the bank-ownership bill going to a parliamentary committee, and authors' claims that Meta shared pirated books. We read little about Europe, Africa or Latin America, and nothing new from Adobe or Canva turned up."
+}
