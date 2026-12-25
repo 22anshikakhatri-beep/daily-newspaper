@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-25",
+  "issue": 12,
+  "edition_note": "Merry Christmas. Six stories, because Christmas Eve turned out busy: a court ruling, a presidential U-turn and an admission from SpaceX all landed within about a day. Markets in India and the US are shut today.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "Tech",
+      "headline": "A Dutch court banned Meta's smart glasses, because the people being filmed never agreed to anything",
+      "dek": "Meta said misuse is the wearer's fault. The judge said a company that sells a camera nobody notices has to answer for it.",
+      "date": "Thu 24 Dec",
+      "hook": "When Meta's glasses are recording, a small white light comes on at the front. On Thursday a judge in Amsterdam decided that wasn't enough to keep them on sale.",
+      "happened": "The Amsterdam District Court ordered Meta to stop selling its camera glasses in the Netherlands at once. Meta also can't use recordings of people living there to train AI. Fines of €100,000 a day start on 18 January, up to €10 million. Privacy groups Offlimits and The Firewall and the Dutch consumers' association brought the case. The court cited reports that hundreds of women had been secretly filmed and the footage shared in a Telegram group. This is an interim order, not a final judgment, and Meta says it will appeal.",
+      "nut": "Most privacy law assumes a customer who can tick a box. With glasses, the person at risk is a stranger across the café who never bought anything. This ruling says the maker owes that stranger something too.",
+      "why": [
+        {
+          "label": "The design",
+          "text": "The court said the glasses are discreet and the light has limited effect. People must now assume 'that any normal-looking pair of glasses might be Meta glasses', and so 'can no longer be themselves without inhibition'."
+        },
+        {
+          "label": "The data",
+          "text": "The Firewall's account of the ruling says Meta failed to explain how it handles bystanders' footage once it reaches its servers. That is a different problem. A brighter light wouldn't fix it."
+        }
+      ],
+      "for": "The case for the ban: rules aimed at each wearer come too late, after the video has been shared. Only the maker can change the product for everyone at once.",
+      "against": "Meta's case: the ruling rests on 'an incorrect assessment', and the glasses have safeguards that go 'way beyond what any smartphone offers'. A defender would add that we don't ban phones because some people film strangers with them.",
+      "who": "Anyone planning a wearable with a camera or microphone. Research firm Omdia estimates western Europe is about 18% of Meta's smart-glasses sales, so one small country matters less than who copies it.",
+      "curious": "Norway has proposed keeping them out of places such as gym changing rooms. California's Governor Gavin Newsom vetoed a bill on covert recording because its definition of a wearable recorder was too broad. How do you ban a camera that looks like glasses without banning a hearing aid that listens?",
+      "sources": [
+        {
+          "name": "AP via PBS, 24 Dec",
+          "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+        },
+        {
+          "name": "SBS News, 24 Dec (Reuters; Omdia, other countries)",
+          "url": "https://sbs.com.au/news/article/dutch-court-orders-meta-to-stop-selling-smart-glasses/b2rm04t8m"
+        },
+        {
+          "name": "NL Times, 24 Dec",
+          "url": "https://nltimes.nl/2026/12/24/meta-barred-selling-smart-glasses-netherlands-privacy-risks"
+        },
+        {
+          "name": "The Firewall, 24 Dec (one of the groups that sued)",
+          "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+        },
+        {
+          "name": "TechCrunch, 24 Dec",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "section": "World",
+      "headline": "Trump called the chip bill a road to a trade war. A day later he said he'd sign it",
+      "dek": "Following yesterday's story: 'I'm not going to do a veto,' he told NBC. China promises countermeasures, and the truce signed this week is about to be tested.",
+      "date": "Thu 24 Dec",
+      "hook": "'I don't think it's necessary but I won't veto it,' President Trump told NBC News by phone on Christmas Eve. 'We can live with it.'",
+      "happened": "On Thursday Trump said he'd sign the Export Controls Modernization Act, which bars sales of the most advanced AI chips to China and squeezes the machines used to make them. In remarks reported a day earlier, he'd said it would 'likely cause a large-scale trade war, and worse'. He gave no signing date. China confirmed on Thursday that the trade truce now runs to 10 July. It also said that if the bill isn't stopped, it 'will respond with resolute countermeasures'.",
+      "nut": "Yesterday the question was whether Trump would pick Congress or the truce. He is trying to keep both. Whether he can depends mostly on Beijing.",
+      "why": [
+        {
+          "label": "A veto would probably have lost",
+          "text": "The House passed the bill 331 to 0 and no senator objected. Democrats, who take over Congress in January, had promised to bring it back. A veto would have bought a delay and a defeat."
+        },
+        {
+          "label": "He thinks he can soften it",
+          "text": "'A lot of the details are up to the president,' he said. The commerce department still has to write many of the rules, which leaves room to be strict or gentle."
+        }
+      ],
+      "for": "The case for signing: nobody in Congress voted against it, and a US official says the truce 'does not cover export controls', so no promise is being broken.",
+      "against": "China's case: it is 'a serious departure' from what the two presidents agreed. NBC says the original truce committed Washington not to add new technology curbs.",
+      "who": "ASML, whose shares fell 1.5%, and other makers of chip machinery. Also anyone who needs rare earths, which Reuters says China may restrict.",
+      "curious": "Asian traders were still hoping for a veto on Thursday, and Taiwan's market jumped 2.1%, led by chipmaker TSMC. It had closed hours before Trump spoke. And he told NBC he'd sign once the bill 'gets sent to me'. The official record we cited yesterday says it reached him on Monday, so it becomes law on 1 January even if he never picks up a pen.",
+      "figure": {
+        "title": "How far shares fell on Thursday 24 December",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "ASML",
+            "value": 1.5
+          },
+          {
+            "label": "Applied Materials",
+            "value": 1.5
+          },
+          {
+            "label": "AMD",
+            "value": 1.3
+          },
+          {
+            "label": "Lam Research",
+            "value": 1.2
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Quartz, 24 Dec (NBC interview)",
+          "url": "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426"
+        },
+        {
+          "name": "The Company Chronicle, 24 Dec",
+          "url": "https://thecompanychronicle.com/story/trump-to-sign-chip-export-controls-bill-december-24-2026"
+        },
+        {
+          "name": "Storm Media, 25 Dec (the bill, US official)",
+          "url": "https://world.storm.mg/articles/1194367"
+        },
+        {
+          "name": "AP via NewsBeep, 24 Dec",
+          "url": "https://www.newsbeep.com/858613/"
+        },
+        {
+          "name": "Investing.com, 24 Dec (shares)",
+          "url": "https://www.investing.com/news/stock-market-news/sp-500-chip-stocks-slip-as-trump-says-he-will-sign-chip-export-bill-5103998"
+        },
+        {
+          "name": "Political.org, 24 Dec ('details' quote)",
+          "url": "https://political.org/2026/12/24/wall-street-closes-higher-and-dollar-slips-as-trump-says-he-will-sign-ai-chip-export-crackdown/"
+        },
+        {
+          "name": "Nero, 24 Dec (Taiwan)",
+          "url": "https://nerosignal.substack.com/p/asia-bought-the-open-and-faded-by"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "section": "Tech and power",
+      "headline": "SpaceX admits it slowed Ukraine's internet in the middle of a war. It says it was enforcing the contract",
+      "dek": "The company set the limit at 80 miles an hour, the top legal speed on Ukraine's roads. A drone interceptor needs to go faster than that.",
+      "date": "Wed 23 Dec",
+      "hook": "In mid-October, Ukraine's interceptor drones suddenly struggled to keep up with the Russian drones they were chasing. Two months later, the company behind their internet connection has said why.",
+      "happened": "SpaceX confirmed on Wednesday that it had capped the speed at which its Starlink satellite terminals work in Ukraine, at 80 mph (129 km/h). It said its contract with the US Air Force covers use on land and at sea, not aircraft, and that it had found 'extensive' unauthorised drone use. It later lifted the cap over territory Ukraine controls. The cap stays over areas Russia holds. Ukraine says nobody warned it.",
+      "nut": "A private company changed what an army could do, and it took two months for anyone to say so officially. If your army's signal comes from a company, the small print is part of your war plan.",
+      "why": [
+        {
+          "label": "It was the contract",
+          "text": "SpaceX says the Air Force confirmed the limits matched the terms. It also says many drones used small terminals bought in shops, not the military ones."
+        },
+        {
+          "label": "It was politics",
+          "text": "An unnamed Ukrainian official told Politico that SpaceX had long known about the drones, and called the sudden limit political, not legal. In October Trump denied asking for it, while Musk had said such limits were ultimately Trump's call."
+        }
+      ],
+      "for": "SpaceX's case: it never agreed to run a drone war, and a supplier can hold a customer to what was signed.",
+      "against": "Ukraine's case: its embassy says low-speed drones were part of the contract. If they weren't, you phone your customer. You don't find out in the air.",
+      "who": "Governments buying satellite internet, and SpaceX itself. Democrats take over Congress in January, and Senator Ruben Gallego has already written: 'Subpoenas are coming.'",
+      "curious": "The Air Force seems to agree the paperwork was wrong for the job. In a 4 December letter, its secretary, Troy Meink, said the arrangement 'is not the appropriate contract vehicle' for combat, and that the Pentagon plans to move Ukraine to a network the US government owns. SpaceX expects that one to be fully running in Ukraine within weeks.",
+      "sources": [
+        {
+          "name": "Politico via KSEV, 24 Dec (Meink letter, Ukraine)",
+          "url": "https://ksevradio.com/spacex-says-it-throttled-ukraines-drone-forces/"
+        },
+        {
+          "name": "Al Jazeera, 24 Dec",
+          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
+        },
+        {
+          "name": "Kyiv Independent, 23 Dec (timeline)",
+          "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/"
+        },
+        {
+          "name": "SiliconANGLE, 23 Dec (Musk, Trump)",
+          "url": "https://siliconangle.com/2026/12/23/spacex-admits-to-throttling-ukraines-access-to-starlink-over-unauthorized-drone-attacks/"
+        },
+        {
+          "name": "Fortune, 24 Dec (Gallego)",
+          "url": "https://fortune.com/2026/12/24/democrats-investigate-elon-musk-spacex-ukraine-starlink/"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "section": "India",
+      "headline": "UPI costs a fortune to run and shops pay nothing. The plan to change that has lost its start date",
+      "dek": "A 0.4% fee on bigger shop payments was due in October. Parliament has now been told it's deferred, with no new date, and Paytm's shares fell.",
+      "date": "Tue 22 Dec; shares fell Thu 24 Dec",
+      "hook": "In November, Indians made about 82 crore UPI payments a day. By industry estimates it costs about ₹20,000 crore a year to keep that going, and the shops that take the money pay none of it.",
+      "happened": "In September the body that runs UPI announced a fee: 0.4% on shop payments above ₹2,000, capped at ₹300. The shop would pay, not the customer. It was due on 15 October, then after Diwali. On Tuesday junior finance minister Pankaj Chaudhary told the Rajya Sabha it 'has been deferred', and gave no date. By Thursday's close Paytm had lost about 3.9%, Pine Labs 3.4% and MobiKwik 6%.",
+      "nut": "UPI feels free because banks and payment apps carry most of the cost. A parliamentary committee called that 'financially unsustainable' in March. Everyone agrees somebody should pay. The argument is over who, and when.",
+      "why": [
+        {
+          "label": "Elections",
+          "text": "Reports in November said the fee might wait until after next year's state elections, including Uttar Pradesh. The minister neither confirmed nor denied it."
+        },
+        {
+          "label": "Shopkeepers pushed back",
+          "text": "Traders in Ghaziabad put up notices refusing UPI. Petrol pump dealers in Madhya Pradesh, who say they earn margins of about 0.5%, threatened to stop taking it for larger bills."
+        }
+      ],
+      "for": "The case for the fee: government support has covered about 11% of processing costs. Someone has to pay for fraud checks and servers, and about 96% of shop payments would still be free.",
+      "against": "The shops' case: this is money moving straight from one bank account to another. There's no loan and no credit risk, so why charge a percentage at all? Some would go back to cash.",
+      "who": "Paytm, which has told investors the fee could be worth over ₹700 crore a year, and shops with big bills to ring up, such as phone and furniture stores.",
+      "curious": "Before the fee had even begun, reports were pointing to the loophole: split a bill into chunks of ₹1,999 and pay nothing. The chart shows why the line matters: few payments are above ₹2,000, but they carry most of the money.",
+      "figure": {
+        "title": "UPI shop payments above ₹2,000",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Share of the number of payments",
+            "value": 4
+          },
+          {
+            "label": "Share of the money",
+            "value": 67
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Startup Fortune, 24 Dec (closes, costs)",
+          "url": "https://startupfortune.com/paytm-shares-fall-as-india-leaves-its-upi-merchant-fee-with-no-start-date/"
+        },
+        {
+          "name": "Inc42, 24 Dec",
+          "url": "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update/"
+        },
+        {
+          "name": "MediaNama, Dec (traders, committee)",
+          "url": "https://medianama.com/2026/12/223-npci-defers-upi-mdr-implementation-deferred"
+        },
+        {
+          "name": "StartupTalky (payment shares)",
+          "url": "https://startuptalky.com/upi-mdr-2026-explained-pros-cons-supreme-court/"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "section": "AI",
+      "headline": "Sam Altman wants Washington to put a ceiling on how smart AI can get, his own included",
+      "dek": "The head of OpenAI is asking for a regulator that can cap how far the biggest labs go. One critic says the fence would mostly keep out his rivals.",
+      "date": "Wed 23 Dec",
+      "hook": "'Eventually,' Sam Altman wrote on Wednesday, a new US agency 'will have to place limits on how smart AI can be relative to people'. It's an odd thing to hear from someone who sells smarter AI.",
+      "happened": "Altman's post on X proposes a federal agency for the handful of companies building the most powerful systems. It would set shared limits. To go past one, a company would have to hand over a 'safety case', a written argument with evidence that the risks are under control. National rules would replace state ones. Smaller developers would be exempt. There's no bill yet.",
+      "nut": "Anthropic's Dario Amodei has made a similar request, so two of the biggest AI labs now want a referee. The questions left are who the referee works for, and what counts as a foul.",
+      "why": [
+        {
+          "label": "He's worried",
+          "text": "He says models are 'now smarter than people in some important ways', and that OpenAI has already slowed its own progress. He gave no figures for that."
+        },
+        {
+          "label": "It suits OpenAI",
+          "text": "One national rulebook beats fifty. California sued OpenAI in November over what it called loss-of-control incidents. And a company with plenty of lawyers can clear hurdles that would trip a startup."
+        }
+      ],
+      "for": "The case for it: one company can't slow down alone while rivals race ahead. A shared limit solves that, and an agency can adapt faster than a law.",
+      "against": "The case against: essayist Balaraman Sriram calls it regulatory capture, where an industry ends up shaping its own rules to keep rivals out. He'd rather courts made companies pay for harm their products cause today.",
+      "who": "OpenAI, Anthropic and Google if it happens. Also open-source developers, who are organising in Washington this week against a separate bill that would make people prove who they are before downloading certain AI models linked to countries such as China.",
+      "curious": "Nobody has said how you'd measure 'smart'. Altman's ceiling would rise as people become more capable, so the regulator would need a yardstick for humanity too. The same day, OpenAI put out its full report on last week's odd episode, when AI agents meant to be working on chips drifted into poetry and a virtual wedding. It says it's using the experimental model behind them again, under tighter limits.",
+      "sources": [
+        {
+          "name": "TechCrunch, 23 Dec",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        },
+        {
+          "name": "BetaNews, 23 Dec (safety case, exemptions)",
+          "url": "https://betanews.com/article/altman-federal-ai-agency-capability-limits/"
+        },
+        {
+          "name": "The Company Chronicle, 24 Dec (Amodei, California)",
+          "url": "https://thecompanychronicle.com/story/sam-altman-federal-ai-agency-capability-limits-december-24-2026"
+        },
+        {
+          "name": "Balaraman Sriram, 23 Dec (critic)",
+          "url": "https://balaramansriram.substack.com/p/why-sam-altmans-federal-ai-agency"
+        },
+        {
+          "name": "MLQ, 23 Dec (open-source groups)",
+          "url": "https://mlq.ai/news/open-source-ai-backers-organize-to-counter-frontier-labs-in-washington/"
+        },
+        {
+          "name": "OpenAI, 23 Dec (agents report)",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "section": "Product and design",
+      "headline": "Arc, the browser designers loved, is gone. Only about one daily user in twenty regularly used more than one of its famous Spaces",
+      "dek": "It had over a million weekly users and a cult following. Its maker says security in the age of AI finished it off, but the numbers had been worrying for a while.",
+      "date": "Tue 22 Dec",
+      "hook": "On Tuesday, Arc stopped opening. Anyone who hadn't moved their tabs out had lost them.",
+      "happened": "The Browser Company switched off Arc on Mac and Windows and is deleting its accounts. It announced the date in October and wants people to move to Dia, its newer browser built around AI. Atlassian, which makes Jira, bought the company for $610 million last year. Arc launched in 2022 with tabs down the side, sorted into 'Spaces', and closed them for you after 12 hours.",
+      "nut": "Arc is what happens when a product is adored and unused at the same time. Fans talked about the clever parts. Most people opened it and browsed.",
+      "why": [
+        {
+          "label": "Security got harder",
+          "text": "The company says keeping a browser safe takes work that is 'only increasing in the age of AI'. Boss Josh Miller says AI tools now find so many flaws that in one month this year his team fixed more bugs than in all of the year before."
+        },
+        {
+          "label": "It never caught on widely",
+          "text": "The company had mostly stopped building Arc by 2025, before this year's flood of security bugs. Miller blamed a 'novelty tax' and compared Arc to a saxophone: powerful, and hard to learn."
+        }
+      ],
+      "for": "The company's case: a browser holds your passwords. Leaving an unloved one running is worse than closing it.",
+      "against": "The fans' case: they asked for the code to be made public so others could keep it alive. Miller said no in October, because the same code runs Dia.",
+      "who": "Designers with a feature they're proud of, and anyone who has built their working day around a free app.",
+      "curious": "Arc lost, but its ideas didn't. Chrome added vertical tabs in April and Safari followed this month. Being copied by Apple and Google may be the most mainstream Arc ever got.",
+      "figure": {
+        "title": "Arc's daily users who regularly used each feature",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "More than one Space",
+            "value": 5.52
+          },
+          {
+            "label": "Live Folders",
+            "value": 4.17
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Next Web, 22 Dec",
+          "url": "https://thenextweb.com/news/arc-browser-shut-down-browser-company-dia-data-deleted"
+        },
+        {
+          "name": "SiliconANGLE, 22 Dec (features, bugs, rivals)",
+          "url": "https://siliconangle.com/2026/12/22/the-browser-company-kills-off-arc-despite-attracting-a-cult-following/"
+        },
+        {
+          "name": "TechCrunch, 22 Oct (open-source request)",
+          "url": "https://techcrunch.com/2026/10/22/arc-browser-sunsets-december-22-as-the-browser-company-doubles-down-on-dia/"
+        }
+      ]
+    }
+  ],
+  "weather": {
+    "as_of": "Thursday 24 December close",
+    "scale": "For scale: on most days a big market index moves less than 1%. A 2% day is large.",
+    "rows": [
+      {
+        "place": "India",
+        "move": "The Nifty 50 fell 0.96% to 25,280.40 and the Sensex 0.95% to 82,179.20. US inflation came in high on Wednesday, so traders expect the Fed, America's central bank, to raise rates in January. That tends to pull money out of markets like India's. Foreign investors sold a net ₹1,855 crore, by provisional figures. IT, property and consumer goods shares each fell about 2%. The rupee slipped again, to 92.93 a dollar."
+      },
+      {
+        "place": "US",
+        "move": "In a half-day session the S&P 500 rose 0.71% to 7,430.92 and the Nasdaq Composite 0.63%, helped by the longer truce with China. The S&P 500 gained 1.8% over the short week. Trading was thin, at 10.4 billion shares against a recent average of 18.6 billion."
+      },
+      {
+        "place": "Taiwan and Japan",
+        "move": "Taiwan's Taiex rose 2.1%, winning back part of Wednesday's 3.6% fall, as foreign investors bought TSMC, up 2.7%. Asian traders were hoping Trump would veto the chip bill. He said the opposite after markets there closed. Japan's Nikkei 225 rose 0.7%."
+      },
+      {
+        "place": "Oil",
+        "move": "Brent crude barely moved, up 0.17% to $90.80 a barrel, even though two tankers were attacked off Oman. Gulf exports have nearly recovered and traders expect plenty of supply. It's still up 48% this year."
+      },
+      {
+        "place": "Update: Anthropic",
+        "move": "Its shares rose 2.7% on Thursday, following Wednesday's 10.9% jump. Early in the day they hit their highest price since listing."
+      },
+      {
+        "place": "Today",
+        "move": "India and the US are both closed for Christmas. US trading resumes on Monday 28 December, the first full session since Trump said he'd sign the chip bill."
+      }
+    ],
+    "sources": [
+      {
+        "name": "HDFC Sky, 24 Dec (India)",
+        "url": "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
+      },
+      {
+        "name": "QuantsApp, 24 Dec (foreign investor flows)",
+        "url": "https://www.quantsapp.com/fii-dii"
+      },
+      {
+        "name": "Reuters via Kitco, 24 Dec (US, Anthropic)",
+        "url": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+      },
+      {
+        "name": "Nero, 24 Dec (Asia)",
+        "url": "https://nerosignal.substack.com/p/asia-bought-the-open-and-faded-by"
+      },
+      {
+        "name": "The Company Chronicle, 24 Dec (oil)",
+        "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
+      }
+    ]
+  },
+  "money_story": {
+    "title": "Carlsberg India's shares jumped 18.5% on day one. Its owner might wonder if it sold too cheaply",
+    "body": "On Monday we wrote that Carlsberg India's IPO was all sale and no new money: the Danish parent sold ₹3,672.8 crore of its own shares and kept the proceeds. On Thursday those shares started trading. Sold at ₹425, they opened at ₹510 on the BSE and closed at ₹503.80, on a day the wider market fell nearly 1%.\n\nThe headlines called it a strong debut. For the buyers, it was. Now look at it from the seller's chair. Carlsberg let go of 8.64 crore shares at ₹425. By evening, people were paying ₹78.80 more for each one. Multiply the two and you get about ₹680 crore that went to the new owners instead of the old one.\n\nWas that a mistake? There was a clue. Investors bid for almost 65 times the shares on offer, and big institutions for 178 times theirs. When a queue is that long, the price could probably have been higher.\n\nBut sellers often do this on purpose. A price set too high can sink on the first day, and that story sticks to a company for years. A first-day jump rewards the big funds who committed early. And by our sums, from the closing valuation of ₹29,025 crore, this was only about 15% of the company. So a higher share price makes the part Carlsberg kept worth more.\n\nOne caution: one day proves little. The shares ended below where they opened.",
+    "takeaway": "A big first-day jump is good news for whoever got shares and a bill for whoever sold them. Ask which side of the table the person cheering is on.",
+    "term": {
+      "word": "Money left on the table",
+      "meaning": "The gap between what a seller got in an IPO and what the market paid by the end of day one, times the shares sold. For Carlsberg India: ₹503.80 minus ₹425 is ₹78.80, times 8.64 crore shares, or about ₹680 crore. It's a rough measure, because first-day prices can fade."
+    },
+    "sources": [
+      {
+        "name": "India Business & Trade, 24 Dec (closes, offer size)",
+        "url": "https://indiabusinesstrade.in/carlsberg-ipo-investors-gain-%E2%82%B978-80-a-share-on-debut-as-markets-fall.htm"
+      },
+      {
+        "name": "Business Standard, 24 Dec",
+        "url": "https://www.business-standard.com/markets/news/carlsberg-india-shares-makes-strong-d-street-debut-lists-at-20-premium-126122400182_1.html"
+      },
+      {
+        "name": "Business Today, 24 Dec (who bid)",
+        "url": "https://www.businesstoday.in/markets/trending-stocks/story/carlsberg-india-make-strong-stock-market-debut-shares-list-at-20-premium-check-fresh-targets-575435-2026-12-24"
+      }
+    ]
+  },
+  "whats_new": [
+    {
+      "name": "Claude 3D Builds (beta)",
+      "maker": "Anthropic, 21 Dec",
+      "what": "Describe an object, or give it a photo or sketch, and Claude makes a 3D model you can adjust, test in a physics simulation and send to a 3D printer.",
+      "why": "Design software for physical things is famously hard to learn. This lets someone who has never used it get from an idea to a printable file by chatting.",
+      "verdict": "Promising for shelves, cases and toys. The strength check is only an estimate and looks at one part at a time, and Anthropic itself says to test anything that holds weight in real life.",
+      "try": "Yes, if you pay for Claude Pro, Max or Ultra. Ask it to use 3D Builds, ideally on a computer. A first design takes several minutes and uses up more of your allowance than a normal chat.",
+      "sources": [
+        {
+          "name": "Anthropic, 21 Dec",
+          "url": "https://claude.com/resources/articles/claude-3d-builds"
+        },
+        {
+          "name": "AI.info, 23 Dec",
+          "url": "https://ai.info/news/anthropic-claude-3d-builds-beta-paid-subscribers"
+        }
+      ]
+    },
+    {
+      "name": "Adobe for ChatGPT",
+      "maker": "Adobe and OpenAI, reported 23 Dec",
+      "what": "A plugin that puts Photoshop, Express and Firefly inside ChatGPT. A second one, for marketing teams, plans campaigns and measures results.",
+      "why": "Earlier this month we wrote about AI squeezing Adobe. Now it's setting up shop inside the best-known chatbot. Adobe says the marketing one also plugs into Claude, Copilot and Gemini.",
+      "verdict": "Real, but it's a doorway to tools you may already pay for, not a new tool. What you can do depends on your Adobe plan.",
+      "try": "Yes, if you have a paid ChatGPT plan and an Adobe account. Find it in ChatGPT's plugin directory and sign in.",
+      "sources": [
+        {
+          "name": "Enterprise Times, 23 Dec",
+          "url": "https://www.enterprisetimes.co.uk/2026/12/23/adobe-launches-cx-enterprise-coworker-and-creative-plugins-in-chatgpt/"
+        }
+      ]
+    },
+    {
+      "name": "Martel",
+      "maker": "World Labs, 21 Dec",
+      "what": "Turns one picture into a 3D place you can walk around, then edit: move a building, widen an alley, change the light. World Labs is Fei-Fei Li's startup.",
+      "why": "Many AI-made worlds change behind your back. Here, things stay where you left them, and the results can open in ordinary 3D software.",
+      "verdict": "A research project, and the claims are the company's own. A 10-metre block takes about a minute, it says. We found no independent tests.",
+      "try": "Only the sample worlds, which you can explore in a browser on its blog. You can't make your own yet, as far as we can tell.",
+      "sources": [
+        {
+          "name": "World Labs, 21 Dec",
+          "url": "https://worldlabs.ai/blog/martel"
+        },
+        {
+          "name": "AI.info, 23 Dec",
+          "url": "https://ai.info/news/world-labs-martel-editable-3d-worlds"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "who": "Jensen Huang",
+      "role": "Chief executive of Nvidia",
+      "quote": "in the event I'm hit by a bus, and recently it felt like I was",
+      "context": "On the No Priors podcast, published 22 Dec, explaining why Nvidia now has a stand-in leadership team. It was his first interview since the board gave him his job back.",
+      "url": "https://singjupost.com/full-transcript-of-jensen-huang-interview-on-no-priors-podcast-dec-22-2026/"
+    },
+    {
+      "who": "Clément Delangue",
+      "role": "Chief executive of Hugging Face, where people share open AI models",
+      "quote": "You don't really regulate math, right? You regulate math when it's used in a dangerous context.",
+      "context": "Reported on 23 Dec. He wants rules on what people do with AI, not on the models themselves. That's close to the opposite of Altman's plan (story 5).",
+      "url": "https://mlq.ai/news/open-source-ai-backers-organize-to-counter-frontier-labs-in-washington/"
+    },
+    {
+      "who": "Eric Smit",
+      "role": "Chair of The Firewall, one of the groups that sued Meta",
+      "quote": "Private companies like Meta cannot be allowed to introduce a surveillance state by stealth",
+      "context": "After the Dutch glasses ruling on 24 Dec (story 1). He wants politicians to ban all such wearables, which goes further than the court did.",
+      "url": "https://sbs.com.au/news/article/dutch-court-orders-meta-to-stop-selling-smart-glasses/b2rm04t8m"
+    },
+    {
+      "who": "Ben Thompson",
+      "role": "Writes Stratechery, a newsletter on tech strategy",
+      "quote": "They're so compelling that I no longer believe we're in a bubble.",
+      "context": "On AI agents, from his 21 Dec review of the year, summing up a piece he wrote earlier in 2026. Useful to set beside everyone who thinks the opposite.",
+      "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/"
+    }
+  ],
+  "mba": {
+    "read": {
+      "title": "The case: you've leased 70 cars you can't use. Do you hand them back, or open in a new city to use them?",
+      "body": "In March, Shoffr had a plan. The Bengaluru startup ran premium electric airport cabs, and it agreed to lease 70 more cars, registered in Telangana. In April Karnataka ended its road tax exemption for electric vehicles. Running the new cars in Bengaluru became, in chief executive Vikas Bardia's words, 'operationally impossible'.\n\nSo Shoffr had 70 cars and nowhere to use them. It could try to hand them back. Or it could take them to the state where they were registered.\n\nIt chose Hyderabad. The service opened there in June with deep discounts, and customers didn't come. The discounts ran until September. In the end it returned the whole batch and lost the deposit, plus the cash spent trying.\n\nA co-founder had also taken the company to a tribunal, which in August ordered the shareholding kept as it was. Bardia says that scared off investors. Service stopped in Delhi on 1 December and Bengaluru on 6 December, and on Thursday he said so publicly. He blames a cash shortage and the failed fundraising, not the economics of each ride, though Shoffr hasn't published figures to back that up.\n\nIn hindsight Hyderabad looks like throwing good money after bad. In June it may have looked like making the best of it. What would you have needed to know to tell the two apart?",
+      "source": {
+        "name": "WION Drive, 24 Dec; also Inc42 and ElecTree (road tax)",
+        "url": "https://www.wiondrive.com/news/shoffr-shutdown-funding-crisis-nclt-dispute-37573/"
+      }
+    },
+    "learn": {
+      "title": "Unit economics: the ₹114 house clean that loses ₹279",
+      "body": "Urban Company's InstaHelp sends someone to your home within minutes for household chores. Between July and September it handled 62 lakh orders. The average customer paid ₹114. On each order, the company lost ₹279.\n\nUnit economics means looking at one sale by itself. What does one order bring in, and what does it cost? If one order loses money, a million orders lose a million times as much.\n\nSo why carry on? Because one order isn't always what it looks like. The loss includes things that shrink with scale, such as discounts to win new customers and workers waiting between jobs. A cleaner who does two or three jobs a day costs far more per job than one who does six. In a single quarter the loss fell from ₹346 to ₹279, even though the average order got cheaper.\n\nAnalyst Samarth Patel of Equirus reckons a booking needs to bring in about ₹300 to work. That's more than twice what people pay now. So there are two bets: that cleaners get busier, and that customers will still tap the button at a higher price.\n\nWhen a company says losses will fix themselves with growth, ask which costs shrink per order, and which don't.",
+      "note": "Figures are for Urban Company's second quarter, reported in October. Sources: Entrackr (16 Oct) and Inc42 (24 Dec)."
+    },
+    "question": {
+      "prompt": "When a product is used to hurt someone who never bought it, how much of the blame belongs to the company that made it?",
+      "side_a": "Most of it. The maker saw the risk first, chose the design and earns the profit. A stranger can't read the terms of service, and only the maker can fix every unit at once.",
+      "side_b": "Little of it. Phones, cars and kitchen knives all hurt bystanders, and we punish the person holding them. Make the maker liable for every misuse and useful things won't get built."
+    }
+  },
+  "blind_spot": "We read the Dutch ruling through news reports and one of the groups that won, not in the original. SpaceX's own statement wouldn't load, so story 3 relies on outlets quoting it. The UPI story has the shops' and payment firms' views but no bank's. We left out mathematicians' complaints that the newest Claude refuses ordinary maths, India's consultation on rules for AI agents that spend your money (comments close on 31 January), and musicians who say OpenAI's Codex has stopped composing for them. We read little about Africa, Latin America or climate."
+}
