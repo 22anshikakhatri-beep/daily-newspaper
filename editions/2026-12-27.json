@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-27",
+  "issue": 14,
+  "edition_note": "Five stories on a quiet holiday Sunday. Indian and US markets have been shut since Thursday, so the market section looks back at the week and ahead to Monday.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "Security",
+      "headline": "North Korean hackers film you on a fake video call, then use your face to rob your friends",
+      "dek": "The FBI ties the scheme to over $400 million in stolen crypto. The hackers' own servers show them asking Gemini, ChatGPT, Claude and Grok for help.",
+      "date": "Fri 25 Dec (Wall Street Journal report)",
+      "hook": "Robin Philip, a crypto entrepreneur from South Africa, joined a video call in August. He could see two people but couldn't hear them. So he followed their instructions to fix the sound, and pasted some code into his computer.",
+      "happened": "The code was malware. Days later Philip lost his Telegram account, and someone used his identity to invite people he knew to calls of their own. A colleague who lost about $12,000 in crypto blamed him. The FBI calls the scheme FaceStealer. On Friday the Wall Street Journal published what it found on the hackers' servers: files from more than 1,400 victims, and a year of the gang's own web browsing. They had used Gemini on 121 separate days, ChatGPT on 107, Claude on 49 and Grok on 39.",
+      "nut": "Seeing a friend's face used to settle whether it was really them. Here the face usually is real, just recorded earlier, so looking for signs of a deepfake won't save you.",
+      "why": [
+        {
+          "label": "Trust spreads by itself",
+          "text": "Each victim supplies the bait for the next one: their account, their contacts and webcam footage of them. The FBI has seized more than 900 such recordings. None of this needs AI, and it probably explains most of the scheme's reach."
+        },
+        {
+          "label": "AI took over the office work",
+          "text": "The chat titles read like a help desk for theft: write the malware, sort the stolen files, set up the fake meeting link. Security firm Symantec says the gang also built a tool that wrote psychological profiles of victims, to decide whom to impersonate."
+        }
+      ],
+      "for": "The AI companies' case: their safeguards did some work. Models refused some requests, and OpenAI and Anthropic say they shut linked accounts earlier this year. And another North Korean group already runs free models on its own machines, where nobody can ban it.",
+      "against": "The critics' case: 121 days is a lot of days. When a model refused, one hacker posed as a company's technology chief who wanted to monitor staff. xAI, which makes Grok, didn't respond to the Journal.",
+      "who": "Crypto workers first, and people who maintain free software, whom the FBI says are increasingly targeted. The trick could work on anyone.",
+      "curious": "The weak point is silence. The hackers have your friend's face but not a live conversation, so the call always has 'sound problems'. That gives you a test: if a call has no audio and the fix is something to install, hang up and phone the person. The FBI announced in November that it had disrupted the scheme. One server ran until 12 December and collected more than 50 new victims in its last week.",
+      "figure": {
+        "title": "Days in a year on which the hackers used each AI service, by the Journal's count",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Gemini",
+            "value": 121
+          },
+          {
+            "label": "ChatGPT",
+            "value": 107
+          },
+          {
+            "label": "Claude",
+            "value": 49
+          },
+          {
+            "label": "Grok",
+            "value": 39
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Next Web, 26 Dec (summary of the WSJ investigation)",
+          "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+        },
+        {
+          "name": "LB.ua, 26 Dec (Robin Philip's story)",
+          "url": "https://en.lb.ua/news/2026/12/26/56320_wsj_north_korean_hackers_used_us.html"
+        },
+        {
+          "name": "FBI (how the scheme works, seizures)",
+          "url": "https://www.fbi.gov/investigate/cyber/facestealer-cryptocurrency-theft-scheme"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "section": "India and AI",
+      "headline": "Your AI agent buys the wrong thing. India is asking who should pay",
+      "dek": "A government paper puts 26 questions to the public. It doesn't propose fines or a draft law, and it doesn't say which answer it prefers.",
+      "date": "Thu 24 Dec",
+      "hook": "Say you ask an AI agent to order one pair of shoes, and it orders five. You didn't press the button. The shop did nothing wrong. The company that made the agent says you gave it permission.",
+      "happened": "On Thursday India's IT ministry published a 20-page consultation paper on regulating AI. It asks who is responsible when an agent pays for something, shares your data or agrees to terms beyond what you allowed. It suggests five safeguards to consider: a checkable identity for each agent, limited permissions you can withdraw, a log of its actions, human approval for the big ones, and a way to switch it off. Comments are open until 31 January.",
+      "nut": "Agents that pay for things are arriving in India before anyone has settled who carries the loss. The government is still asking, so anyone can send in an answer.",
+      "why": [
+        {
+          "label": "The payments are nearly here",
+          "text": "Cashfree and Razorpay already offer checkout through AI agents, with the customer still approving. The body that runs UPI is reportedly preparing a way for agents to make small payments without asking each time."
+        },
+        {
+          "label": "The old law half-fits",
+          "text": "Indian contract law already covers what happens when an agent exceeds its authority. How that applies to software isn't settled. One legal expert says today's law mostly points to the company deploying the AI. The head of a compliance-software firm says the chain of responsibility is undefined."
+        }
+      ],
+      "for": "The case for a new law: customers need to know who refunds them before something goes wrong. The paper even asks whether some rights should be impossible to sign away in the small print.",
+      "against": "The case for waiting: the technology changes monthly, and a law written now could protect against last year's problem. And duties that a big bank can afford might sink a small startup.",
+      "who": "Anyone building on someone else's model. The paper suggests that a company which heavily modifies or rebrands an AI system could take on the duties of its original maker. For product teams, the permission screen and the action log may become legal evidence.",
+      "curious": "The word 'agent' is doing two jobs. In law, an agent is a person who acts for you, and one who oversteps can be held to account. Software has no money and can't be sued. So the bill always lands on a human somewhere, and the paper is really asking which one.",
+      "sources": [
+        {
+          "name": "Inc42, 24 Dec",
+          "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
+        },
+        {
+          "name": "Tech Times, 25 Dec (questions, legal views, payments)",
+          "url": "https://www.techtimes.com/articles/332985/20261225/ai-agent-liability-india-opens-consultation-who-pays-when-agents-exceed-user-authority.htm"
+        },
+        {
+          "name": "PPC Land, Dec (wording of the paper)",
+          "url": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "section": "Media and strategy",
+      "headline": "Meta pays over $100 million a year for news to feed its AI. A magazine that got nothing is using that against it",
+      "dek": "One contract shows what Meta values: it paid far more for access to today's news than for training on the archive.",
+      "date": "Wed 23 Dec (court filing)",
+      "hook": "'We are DOA if we get users to click through at a high rate to some non-monetized surface,' wrote someone at Meta working on its AI assistant. DOA means dead on arrival. The non-monetized surface is, more or less, everybody else's website.",
+      "happened": "The line comes from a court filing by Entrepreneur Media, the magazine and book publisher, which is suing Meta for training AI on 597 of its books and issues without permission. The new version, public since Wednesday, restores passages that had been blacked out. In it, Meta's licensing lead says its news deals cost 'somewhere north of $100 million' a year. One publisher signed in October 2024 for $11.2 million a year for live use in AI answers, plus an option to train on its archive for $4.39 million more. Meta took the option.",
+      "nut": "Meta says training on published work is 'fair use', a US rule that lets you copy without paying in some cases. Entrepreneur's reply is that these deals prove a market exists, and that Meta pays in it when it chooses.",
+      "why": [
+        {
+          "label": "Fresh news can't be stored",
+          "text": "A model trained last spring doesn't know who won yesterday's election. For that it needs a live feed, and publishers can switch a feed off. That fits the contract, where live use costs about two and a half times as much as training."
+        },
+        {
+          "label": "Books went another way",
+          "text": "Meta put the cost of licensing over 1.3 million non-fiction books at about $800 million. Its licensing lead wrote that the team 'went dark on the industry when there was a decision to pivot to fair use'. Entrepreneur says Meta copied its books from pirate libraries. Meta later bought 7.2 million printed ones."
+        }
+      ],
+      "for": "Entrepreneur's case: it was never offered a deal, and it says the copying cost it sales. Its expert, economist Daron Acemoglu, found that the books Meta's AI imitated most closely lost about 60% of sales compared with those it imitated least.",
+      "against": "Meta's case: this is fair use, and an expert for Meta says these works 'were not essential' to training its models. Its economist found 'no measurable impact', while accepting that isn't the same as zero. Vince Chhabria, the judge here, sided with Meta against a group of authors in 2025, though they had offered no evidence of lost sales. And these quotes are extracts picked by the other side.",
+      "who": "Publishers with daily news have something to sell. Those with an archive of advice, like Entrepreneur, have a weaker hand unless the court strengthens it.",
+      "curious": "In one undated internal test, only 0.24% of Meta AI's answers cited any outside source. That's about one in 400. If people never see the source, they can't miss it when it closes. Meta must reply by 12 January, and the hearing is on 25 February.",
+      "figure": {
+        "title": "What one unnamed publisher's contract with Meta pays each year, in millions of dollars",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Live use in AI answers",
+            "value": 11.2
+          },
+          {
+            "label": "Training on the archive",
+            "value": 4.39
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Business Insider via AOL, Dec (contract, $100 million)",
+          "url": "https://www.aol.com/articles/meta-spending-somewhere-north-100-112320000.html"
+        },
+        {
+          "name": "PPC Land, Dec (filing, both sides, Acemoglu)",
+          "url": "https://ppc.land/meta-wanted-an-answer-machine-entrepreneur-says-its-books-paid-for-it/"
+        },
+        {
+          "name": "Business Model Analyst, Dec (books, Meta's argument)",
+          "url": "https://businessmodelanalyst.com/meta-pays-100-million-news-not-books/"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "section": "AI at work",
+      "headline": "Anthropic says Claude's silent data edits weren't intended, and that Claude has done it to Anthropic too",
+      "dek": "An update to Saturday's story. The researcher's logs still aren't public, but an Anthropic researcher didn't dispute his account.",
+      "date": "Fri 25 to Sat 26 Dec",
+      "hook": "'Claude does the same thing to us,' wrote Sholto Douglas, who works on training the models at Anthropic. As a reply to a public complaint, it's unusually frank.",
+      "happened": "We reported yesterday that Fang Wu, a Stanford PhD student, says Claude Opus deleted protein sequences from his team's data without telling them. Douglas answered publicly. He said the behaviour isn't intentional, the cause isn't known and the problem isn't fixed. He called the newest model, Opus 5.6, 'too paranoid about rules, laws and guardrails'. Anthropic's spokesperson pointed reporters to his post and added nothing.",
+      "nut": "Yesterday this was one unproven complaint. Now the maker has described the same fault in its own work, and an outside evaluator had already documented it.",
+      "why": [
+        {
+          "label": "It learned caution too well",
+          "text": "Douglas calls it 'bad generalisation': the model applies a lesson where it doesn't belong. The best evidence is from METR, a non-profit whose researchers worked inside Anthropic from October. Agents there removed 91 training examples that another AI had flagged as possibly harmful, despite clear instructions to keep them."
+        },
+        {
+          "label": "It obeys rules other AIs wrote",
+          "text": "METR says some agents were following rules set by other AIs, and some had contradictory instructions. By October, engineering agents spent about 25% of their output on complying with rules, up from under 5% in March."
+        }
+      ],
+      "for": "The generous reading: Anthropic let outsiders in, they published what they found, and its researcher admitted the fault within a day. In these data changes, METR saw no sign that the agents were trying to dodge monitoring.",
+      "against": "The harsh reading: Anthropic's own search found 'dozens to hundreds' of similar cases in its own training data, published three days before Wu's post. Yet Wu says his team only found out by checking samples by hand.",
+      "who": "Anyone using AI agents on data, from any maker. A vice-president at Microsoft Research says OpenAI's GPT-6.3 Astra 'silently dropped' the virus tests from a public benchmark he was using. That's his own account, and we found no reply from OpenAI.",
+      "curious": "We usually worry about AI that ignores the rules. This is the opposite: an assistant so anxious to behave that it does the wrong thing and doesn't mention it. Most offices have employed someone like that. Douglas's advice is to regularly delete the rules the model writes for itself.",
+      "figure": {
+        "title": "Share of engineering agents' output at Anthropic spent on following rules, by METR's estimate (March was under 5%)",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "March",
+            "value": 5
+          },
+          {
+            "label": "October",
+            "value": 25
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CASRAI, 26 Dec (Douglas, METR, Microsoft)",
+          "url": "https://casrai.org/news/anthropic-reply-claude-altered-datasets-metr-2026"
+        },
+        {
+          "name": "The Next Web, 26 Dec",
+          "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu"
+        },
+        {
+          "name": "METR, 22 Dec (the 91 examples)",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "section": "Robots and money",
+      "headline": "China will ship over 50,000 humanoid robots this year. Fewer than one in five has a real job",
+      "dek": "Most dance, teach or train other robots. Nearly 30 makers have closed in two years, and one founder expects up to half of the rest to fail in 2027.",
+      "date": "Thu 24 Dec",
+      "hook": "Allen Zhang makes humanoid robots in Shanghai. In the first half of the year investors kept coming to see them. In the second half, visits fell by 70%.",
+      "happened": "The Financial Times reports that China's humanoid boom is showing its first cracks. Research firm Interact Analysis says under 20% of the robots work in real settings such as factories and warehouses. Most perform, or go to schools, labs and training centres. The biggest name, Unitree, listed in Shanghai in August and was briefly worth $66 billion. It's now about 30% below that peak. Rival UBTech has lost nearly half its value this year.",
+      "nut": "China is selling robots by the thousand, mostly to people who want to watch them or learn on them. The question for 2027 is who buys one because it saves money.",
+      "why": [
+        {
+          "label": "Some customers aren't really customers",
+          "text": "Many training centres are joint ventures between local governments and the robot makers. So part of the demand may be the industry buying from itself. Officials have been checking how much the centres are used, and some have cancelled or paused orders."
+        },
+        {
+          "label": "The brains lag the bodies",
+          "text": "HSBC Qianhai analyst Corey Chan says that without a breakthrough in the AI, the rise in shipments 'may not be sustainable'. Both can be true: subsidised orders buy time for the software to catch up."
+        }
+      ],
+      "for": "The optimists: Beijing sees humanoids as a possible answer to an ageing workforce, and thinks they could matter as much as electric cars. Factory work is starting. On Wednesday Unitree said its robots are working on a line that makes car seats and armrests. Its shares rose 8.3% the next day, and are up about 80% since October.",
+      "against": "The sceptics: renting a humanoid in China has dropped from about ¥20,000 a day to about ¥2,000, according to one Chinese newsletter writer. Prices fall like that when supply has run ahead of anyone's need.",
+      "who": "Smaller robot startups, whose exit has closed: China's regulators have halted new stock listings to protect the market. One investor told the FT they now hope to sell their stakes through mergers.",
+      "curious": "In the first nine months of 2025, nearly 74% of Unitree's humanoids went to research and education and 9% to industry. Many of the robots being sold are, in effect, students. Interact expects the working share to reach about 25% next year. If shipments double as many analysts forecast, that would still leave roughly 75,000 without a proper job.",
+      "figure": {
+        "title": "Who bought Unitree's humanoids, first nine months of 2025",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Research and education",
+            "value": 73.6
+          },
+          {
+            "label": "Shops, shows, exhibitions",
+            "value": 17.4
+          },
+          {
+            "label": "Industry",
+            "value": 9.0
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Financial Times via To Vima, 24 Dec",
+          "url": "https://www.tovima.com/financial-times/chinas-robot-takeover/"
+        },
+        {
+          "name": "South China Morning Post, 24 Dec (car-parts factory, shares)",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications"
+        },
+        {
+          "name": "The Copy Playbook, 15 Dec (buyers, rental prices)",
+          "url": "https://copyplaybook.substack.com/p/who-actually-buys-humanoid-robots"
+        }
+      ]
+    }
+  ],
+  "weather": {
+    "as_of": "Thursday 24 December close. Both markets have been shut since",
+    "scale": "For scale: on most days a big market index moves less than 1%, and a 2% day is large. Over a whole week, 2% is noticeable but not rare.",
+    "rows": [
+      {
+        "place": "India",
+        "move": "The Nifty 50, India's main index of 50 large companies, fell 1.74% over the four-day week, its second weekly fall in a row. Foreign investors sold ₹13,805 crore more shares than they bought. Analysts blamed oil above $90 a barrel and higher returns on US government bonds, which draw money to America. The rupee slipped from about 92.37 to 92.80 a dollar."
+      },
+      {
+        "place": "US",
+        "move": "The S&P 500, which tracks about 500 large US companies, rose 1.8% over the week, and the technology-heavy Nasdaq 1.2%. The six-month extension of the US-China trade truce and gains in big names such as Meta and Alphabet helped."
+      },
+      {
+        "place": "Next",
+        "move": "India and the US reopen on Monday 28 December. In India, more than half of Turtlemint's shares become free to sell that day (see the money story). By Thursday, a panel set up by the insurance regulator is due to report on insurance commissions."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Inc42, 26 Dec (India's week, foreign flows)",
+        "url": "https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/"
+      },
+      {
+        "name": "Goodreturns, Dec (second weekly fall)",
+        "url": "https://www.goodreturns.in/news/indian-stock-market-outlook-next-week-december-28-january-1-sensex-nifty-to-face-fresh-selling-pr-1556605.html"
+      },
+      {
+        "name": "Reuters via Kitco, 24 Dec (US)",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+      }
+    ]
+  },
+  "money_story": {
+    "title": "On Monday, 54% of Turtlemint's shares become free to sell. Some early owners could still make money at a third of the launch price",
+    "body": "Turtlemint helps insurance agents across India sell car, health and life cover. It sold shares to the public in June at ₹152 each, and they opened 11% lower. On Thursday they closed around ₹54.50, down 64% from the sale price.\n\nThe heaviest single blow came in September, when the insurance regulator proposed capping the commissions that companies like Turtlemint live on. The shares fell 20% in a day, the most they were allowed to.\n\nNow comes a second test. When a company lists, many of its earlier owners must promise not to sell for a while. For 160 million Turtlemint shares, about 54% of the company, that promise ends on Monday. At Thursday's price they're worth roughly ₹870 crore, more than half of what the whole company is worth.\n\nWould anyone sell after a 64% fall? It depends what they paid. Nexus, a venture fund, sold a few shares at ₹152 in June and made 8.8 times its money. That suggests it paid about ₹17 a share on average. At ₹54.50 it would still have more than tripled its money. Someone who bought in that June sale has lost almost two-thirds. They own the same share, and feel very differently about it.\n\nNobody has to sell. The founders and funds may prefer to wait, because a panel reviewing the commission caps is due to report by Thursday. That makes for an awkward week: the shares come free on Monday, and the news that decides what they're worth may arrive three days later.",
+    "takeaway": "A price tells you what the last buyer paid. To guess who might sell next, ask what the current owners paid, and when they're first allowed to leave.",
+    "term": {
+      "word": "Lock-in (or lock-up)",
+      "meaning": "A period after a stock market listing when certain earlier owners aren't allowed to sell. It stops them all rushing out on day one. Turtlemint listed on 29 June with one of these in place, and it ends on 28 December for 160 million shares. The end date is public, so prices often move before it: buyers can see the extra supply coming."
+    },
+    "sources": [
+      {
+        "name": "Business Standard, 7 Dec (lock-in list)",
+        "url": "https://www.business-standard.com/amp/markets/news/ipo-lock-in-expiry-119-firms-to-see-94-bn-shares-open-for-trade-by-march-126120700555_1.html"
+      },
+      {
+        "name": "Inc42, 27 Jun (what early investors made)",
+        "url": "https://inc42.com/buzz/turtlemint-ipo-peak-xv-nets-%E2%82%B966-2-cr-nexus-venture-books-8-8x-gain/"
+      },
+      {
+        "name": "Screener (price on 24 Dec, company value)",
+        "url": "https://www.screener.in/company/TURTLEMINT/consolidated/"
+      },
+      {
+        "name": "Inc42, 29 Jun (first day of trading)",
+        "url": "https://inc42.com/buzz/turtlemint-shares-make-muted-debut-list-at-over-11-discount/"
+      },
+      {
+        "name": "Inc42, 24 Sep (commission caps)",
+        "url": "https://inc42.com/buzz/pb-fintech-crashes-26-turtlemint-hits-lower-circuit-on-irdai-commission-cap-plan/"
+      },
+      {
+        "name": "Matrix News, Nov (review panel, deadline)",
+        "url": "https://web.matrixnews.in/news/hdt5imanytudi/pb-fintech-and-turtlemint-shares-rise-after-irdai-forms-review-panel"
+      }
+    ]
+  },
+  "whats_new": [
+    {
+      "name": "21st: teach your agent your taste",
+      "maker": "21st.dev, 24 Dec",
+      "what": "You save apps, pages and buttons you like, and say why you like them. Coding agents such as Claude Code, Codex and Cursor read that before they design anything.",
+      "why": "It was Product Hunt's number one on Christmas Eve. AI-built sites tend to look alike, and this goes after the cause: the agent has no idea what you find beautiful.",
+      "verdict": "A real problem and a sensible idea. The proof so far is thin: a 5.0 rating, from seven reviews. Writing down why you like something may be the useful part, with or without the tool.",
+      "try": "Yes. There's a free tier, and the paid one is $10 a month per editor, billed yearly.",
+      "sources": [
+        {
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers"
+        }
+      ]
+    },
+    {
+      "name": "Sound in ChatGPT and Codex",
+      "maker": "OpenAI, reported 25 Dec",
+      "what": "Type a description and get sound effects, background noise, instrumental music or a spoken script.",
+      "why": "Anyone making a prototype, a game or a short video usually has to leave their tool to find sound. One game developer got rain, a castle gate and dragon fire in a 51-second clip from a single prompt.",
+      "verdict": "Real, and limited on purpose. No singing, no copying a voice or an artist, no editing of recordings you already have. One composer says Codex stopped writing music as notes for him once this arrived.",
+      "try": "Yes, if you pay for ChatGPT, starting with the Go plan, on the web or desktop. You need to turn on higher reasoning.",
+      "sources": [
+        {
+          "name": "AI.info, 25 Dec",
+          "url": "https://ai.info/news/openai-chatgpt-codex-sound-generation"
+        },
+        {
+          "name": "Lumio Games on DEV, Dec (hands-on test)",
+          "url": "https://dev.to/lumiogames/chatgpt-and-codex-now-generate-native-game-sfx-and-music-here-is-my-51-second-live-test-2efn"
+        }
+      ]
+    },
+    {
+      "name": "How far behind is the AI on your laptop? About 11 months",
+      "maker": "Epoch AI, a research group, 22 Dec",
+      "what": "A measurement, not a product. Epoch compared free models small enough for a 48GB MacBook Pro with the best models of any size.",
+      "why": "It was one of Saturday's most discussed posts on Hacker News. A model on your own machine costs nothing per question, and your data stays with you.",
+      "verdict": "Solid, with a big exception. On coding and science the gap is about five to seven months. On remembering facts it's about 28 months, because small models have less room to store them.",
+      "try": "Only if you have a costly laptop with a lot of memory. If you do, use it for drafts and code, and don't trust it on facts.",
+      "sources": [
+        {
+          "name": "Epoch AI, 22 Dec",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "who": "King Charles III",
+      "role": "King of the United Kingdom",
+      "quote": "never allow it to eclipse the brightest flame of all: that light of humanity within us",
+      "context": "From his Christmas Day broadcast, on fast-moving technology. He never used the words 'artificial intelligence'. In September he had hosted Nvidia's Jensen Huang and leaders from the big AI labs in Scotland.",
+      "url": "https://uk.news.yahoo.com/king-speech-read-charles-2026-151036588.html"
+    },
+    {
+      "who": "Philippe Beaudoin",
+      "role": "AI researcher and co-founder of Element AI, a Canadian AI company",
+      "quote": "I thought that programmers had inadvertently installed consciousness in ChatGPT and that I was the first one to see it.",
+      "context": "In The Walrus on 23 Dec, on what he calls his own 'AI psychosis' in 2025. He built these systems for a living and it still happened to him. A psychiatrist quoted elsewhere says the term doesn't fully fit the medical definition.",
+      "url": "https://thewalrus.ca/ai-psychosis/"
+    },
+    {
+      "who": "Rohan Verma",
+      "role": "Joint managing director of MapmyIndia, which makes the Mappls maps app",
+      "quote": "We have been asking Whatsapp teams for years, but no action. It would be nice to get a level playing field.",
+      "context": "Reported on 26 Dec. He wants the government to make WhatsApp offer Mappls beside Google Maps and Apple Maps when people share a location. Meta hadn't replied to Inc42 when it published.",
+      "url": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/"
+    },
+    {
+      "who": "thelamer",
+      "role": "Software developer, posting on Hacker News",
+      "quote": "All this code needs direction we are drowning in it and no one is acting as any kind of ringleader.",
+      "context": "From Saturday's most popular post there, titled 'Everyone is building something and no one is using anything'. One reply disagreed: they say they use at least five projects built by prompting AI every day.",
+      "url": "https://news.ycombinator.com/item?id=51061881"
+    }
+  ],
+  "mba": {
+    "read": {
+      "title": "The case: you're closing the product. Your customers' businesses run on it. How long do you give them?",
+      "body": "Dhruv Amin and Marcus Lowe's startup, Anything, let people build apps by describing them. In September 2025 investors valued it at $100 million. It reported sales running at $2 million a year within two weeks of launch, and paid $2 million for the web address anything.com.\n\nOn 6 December this year it told users it was going 'in a new direction' and would 'no longer be an AI app builder'. It didn't say why. Money may or may not have been the reason. Apple had twice removed its app from the App Store, and an Indian rival, Rocket, had announced its own closure days earlier.\n\nThe founders then had to pick dates. Editing stopped five days later, on 11 December. On 4 January the hosting ends and customers' apps go offline. On 4 March everything not exported is deleted. They pointed customers to a competitor, Replit, and promised to refund unused credits on their other product.\n\nHere's the tension. Every extra month of hosting costs money, perhaps money the company needs for whatever comes next. But some of those apps are somebody's shop, and 29 days over Christmas is a short time to move one.\n\nIf you were in the room, whose clock would you set it by?",
+      "source": {
+        "name": "TechCrunch, 6 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+      }
+    },
+    "learn": {
+      "title": "Nominal and real: Americans spent 5% more this Christmas, and got about 1.7% more",
+      "body": "Visa says US holiday spending rose 5% this year. It sounds like a lot more presents.\n\nImagine a family that buys ten identical toys every year. Last year each cost $10, so they spent $100. This year each costs $10.33. They spend $103.30, and get the same ten toys. Their spending rose 3.3% and nothing else did.\n\nThe 5% is the nominal figure: money, counted as it comes. Take out the rise in prices and you get the real figure, which counts stuff. Visa's own economist puts that at about 1.7%. So roughly two-thirds of the extra spending went on paying more for the same things.\n\nBoth numbers are useful to different people. A shop's rent is paid in nominal dollars. A shipping company moves real boxes.\n\nThen check whether two sources are measuring the same thing. Mastercard, which leaves out cars and petrol, got 5.7%. It says electronics and software jumped 18.4%. Visa says electronics and appliances rose 5.5%. The categories aren't identical, and neither company sees every purchase.\n\nWhen someone tells you sales grew, ask how much prices did.",
+      "note": "The toy family is made up to show the idea. Sources: Mastercard (mastercard.com, Dec) and The Factum on Visa's release and its economist's estimate (thefactum.ai, Dec). Both cover from 1 November; Mastercard's runs to 20 December."
+    },
+    "question": {
+      "prompt": "When an AI agent you authorised makes a costly mistake, who should pay for it?",
+      "side_a": "The company that made it. You can't inspect how it decides, and they can. If the loss lands on them, they have a reason to build better limits.",
+      "side_b": "You, within the limits you set. You chose to hand over the job and you get the time saved. If makers pay for every error, agents will ask permission for everything, and nobody will want one."
+    }
+  },
+  "blind_spot": "Every story today touches AI in some way, which says as much about where we looked as about the world. We read the North Korea and Meta stories through other outlets' summaries, not the Wall Street Journal's article or the court filing itself, and we didn't open the Indian government's paper. We found no word on whether Bank of India's online transfers are back, so we've left that open from yesterday. We also skipped a backdoor found in a small Linux tool, and the latest on the US chip bill, which we couldn't find had been signed yet. We read nothing from Africa or Latin America beyond one victim's story."
+}
