@@ -1,0 +1,417 @@
+{
+  "date": "2026-12-28",
+  "issue": 15,
+  "edition_note": "Five stories covering the weekend. Indian and US markets have been shut since Thursday, so closing prices are from 24 December, with this morning's first moves from Asia.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "AI and science",
+      "headline": "Google told Gemini to stop helping people break codes. The people who make the codes want that help",
+      "dek": "Three of the biggest AI labs now limit research into cracking encryption. More than 330 cryptographers have asked for a way in.",
+      "date": "Sun 27 Dec",
+      "hook": "Martin Hellman co-invented the kind of code that lets two strangers share a secret online. This month he signed a letter asking AI companies to let people like him try to break it.",
+      "happened": "On Sunday Google said its newest Gemini models, Carbon and Neon, will refuse to help break widely used encryption or weaken the maths underneath it. Anthropic did the same with Claude on 8 December, and OpenAI followed on the 17th. The letter, from 11 December, was written to those two. It asks for access 'under narrow safeguards against misuse'.",
+      "nut": "Encryption is trusted because experts have spent decades trying to break it and failing. Now the companies with the best tools for trying are choosing who may use them that way.",
+      "why": [
+        {
+          "label": "They found something",
+          "text": "On 5 December OpenAI and Anthropic said their unreleased models had found weaknesses in some of the maths that protects the internet. They haven't said which. US agencies say there's no immediate, widespread threat."
+        },
+        {
+          "label": "Washington was in the room",
+          "text": "Google says it acted after talking to the US government. TechCrunch says the National Security Agency, which both protects codes and breaks them, reportedly pushed the labs to limit this work. The agency has denied slowing the technology down."
+        }
+      ],
+      "for": "The labs' case: a working attack can't be recalled once it's out, and few people are affected. Anthropic says its newer, stricter filters triggered in under 0.1% of sessions in testing. Teaching and defensive work are still allowed.",
+      "against": "The cryptographers' case: attackers can use other models, so the limits slow defenders most. Anthropic gives vetted security researchers no exemption. The field's main association says broad filters can't reliably tell designing a code from attacking one.",
+      "who": "Researchers first, including academics whose ordinary questions get refused. If you build software, plan the move to 'post-quantum' codes, designed to survive much stronger computers. Gemini will still help with that.",
+      "curious": "This weekend two researchers at Tsinghua University in Beijing published an attack on a shortened version of SHA-512, a widely used digital fingerprint. The real one scrambles data in 80 steps. They broke 38, roughly 47 trillion times more cheaply than the best earlier estimate. The full version is safe. Their paper reportedly discloses a 'substantial AI contribution', mostly coding and polishing, with the ideas their own. So this kind of research is still being published for everyone to check, with AI helping at the edges.",
+      "sources": [
+        {
+          "name": "Google DeepMind, 27 Dec",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        },
+        {
+          "name": "TechCrunch, 22 Dec (NSA, critics)",
+          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war"
+        },
+        {
+          "name": "The cryptographers' letter",
+          "url": "https://cryptography-letter.ai"
+        },
+        {
+          "name": "PostQuantum, Dec (all three policies, signatures)",
+          "url": "https://postquantum.com/quantum-policy/ai-cryptanalysis-restrictions-nsa/"
+        },
+        {
+          "name": "CASRAI, 27 Dec (timeline, association's view)",
+          "url": "https://casrai.org/news/google-gemini-cryptanalysis-safeguards-2026"
+        },
+        {
+          "name": "Nanosek, Dec (what is and isn't confirmed)",
+          "url": "https://www.nanosek.com/blog/post-quantum-encryption-fact-check-2026"
+        },
+        {
+          "name": "DEV Community, 27 Dec (AI's part in the paper)",
+          "url": "https://dev.to/axrisi/gemini-carbon-cryptanalysis-safeguards-and-the-38-step-sha-512-attack-462i"
+        },
+        {
+          "name": "MLQ.ai, 27 Dec (SHA-512)",
+          "url": "https://mlq.ai/news/tsinghua-researchers-achieve-first-practical-37-and-38-step-collision-attacks-on-sha-512/"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "section": "US and China",
+      "headline": "Trump said he'd sign the chip bill. Now he won't, and it becomes law anyway",
+      "dek": "He calls it 'misguided' and won't veto it. The curbs on selling AI chips to China are due to take effect on 1 January.",
+      "date": "Sun 27 Dec",
+      "hook": "On Christmas Eve President Trump told NBC News, 'I'm going to sign it.' Three days later he posted a long explanation of why he won't.",
+      "happened": "The bill tightens US limits on selling advanced chips, and the machines that make them, to China. It passed the Senate without objection and the House 331 to 0. On Sunday Trump said he'd neither sign nor veto it. If a president does nothing for ten days, not counting Sundays, a bill becomes law while Congress is in session. That makes it law on New Year's Day.",
+      "nut": "From 1 January, limits on chip sales to China become law that the president says he opposes, and Beijing has promised to answer.",
+      "why": [
+        {
+          "label": "A veto would probably have lost",
+          "text": "Both houses had the votes to overrule him, and could have tried on 3 January. Not signing puts his objection on record without a fight he'd probably lose. That's our reading; he hasn't said so."
+        },
+        {
+          "label": "He wants the China deal",
+          "text": "The two countries extended their trade truce by six months last week. Trump says China was preparing to double its purchases of US farm goods, and that this is now 'DEAD'. He hasn't offered evidence."
+        }
+      ],
+      "for": "The supporters: Brian Mast, the Republican who chairs the House Foreign Affairs Committee, calls advanced chips 'the single most important weapon in the world today'. Tom Cotton, its Senate sponsor, says China's efforts to buy and steal US technology directly threaten national security.",
+      "against": "The critics: Trump says the bill isn't needed, because he already has the powers, and does 'serious damage' to relations with China. He says it makes a Chinese attack on Taiwan 'inevitable'. The EU objects to US rules reaching into Europe, home of the chip-machine maker ASML.",
+      "who": "Nvidia, whose Blackwell chips can't be licensed for China under the new law. Its older H200 can still go, with 15 days' notice to Congress. Cloud companies are next: rules on renting chips remotely are due within 60 days.",
+      "curious": "An unsigned law works exactly like a signed one. The missing signature matters only to an audience, and here there are two: farmers, who hear that Congress cost them a sale, and Beijing, which hears that this wasn't his idea. Watch how hard China hits back. A mild answer would suggest it accepted the message.",
+      "sources": [
+        {
+          "name": "CBS News, 27 Dec",
+          "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+        },
+        {
+          "name": "Al Jazeera, 28 Dec",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+        },
+        {
+          "name": "Unbiased Headlines, 27 Dec (dates, chip categories)",
+          "url": "https://unbiasedheadlines.com/article/trump-wont-sign-chip-export-bill-will-let-it-become-law-jan-1-days-after-saying"
+        },
+        {
+          "name": "Courthouse News, 21 Dec (supporters)",
+          "url": "https://www.courthousenews.com/house-unanimously-passes-microchip-export-overhaul-amid-nvidia-scandal"
+        },
+        {
+          "name": "sotkn, 27 Dec (licences, fines, cloud)",
+          "url": "https://sotkn.com/p/trump-will-not-sign-chip-export-bill-s-6088"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "section": "Security and money",
+      "headline": "A payments bank lost ₹3.63 crore in 17 minutes. The thieves came in through a supplier",
+      "dek": "Days later in China, attackers reportedly used companies' own accounting software to send money out of their accounts.",
+      "date": "Sat 19 Dec (India) and Thu 24 Dec (China), both reported this weekend",
+      "hook": "Between 2:48 and 3:05 on a Saturday afternoon, about 110 transfers left Jio Payments Bank. That's one every nine seconds. Staff spotted them. The money kept going until someone switched the system off.",
+      "happened": "The system belonged to an outside software vendor that handles transactions for the bank's local agents. Police have frozen about ₹68 lakh, and reports don't suggest customers' own accounts were touched. In China, the business magazine Caixin reports that attackers hit accounts linked to more than 50 payment companies, most recently on Christmas Eve. One lost several million yuan (a million yuan is roughly ₹1.3 crore).",
+      "nut": "In both cases the orders came from a system the bank had been told to trust, so they looked real. Nobody had to break into the bank.",
+      "why": [
+        {
+          "label": "The person was removed on purpose",
+          "text": "Many Chinese companies connect their accounting software straight to their bank, so payments go out without anyone logging in. Attackers reportedly altered that software, and the bank did as it was told."
+        },
+        {
+          "label": "AI may have helped",
+          "text": "Caixin says the attackers used AI tools, but no report we read says what the AI did. An older problem is clearer: one break-in came through a supplier's supplier."
+        }
+      ],
+      "for": "The case for direct links: a company paying thousands of suppliers can't have someone approve each one by hand. People at keyboards make mistakes and commit fraud too.",
+      "against": "The case for slowing down: Kingdee, a big Chinese accounting-software maker, has reportedly told customers to pause direct payments until there's a second approval, a list of allowed payees and transfer limits.",
+      "who": "Finance teams at any company whose software can pay people. Ask which outside systems can send money in your name, and how much could leave in 17 minutes.",
+      "curious": "Customers love instant transfers, and that same speed leaves a fraud team only seconds to act. The cheapest protection may be a short pause whenever a new payee and a new pattern turn up together. The catch: the first bank to add it looks slower than its rivals.",
+      "sources": [
+        {
+          "name": "ETBFSI Elets, Dec (Jio Payments Bank)",
+          "url": "https://bfsi.eletsonline.com/jio-payments-bank-cyber-fraud/"
+        },
+        {
+          "name": "Inc42, 27 Dec (Jio Payments Bank)",
+          "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/"
+        },
+        {
+          "name": "SiliconANGLE, 27 Dec (China)",
+          "url": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/"
+        },
+        {
+          "name": "Pebblous, 27 Dec (what isn't known)",
+          "url": "https://blog.pebblous.ai/blog/china-payment-erp-ai-hack-caixin/en/"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "section": "Design and small business",
+      "headline": "An AI flyer takes 30 seconds. Then the customers complain",
+      "dek": "Half of Americans in a Gallup poll think worse of businesses that make ads with AI. For a small coffee shop, the other choice is losing an hour.",
+      "date": "Wed 23 to Sat 26 Dec",
+      "hook": "Stormy Bacon runs a creative centre in Wyoming. People attacked her art-camp ad because AI had made its background. So she spent two hours designing the next one by hand, and they called that AI too.",
+      "happened": "Small shops are now a big source of AI-made ads and menus, the Financial Times reported on Saturday. One regular at New York's Christmas markets was given 'AI SLOP ALERT' stickers and plans to use them. In a survey for the design company Canva, 74% said they lose interest in brands that feel overly AI-generated. Gallup found that 49% of Americans see businesses that make ads with AI negatively, and 19% positively.",
+      "nut": "AI made a polished flyer almost free, and some customers now read polish as a sign that nobody tried.",
+      "why": [
+        {
+          "label": "It all looks alike",
+          "text": "The same few tools give everyone the same glossy style. A small shop's advantage was that it looked like nobody else."
+        },
+        {
+          "label": "It hints at what else is fake",
+          "text": "'Don't you want to actually showcase your food?' asked Gina Gacad, a market regular. If the photo isn't real, people wonder about the sandwich."
+        }
+      ],
+      "for": "The owners' case: Stacey Lee Barkhurst runs three businesses, including a drive-through coffee shop. ChatGPT makes her a flyer in about 30 seconds; doing it herself takes an hour. 'I won't be apologetic for it,' she says. Another owner says a designer costs $200 to $300 a piece.",
+      "against": "The critics' case: if a shop fakes its poster, what else is it faking? Makers Hive, which runs markets in western US states, bars AI-made signs, logos and products. An illustrator at a New York market says avoiding AI has helped her sales.",
+      "who": "Anyone deciding where to use AI in a brand. In the Gallup poll, three in four said using it for ideas or first drafts is fine if the business says so.",
+      "curious": "Canva, whose survey this is, launched an AI agent this month that designs from a prompt. So it sells the thing its own customers' customers say they dislike. Better AI may not fix that: Bacon's hand-made flyer shows that once people are suspicious, they accuse the real ones too.",
+      "figure": {
+        "title": "Americans' view of businesses that use AI to make ads (Gallup and Bentley University)",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Negative, all adults",
+            "value": 49
+          },
+          {
+            "label": "Negative, under 30",
+            "value": 66
+          },
+          {
+            "label": "Positive, all adults",
+            "value": 19
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Next Web, Dec (surveys, FT report)",
+          "url": "https://thenextweb.com/news/small-business-ai-ads-canva-survey-consumers"
+        },
+        {
+          "name": "Cowboy State Daily, 23 Dec (Wyoming owners)",
+          "url": "https://cowboystatedaily.com/2026/12/23/wyoming-small-business-owners-defend-using-ai-to-make-ads-after-catching-grief/"
+        },
+        {
+          "name": "Business Insider via Yahoo, 24 Dec (Christmas markets)",
+          "url": "https://www.yahoo.com/lifestyle/food-drink/articles/latest-ai-battleground-local-holiday-093701429.html"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "section": "Oil and shipping",
+      "headline": "Iran says sea mines are burning tankers near Hormuz. Nobody else has confirmed it",
+      "dek": "Ships really are being hit, and two Indian sailors are missing. The argument is over what's hitting them.",
+      "date": "Thu 24 to Sun 27 Dec",
+      "hook": "Thirteen Indians were aboard the Al Tarf, a tanker anchored off Oman, when something hit it on Thursday. Three were hurt. Two are still missing in the latest reports we found.",
+      "happened": "On Friday and Saturday more tankers were struck by what a British maritime agency calls unknown projectiles, including two off Saudi Arabia. Those crews are safe. Iran tells a different story: several tankers caught fire after hitting mines in and around the Strait of Hormuz, the narrow exit from the Gulf. It named no ships, and nobody independent has confirmed it.",
+      "nut": "Roughly a fifth of the world's oil normally passes through Hormuz. A missile has a sender you can pressure. A mine can hit anyone, long after it was laid.",
+      "why": [
+        {
+          "label": "Mines, says Iran",
+          "text": "It has restricted the strait since the US and Israel attacked it on 28 February, and says these ships ignored its approved routes. A mine warning also suits Iran: it pushes ships onto routes it controls. That last part is our reading."
+        },
+        {
+          "label": "Earlier attacks weren't mines",
+          "text": "The news agency AFP reviewed about 200 attacks on shipping and found none described as a mine strike. Security specialists blamed missiles and drones. That review came out on 19 December, before the latest claims."
+        }
+      ],
+      "for": "Iran's case: it told ships which routes were safe, and says the ones that burned ignored it. The US has its own reason to play down mines, since it says its forces cleared the main lanes.",
+      "against": "The US case: Washington had already called earlier claims a lie. On Thursday Treasury Secretary Scott Bessent said the strait is 'open for all except the IRGC', Iran's Revolutionary Guard. We found no US reply to the newest claims.",
+      "who": "Indian sailors first. Then Indian drivers: a government briefing says about 70% of India's crude now comes by routes that avoid Hormuz, but the price is still set globally. Petrol in Delhi was ₹102.12 a litre last week.",
+      "curious": "Oil didn't panic. Brent, the global benchmark, closed at $90.80 on Thursday, up 0.2% on a day of attacks. It averaged about $71 in February, before the war. One reading is that traders have already paid for a dangerous Gulf, and now react only to something new. Today is their first full session since the weekend's claims.",
+      "sources": [
+        {
+          "name": "Global Oil Shock, 27 Dec (attacks, price)",
+          "url": "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
+        },
+        {
+          "name": "Pomegra, 27 Dec (both accounts, AFP review)",
+          "url": "https://pomegra.io/news/hormuz-mine-claims-iran-says-three-tankers-burned"
+        },
+        {
+          "name": "Admiral Markets, 26 Dec (timeline, Bessent)",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/hormuz-tankers-mines-christmas-oil-prices"
+        },
+        {
+          "name": "Discovery Alert, 25 Dec (Al Tarf, India)",
+          "url": "https://discoveryalert.com/news/strait-hormuz-attacks-india-fuel-costs-december-2026/"
+        }
+      ]
+    }
+  ],
+  "weather": {
+    "as_of": "Thursday 24 December close for India and the US. Korea and Japan are this morning's opening prices",
+    "scale": "For scale: on most days a big market index moves less than 1%. A 2% day is large.",
+    "rows": [
+      {
+        "place": "India",
+        "move": "The Nifty 50, India's main index of 50 large companies, fell 0.96% on Thursday. Property, consumer-goods and IT shares each lost about 2%. Trading resumes this morning, and futures (bets on where the index will go) last pointed to a flat start. That was before the weekend's chip and tanker news. The reports we read gave no single cause for Thursday's fall."
+      },
+      {
+        "place": "US",
+        "move": "The S&P 500, which tracks about 500 large US companies, rose 0.71% in Thursday's half-day session, helped by optimism over the US-China truce and gains in the biggest companies. It's about 5% below October's record. Futures slipped 0.27% on Sunday evening, after Trump's post on the chip bill."
+      },
+      {
+        "place": "Korea and Japan",
+        "move": "South Korea's main index, the KOSPI, opened 1.47% lower this morning as its two chip giants fell: SK Hynix by about 2.8% and Samsung by about 1.9%. Japan's Nikkei 225 opened down 0.31%. The report blames chip shares and gives no deeper reason, but these are among the first prices since Trump's post."
+      }
+    ],
+    "sources": [
+      {
+        "name": "HDFC Sky, 24 Dec (India)",
+        "url": "https://hdfcsky.com/news/gift-nifty-points-to-flat-start-for-sensex-nifty-on-monday"
+      },
+      {
+        "name": "JBizNews, 27 Dec (US close and futures)",
+        "url": "https://jbiznews.com/stock-futures-slip-final-trading-week-2026-begins/"
+      },
+      {
+        "name": "Reuters via Kitco, 24 Dec (why US shares rose)",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+      },
+      {
+        "name": "Premarket Daily, 27 Dec (US)",
+        "url": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
+      },
+      {
+        "name": "PANews, 28 Dec (Korea, Japan)",
+        "url": "https://panews.io/articles/01a2b9f6-5ed8-7181-bfa3-88fc142dde27"
+      }
+    ]
+  },
+  "money_story": {
+    "title": "Ola seemed to have enough to cover its loan, and still didn't pay",
+    "body": "In December 2021, the year Ola was one of India's most prized startups, its parent company borrowed $500 million. By this month $66 million of that was left to repay. The deadline passed, a one-day grace period ended on 16 December, and Ola hadn't paid. Two rating agencies, Moody's and S&P, cut it to their lowest grades.\n\nHere's the odd part. In October Ola had about $35 million in cash it was free to use. It also owns 3.21% of Ola Electric, the listed scooter maker, a stake Moody's puts at about $55 million. Add them up and you get $90 million, against a $66 million debt. So why default?\n\nBecause a lender wants money on a date, and shares aren't money until somebody buys them. Selling a large block quickly pushes the price down, and Ola Electric has already fallen about 27% in six months. Finance people separate two questions. Do you own more than you owe? That's solvency. Can you pay what's due today? That's liquidity. On paper, Ola's cash and shares would cover this one loan. It has still failed the second test.\n\nIt used to have an easy answer: raise more money. At its peak investors valued Ola at $7.3 billion. In June one of them, Vanguard, valued it at about $70 million, roughly 1% of that. Ride-hailing revenue fell 42% in the year to March 2025, and on one count Rapido now has four times as many monthly users.\n\nOla is asking lenders to take part of the money now and wait for the rest. They may well agree. A patient lender could recover more than one who forces a sale.",
+    "takeaway": "Companies usually fail on a date, not on a balance sheet. When you look at one, ask what it owes, when it's due, and what it could sell by then.",
+    "term": {
+      "word": "Covenant",
+      "meaning": "A promise a borrower makes besides paying the money back. Ola's loan required it to keep cash worth 40% of whatever it still owed. On $66 million that's about $26 million. With $35 million in the bank it could meet that rule and still be about $31 million short of paying off the loan. A covenant is an early alarm for the lender. Passing it doesn't mean you can pay."
+    },
+    "sources": [
+      {
+        "name": "Inc42, 27 Dec (cash, covenant, stake, rivals)",
+        "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/"
+      },
+      {
+        "name": "Inc42, Dec (Moody's)",
+        "url": "https://inc42.com/buzz/moodys-cuts-ola-consumers-rating-to-lowest-grade-after-66-mn-loan-default/"
+      },
+      {
+        "name": "Lapaas Voice, Dec (S&P, talks with lenders)",
+        "url": "https://lapaasvoice.com/ani-technologies-defaults-on-66-million-debt-sp-also-downgrades-rating"
+      }
+    ]
+  },
+  "whats_new": [
+    {
+      "name": "Comilla: type by moving your lips",
+      "maker": "Ignacio, an independent developer, launched this past week",
+      "what": "A Mac app. Press a shortcut, mouth a sentence without a sound, and the words appear where your cursor is. The camera reads your lips and the microphone stays off.",
+      "why": "Talking to your computer is faster than typing, until you're in an open office or on a train. This keeps the speed and loses the audience.",
+      "verdict": "A clever idea that runs entirely on your machine. There are no written reviews yet, and we found no accuracy figures. English only.",
+      "try": "Yes, if you have a recent Apple-chip Mac with macOS 26.2 or later. It's free, and the code is open.",
+      "sources": [
+        {
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/comilla"
+        }
+      ]
+    },
+    {
+      "name": "Figma inside ChatGPT",
+      "maker": "Figma, announced 15 Dec, trending on Product Hunt 26 Dec",
+      "what": "Your Figma file opens inside the chat. You can point at an element, ask for variations, sort sticky notes, build slides or write down decisions in a spec.",
+      "why": "It turns the usual order around: the design tool now lives inside the conversation. For Figma that's a way to stay in the room when work starts in a chatbot.",
+      "verdict": "Useful, with one real worry. The reasons for a decision can stay in the chat unless someone writes them into the file, so a teammate sees only the result. We couldn't find which plans include it.",
+      "try": "Yes, on a file that isn't confidential. Check whether its variations reuse your components, a question users have already asked.",
+      "sources": [
+        {
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/figma"
+        },
+        {
+          "name": "Paul Lovelace on DEV, 27 Dec (not a hands-on test)",
+          "url": "https://dev.to/paullovelace/figma-is-live-inside-chatgpt-edit-design-figjam-and-slides-without-leaving-chat-but-your-canvas-428e"
+        }
+      ]
+    },
+    {
+      "name": "Flowers that fit any shape",
+      "maker": "Lingdong Huang, MIT Media Lab",
+      "what": "A program that fills any outline with vines, leaves and petals that never overlap. Give it a font and every letter grows into a garden.",
+      "why": "It was one of Sunday's most popular posts on Hacker News. It works by hand-written rules, not an AI model.",
+      "verdict": "Real, and lovely. A good reminder that a computer could make beautiful things from rules long before it could take a prompt. The page gives no release date.",
+      "try": "Yes. An online version, linked from the project page, turns a font into flowers in your browser.",
+      "sources": [
+        {
+          "name": "MIT Media Lab",
+          "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
+        },
+        {
+          "name": "Hacker News, 27 Dec",
+          "url": "https://news.ycombinator.com/front?day=2026-12-27"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "who": "Yasuhiko Hashimoto",
+      "role": "CEO of Kawasaki Heavy Industries, which makes industrial robots",
+      "quote": "There's not a single example yet of them being used for actual work in mass production.",
+      "context": "On humanoid robots, in a Financial Times interview on 27 Dec, quoted by Business Upturn. He sells the single-purpose rivals, so he isn't neutral. But Kawasaki has been building a humanoid of its own since 2015.",
+      "url": "https://businessupturn.com/technology/kawasakis-chief-executive-calls-humanoids-almost-meaningless-for-factory-mass-production/"
+    },
+    {
+      "who": "Steven Troughton-Smith",
+      "role": "Independent Mac and iPhone developer",
+      "quote": "This year, however, I'm mourning the end of software as we know it.",
+      "context": "From an essay on 24 Dec. He says AI agents now write almost all his code, and that apps will have to be usable by agents as well as people. He thinks creative work such as games is the last refuge.",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+    },
+    {
+      "who": "Paul Grubbs",
+      "role": "Cryptographer at the University of Michigan, who signed the letter in our lead story",
+      "quote": "I really hope that I'm wrong and that this is a transitory restriction.",
+      "context": "To TechCrunch on 22 Dec. In a blog post he had warned that the National Security Agency could win the next fight over encryption 'without firing a shot, all in the name of AI safety'.",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war"
+    },
+    {
+      "who": "Gary Marcus",
+      "role": "Scientist and the best-known AI sceptic",
+      "quote": "My number one prediction for 2027 is that we won't get there in 2027.",
+      "context": "Reported on 24 Dec. 'There' is superhuman AI across digital tasks, which Elon Musk has forecast by the end of 2027. In 2024 Musk said AI could pass the smartest human by 2026.",
+      "url": "https://benzinga.com/markets/tech/26/12/64426342/elon-musk-says-superhuman-ai-is-coming-by-2027-gary-marcus-says-not-so-fast-warns-ai-stocks-could-continue-to-deflate"
+    }
+  ],
+  "mba": {
+    "read": {
+      "title": "The case: you can finally go public, at up to a third less than you were worth five years ago. Do you?",
+      "body": "Razorpay handles online payments for more than 8 million Indian businesses. In December 2021 investors put $375 million into it at a value of $7.5 billion.\n\nSince then it has done much of what a company is supposed to do. In the year to March 2025, sales rose 65% to ₹3,783 crore. It moved its legal home from the US back to India, which brought a large tax bill and helped push it to a ₹1,209 crore loss. India's market regulator has reportedly cleared its draft papers.\n\nThe price is the problem. Inc42 reported on Sunday that Razorpay is considering a listing at $5 billion to $6 billion. The company hasn't confirmed it. Anyone who bought in 2021 would be sitting on a loss on listing day.\n\nWaiting is allowed. The clearance lasts 18 months, and another strong year might close the gap. But early investors and staff have held shares they can't easily sell for years. PhonePe and others are lining up to list in 2027 too, and they'll want the same investors' money.\n\nAnd a low price has one advantage. Shares sold cheaply have room to rise, and a stock that climbs is easier to raise money on later.\n\nSo is the 2021 price a fact about the company, or about 2021?",
+      "source": {
+        "name": "ShareSaathi, Nov (figures, timeline). Valuation and rivals: Inc42, 27 Dec",
+        "url": "https://sharesaathi.com/blogs/razorpay-ipo-sebi-approval-numbers"
+      }
+    },
+    "learn": {
+      "title": "Every score is a set of instructions: how quitting halfway can beat finishing",
+      "body": "In March the best AI scored under 1% on ARC-AGI-3, a set of small puzzle games with no instructions. By this month models from Anthropic and OpenAI had reached 100%.\n\nLook at how the points work. You're compared with a typical human on how many moves you take, and the ratio is squared. So if you finish all six levels of a game but use twice as many moves as the human, you get a quarter of the marks: 25%. If you match the human on the first three levels and then give up, you get 28.6%.\n\nThe one who quit beats the one who finished. That isn't a mistake. The designers wanted to reward learning quickly and punish blind guessing. But the research group Epoch AI points out that the models are only told to win. Nobody tells them that moves count.\n\nOffices do this constantly. Pay a support team by tickets closed, and hard problems get closed early. Judge a salesperson on new customers, and nobody calls the old ones.\n\nSmall print matters too. That 100% came with software that lets the model remember its reasoning between moves. Without it, the best score was 86.6%. Same model, different set-up.\n\nBefore you celebrate a number, ask two things. What would someone do if they cared only about this score? And do they know they're being scored on it?",
+      "note": "The office examples are ours. Source: WinBuzzer, 27 Dec (winbuzzer.com), citing the ARC Prize Foundation and Epoch AI. Each score comes from a single run."
+    },
+    "question": {
+      "prompt": "Should AI companies decide which kinds of research their models refuse to help with?",
+      "side_a": "Yes. They see the danger first and can act within days. If they wait for a law, the harmful version may already be public, and nobody can take it back.",
+      "side_b": "No. A few private firms would be choosing what the world may study, under rules nobody voted on and with no real appeal. Those with their own models won't be stopped at all."
+    }
+  },
+  "blind_spot": "Two of today's stories rest on reports we couldn't open: Caixin's on the Chinese payment attacks and the Financial Times's on AI ads. We read them through other outlets. On the tankers, we relied on oil and trading sites, not on the maritime agency's own warnings. We left out one story about Claude, the AI made by Anthropic: the research-news site CASRAI reports that a Seoul scientist says his lab will stop using it after Anthropic staff emailed about ideas the lab had discussed only there. He says he can't prove a link, and we found no reply about those emails. We also found no word on whether Bank of India's online transfers, from Saturday's paper, are back. And we read nothing about Africa or Latin America."
+}
