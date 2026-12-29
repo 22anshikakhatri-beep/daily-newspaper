@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-29",
+  "issue": 16,
+  "edition_note": "Six stories, all from Monday or the weekend. Prices are Monday's closes unless we say otherwise.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "AI and money",
+      "headline": "OpenAI has 1.2 billion users. Its investors now want to see the money",
+      "dek": "The Financial Times says it missed its own targets and burned $13.5 billion in a quarter. It hopes to list on the stock market within six months or so.",
+      "date": "Mon 28 Dec",
+      "hook": "OpenAI's president, Greg Brockman, told staff what counts now: 'Our most important business metric will be top-line revenue, which also is driven by efficiency.' Top-line revenue is total sales. For years OpenAI bragged about users. Now it has to talk about money.",
+      "happened": "The FT reported on Monday that OpenAI's fourth-quarter results fell short of its own targets. Sales were running at $50 billion a year in the summer, and growth has slowed since. It used up $13.5 billion in cash last quarter. It wants new money at a value of $1.25 trillion, and most current investors have reportedly balked.",
+      "nut": "OpenAI has promised to spend about $600 billion on computing through 2030. That works only if sales grow several times over, and right now they're slowing.",
+      "why": [
+        {
+          "label": "A weak product",
+          "text": "GPT-6.2, released in November, disappointed users. The Wall Street Journal reported that business sales grew only 1% that month."
+        },
+        {
+          "label": "A strong rival",
+          "text": "Anthropic, which sells mostly to businesses, was running at about $81 billion a year at the end of October. It counts partner sales more generously, but an Axios report put that effect at only 6% to 10%."
+        },
+        {
+          "label": "Most users don't pay",
+          "text": "Free users cost money every time they type. OpenAI reportedly expects adverts to cover that cost at some point in 2027."
+        }
+      ],
+      "for": "The believers' case: more than a billion people already use it, and most have yet to be charged. That's a lot of room to grow, through adverts, custom models for companies and its own chip.",
+      "against": "The doubters' case: $1.25 trillion is about 25 times yearly sales, for a company whose growth is slowing. The chip has no announced outside customers or prices.",
+      "who": "Suppliers first. Oracle fell about 3% on Monday morning, and CoreWeave and Nebius, which rent out AI computers, about 4%.",
+      "curious": "$600 billion through 2030 is roughly $150 billion a year, about three times what OpenAI sells now. So the plan depends on a customer that doesn't exist yet: OpenAI, but three times bigger. Watch the price of the new funding round to see who still believes in that customer.",
+      "figure": {
+        "title": "Yearly sales pace. OpenAI: end of November. Anthropic: end of October ($bn)",
+        "unit": "bn",
+        "bars": [
+          {
+            "label": "OpenAI",
+            "value": 50
+          },
+          {
+            "label": "Anthropic",
+            "value": 81
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Dealroom, 28 Dec (FT report, Brockman's note)",
+          "url": "https://app.dealroom.co/news/note/openai-must-prove-revenue-case-to-justify-1t-ipo-investors-say"
+        },
+        {
+          "name": "Investing.com via Yahoo, 27 Dec (FT report)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html"
+        },
+        {
+          "name": "The Motley Fool, 28 Dec (spending, Oracle)",
+          "url": "https://fool.com/investing/2026/12/28/who-s-going-to-pay-openai-s-bills"
+        },
+        {
+          "name": "24/7 Wall St., 28 Dec (share prices)",
+          "url": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/"
+        },
+        {
+          "name": "Yahoo Finance, 5 Dec (Anthropic's sales)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/openai-stalled-near-50-billion-123812026.html"
+        },
+        {
+          "name": "Axios, 3 Sep (how each counts sales)",
+          "url": "https://axios.com/2026/09/03/anthropic-and-openais-revenue-chasm-explained"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "section": "World",
+      "headline": "The US bombed a shipyard in Havana. The argument now is over what was inside",
+      "dek": "Trump says Cuba was building attack drones. Cuba says it has no offensive weapons, and experts who saw the pictures aren't alarmed.",
+      "date": "Mon 28 Dec",
+      "hook": "'What are we guilty of?' asked Niurbis Maura de la Cruz, a teacher in Havana. Hours earlier, before dawn, American F-35 jets had bombed her city's port.",
+      "happened": "The US hit a naval shipyard and a military site. President Trump said they held drones and missiles that threatened America. Cuba's president, Miguel Díaz-Canel, said one person was hurt, and that Cuba has no offensive weapons to attack the US. Cuba cut diplomatic ties. The UN Security Council is due to meet on it today.",
+      "nut": "The US hasn't attacked Cuba like this since the failed Bay of Pigs invasion in 1961, and the proof of a threat so far comes mostly from the people who ordered the strike.",
+      "why": [
+        {
+          "label": "The stated reason: drones",
+          "text": "Defence Secretary Pete Hegseth says the strike destroyed air and sea attack drones. Al Jazeera notes he gave no evidence."
+        },
+        {
+          "label": "The other reading: pressure",
+          "text": "Trump wants 'ideally, a free Cuba', hasn't ruled out regime change, and says 'we're not finished' if he doesn't like what follows. Renata Segura of the International Crisis Group says the strike may be a 'warning sign' meant to push Cuba into talks."
+        }
+      ],
+      "for": "The White House case: Trump says Cuba was a direct threat to the US, and that its torpedoes endangered shipping lanes. His aides say the strike destroyed the weapons without a shot fired back.",
+      "against": "The critics' case: Chuck Schumer, who will lead the Senate from January, says a call with officials didn't turn up 'a shred of any direct or imminent threat'. One drone in the photos looks like a Chinese model anyone can buy online.",
+      "who": "Cubans above all. A US oil blockade had already brought regular blackouts and shortages of food and medicine. Next, Congress: Democrats take control on 3 January and plan a vote to bar further attacks.",
+      "curious": "The broad US market barely moved, down 0.16%, and oil got cheaper. Cruise lines fell roughly 2% to 3%. That could change if Trump orders more strikes, or if Cuba hits back. So far it hasn't.",
+      "sources": [
+        {
+          "name": "PBS NewsHour, 28 Dec (claims, drone experts)",
+          "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
+        },
+        {
+          "name": "Al Jazeera, 28 Dec",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+        },
+        {
+          "name": "ABC News Australia, live, 29 Dec (Congress, UN, Segura)",
+          "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+        },
+        {
+          "name": "AP via OPB, 28 Dec (Havana, blockade)",
+          "url": "https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/"
+        },
+        {
+          "name": "The Company Chronicle, 28 Dec (markets)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "section": "Product and trust",
+      "headline": "Anthropic hid a computer check inside Claude's app. It says it was hunting resellers",
+      "dek": "It could look up machine IDs, antivirus status and whether you were typing. It didn't read chats, the company says, and it's now gone.",
+      "date": "Sun 27 and Mon 28 Dec",
+      "hook": "Inside Claude's Windows app was a small locked file called Umber Finch. A group of developers opened it up and found it could ask your computer 153 questions.",
+      "happened": "Run on a test machine, it filled in a report with 136 entries, from hardware IDs to open network ports. It also counted key presses and mouse movements for five seconds, though not which keys. Addy Osmani, who works on Claude Code, said on Sunday it was a test on some accounts to catch people who mass-create accounts and resell Claude. By Monday it had been removed.",
+      "nut": "Fraud checks like this are easier to defend when users know about them. The developers found no setting to turn this one off, and learned about it only by taking the app apart.",
+      "why": [
+        {
+          "label": "Resellers are a real problem",
+          "text": "The FT has reported on Chinese traders who recruit people in India and elsewhere to open accounts. One operator in Indonesia claimed 155 accounts in November."
+        },
+        {
+          "label": "Telling people would help the cheats",
+          "text": "A fraud check works best while the fraudster doesn't know what it looks for. But reports say the privacy policy doesn't mention antivirus, keyboards or mice at all."
+        }
+      ],
+      "for": "Anthropic's case: the test never touched conversations and was turned off. The developers add a caution: their numbers show what the code could collect. In the one real session they recorded, the server asked for 26 checks.",
+      "against": "The critics' case: 'Claude is malware. Uninstall it now,' wrote the cryptography researcher Nadim Kobeissi. The milder version: Anthropic hasn't said how many people were tested, what it kept, or whether anyone was banned.",
+      "who": "Companies that let staff install AI apps, whose security teams will now ask what else is inside. 'It was a test' is unlikely to satisfy them.",
+      "curious": "It's the second time this year. In July Anthropic removed hidden code from Claude Code that looked for signs a user was in China. And Osmani later said he hadn't been involved in this one, but pushed to switch it off once he found out.",
+      "sources": [
+        {
+          "name": "The Next Web, 28 Dec",
+          "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
+        },
+        {
+          "name": "Quartz, 28 Dec (Osmani, what isn't known)",
+          "url": "https://qz.com/anthropic-claude-desktop-hidden-check-resellers-122826"
+        },
+        {
+          "name": "LiteLoaderCC's report (in Chinese)",
+          "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md"
+        },
+        {
+          "name": "Analytics India Magazine, 28 Dec (resellers)",
+          "url": "https://analyticsindiamag.com/ai-news/anthropic-engineer-admits-company-put-claudes-pc-detective-to-work"
+        },
+        {
+          "name": "XDA, 28 Dec (removal)",
+          "url": "https://www.xda-developers.com/people-are-accusing-claude-of-spying-on-their-computers-as-anthropic-removes-test-code-to-catch-resellers/"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "section": "AI rules",
+      "headline": "China sent its first AI law to lawmakers. In India, the IT minister says AI makers should answer for their products like carmakers do",
+      "dek": "Both want AI companies held responsible when things go wrong. Neither has said exactly how.",
+      "date": "Mon 28 Dec",
+      "hook": "China has been promising an AI law since at least 2023. On Monday an 81-article draft finally reached lawmakers, and the public still can't read it.",
+      "happened": "State media say the draft sorts AI by risk, sets special rules for 'key AI' and makes companies liable if they fail in their safety duties. The summary doesn't define key AI or name any penalties. In interviews reported the same day, India's IT minister Ashwini Vaishnaw said companies making generative AI apps are service providers, not intermediaries.",
+      "nut": "That distinction decides who pays when a chatbot gets it wrong. An intermediary, like a phone network, usually isn't to blame for what people say on it. A chatbot writes its own sentences, so the minister says that protection shouldn't cover it.",
+      "why": [
+        {
+          "label": "Old rules were written for messengers",
+          "text": "India's shield, Section 79 of its IT Act, protects firms that carry other people's content. Vaishnaw says platforms whose algorithms choose what you see shouldn't get it either."
+        },
+        {
+          "label": "China already has the pieces",
+          "text": "It has separate rules for chatbots, deepfakes and AI companions. The group NPC Observer expects the bill to 'confirm and codify' some of them, and thinks it could pass by the end of 2027."
+        }
+      ],
+      "for": "The case for liability: a carmaker can't blame the driver for bad brakes. If AI firms pay for the harm their products do, they have a reason to test harder before launch.",
+      "against": "The case for care: a car does one job, and a chatbot answers anything. The Indian ministry's own paper, which we covered on Sunday, warns against 'blanket liability for every harmful output'.",
+      "who": "Indian startups building on someone else's model, who could answer for sentences they didn't write. If that's you, India wants comments. Its paper gives 15 January as the deadline and news reports say 31 January, so aim for the 15th.",
+      "curious": "The minister and his ministry aren't quite saying the same thing. He's giving an answer while his paper is still asking the question. Britain went a third way this month: its business secretary rejected a law on the most powerful AI.",
+      "sources": [
+        {
+          "name": "The Next Web, 28 Dec (China, UK)",
+          "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai"
+        },
+        {
+          "name": "Trend and Ticker, 28 Dec (history)",
+          "url": "https://trendandticker.com/news/technology/2026-12-28/china-draft-ai-law-81-articles-first-reading"
+        },
+        {
+          "name": "Inc42, 28 Dec (Vaishnaw)",
+          "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/"
+        },
+        {
+          "name": "India's IT ministry, the consultation paper",
+          "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "section": "Science and security",
+      "headline": "Nature has been offline since Christmas Eve. One test shows which papers you can still read",
+      "dek": "Its owner is investigating a cyber incident. The papers people were allowed to copy mostly survive elsewhere. The rest mostly don't.",
+      "date": "Thu 24 to Mon 28 Dec",
+      "hook": "Click a link to a paper in Nature and you get two words: 'Service Unavailable'.",
+      "happened": "Springer Nature, which publishes more than 3,000 journals, took its sites down on 24 December after finding signs of a cybersecurity incident. On Sunday it said access would return 'in stages' starting this week. It says there's no evidence that research records or customer data were affected. It hasn't said what happened, or whether papers still waiting to be published are safe.",
+      "nut": "Research that once sat on thousands of library shelves now often sits on one company's servers. When they go off, so does the reading.",
+      "why": [
+        {
+          "label": "Links lead to the publisher",
+          "text": "Papers carry a permanent code called a DOI, meant to work forever. But the code only points to the publisher's page. If that page is down, so is the permanent link."
+        },
+        {
+          "label": "The backup waits for disaster",
+          "text": "CLOCKSS, an archive kept for this purpose, opens only if a paper is lost for good."
+        }
+      ],
+      "for": "The publisher's case: closing everything is what a careful company does when it doesn't know how far a problem goes.",
+      "against": "The researchers' case: Egon Willighagen of Maastricht University calls the publisher a 'single point of failure'. On his blog he wrote: 'We cannot access Springer Nature literature now. Not even the Open Access articles.'",
+      "who": "Anyone with a deadline. Also inventors: a patent blog, IPKat, warns that if unpublished papers leaked, that could count as making an invention public, which can cost you the patent.",
+      "curious": "The tech site Sulat picked 400 of the publisher's 2025 papers at random and looked for copies elsewhere. It found none for 203. Then look at the licence. Of the 169 papers that anyone may legally copy and share, all but 22 turned up somewhere else. So the best backup for science seems to be permission: let people copy a paper, and somebody usually does. It's a small sample, and some copies may have been missed.",
+      "figure": {
+        "title": "Papers with no copy found elsewhere, out of 400 (Sulat's test)",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Free to copy (22 of 169)",
+            "value": 13
+          },
+          {
+            "label": "All others (181 of 231)",
+            "value": 78
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Sulat, 28 Dec (the 400-paper test)",
+          "url": "https://news.sulat.com/2026/12/28/springer-nature-outage/"
+        },
+        {
+          "name": "The Next Web, 28 Dec (status)",
+          "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+        },
+        {
+          "name": "CASRAI, 26 Dec (links, archives)",
+          "url": "https://casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026"
+        },
+        {
+          "name": "IPKat, 26 Dec (patents, journal count)",
+          "url": "https://ipkitten.blogspot.com/2026/12/the-springer-nature-hack-harbinger-of.html"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "section": "Chips and law",
+      "headline": "Singapore charged Megaspeed over 576 Nvidia servers. The charge isn't smuggling",
+      "dek": "The firm at the centre of the Nvidia scandal is accused of helping to pass on goods obtained by fraud. China doesn't come into it.",
+      "date": "Mon 28 Dec",
+      "hook": "At 10:02 on Monday morning a Singapore court heard two charges against Megaspeed, the cloud company suspected in the US of passing Nvidia chips to China. Neither charge mentions China.",
+      "happened": "Prosecutors say Megaspeed conspired with a local firm, Aperia, to move 576 servers full of Nvidia chips, worth about $162 million, to a third company, Superphi. This was between January and May 2024. Police say Aperia got the servers by lying to suppliers that it would use them itself. Megaspeed denies wrongdoing. The case returns on 22 February.",
+      "nut": "It's the first criminal case any country has brought against Megaspeed. Singapore built it on an ordinary crime, lying to a seller, instead of on American export rules.",
+      "why": [
+        {
+          "label": "US rules aren't Singapore's",
+          "text": "Washington bans certain chip sales to China. The charges don't accuse Megaspeed of breaking those rules. They use a Singapore law against handling the proceeds of crime."
+        },
+        {
+          "label": "A lie is easier to prove",
+          "text": "Showing where a server ended up means tracing it across borders. Showing that a buyer lied on a form needs paperwork. That's our reading, not the prosecutors'."
+        }
+      ],
+      "for": "Singapore's case: it's acting on its own laws, not as Washington's police officer, and it has now charged seven companies and five people.",
+      "against": "The sceptics' case: the bigger question is untouched. The Wall Street Journal has reported that Megaspeed arranged for $12 billion of Nvidia chips to go to China. These servers are worth about 1% of that. Megaspeed denies diverting chips.",
+      "who": "Anyone selling or buying servers through middlemen. A false claim to be the final user can now end in a criminal court.",
+      "curious": "The maximum fine per charge is S$1 million or twice the value involved, whichever is higher. If the court counts the servers' full $162 million, that could pass $300 million, with no need to prove a single chip reached China.",
+      "sources": [
+        {
+          "name": "Business Upturn, 28 Dec (charges, penalties)",
+          "url": "https://businessupturn.com/technology/singapore-charges-megaspeed-over-162-million-of-nvidia-servers-but-not-with-smuggling-them-to-china/"
+        },
+        {
+          "name": "TechCrunch, 28 Dec",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+        },
+        {
+          "name": "Startup Fortune, 28 Dec (the lie, the denial)",
+          "url": "https://startupfortune.com/singapore-charges-megaspeed-over-162-million-of-nvidia-chip-servers/"
+        },
+        {
+          "name": "Eurasia Business News, 28 Dec (others charged, WSJ figure)",
+          "url": "https://eurasiabusinessnews.com/2026/12/28/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips/"
+        }
+      ]
+    }
+  ],
+  "weather": {
+    "as_of": "Monday 28 December close",
+    "scale": "For scale: on most days a big market index moves less than 1%. A 2% day is large.",
+    "rows": [
+      {
+        "place": "India",
+        "move": "The Nifty 50, India's main index of 50 large companies, rose 0.44% as investors bought bank, IT and healthcare shares. Trading was thin and analysts saw no big domestic news behind it. The rupee ended near 93.51 to the dollar, weakened by a strong dollar, dearer oil and high US interest rates."
+      },
+      {
+        "place": "US",
+        "move": "The S&P 500, which tracks about 500 large US companies, slipped 0.16%, and the tech-heavy Nasdaq fell 0.38%. Reports pointed to the strike on Cuba and the coming US law that limits chip sales to China. Chip shares as a group still rose 0.84%."
+      },
+      {
+        "place": "South Korea",
+        "move": "The KOSPI, the main index, fell 2.05%, a large move. Investors sold on worry about tighter US limits on chip exports to China, which take effect on Friday."
+      },
+      {
+        "place": "Japan",
+        "move": "The Nikkei 225 fell 0.49% to close below 60,000 for the first time since 17 December, for the same reason."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Business Today, 28 Dec (India)",
+        "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-higher-key-triggers-to-watch-in-final-week-of-2026-575970-2026-12-28"
+      },
+      {
+        "name": "Particle, 28 Dec (rupee)",
+        "url": "https://particle.news/story/rupee-weakens-to-9351-on-yearend-dollar-surge"
+      },
+      {
+        "name": "The Company Chronicle, 28 Dec (US)",
+        "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+      },
+      {
+        "name": "AP via WNEM, 28 Dec (US)",
+        "url": "https://www.wnem.com/2026/12/28/us-stocks-lower-following-us-strikes-cuba-pullback-big-tech-stocks/"
+      },
+      {
+        "name": "JBizNews, 28 Dec (Korea, Japan)",
+        "url": "https://jbiznews.com/seoul-kospi-tokyo-nikkei-close-chip-export-curbs-december-28/"
+      }
+    ]
+  },
+  "money_story": {
+    "title": "Insuring $10 million of Oracle's debt hit a record $420,000 a year this month. Here's what that price is saying",
+    "body": "Suppose you've lent Oracle $10 million. You trust it, mostly. But you'd sleep better if someone promised to cover your loss should it ever stop paying.\n\nYou can buy that promise. This month it cost more than $420,000 a year for the first time, before easing a little. In late November the record was about $356,000.\n\nOracle hasn't missed a payment. So why the jump? It's borrowing heavily to build data centres, and its debt grew by about $91 billion in four years. Last quarter it spent $24.4 billion more cash than it brought in. By outside estimates, about half of its signed future business is with one customer, OpenAI, the company in today's lead story.\n\nHere's how to read the price. Imagine a default would wipe out your whole loan. Paying 4.2% a year would then break even if the odds of default were about 4.2% a year. In real life lenders usually get something back, so the true sum is messier. But the idea holds: the price is a rough guess at danger, made by people with money at stake.\n\nRough is the word. Stefan Tsonev, an investment chief at Sternlight Capital Partners, says lenders have limits on how much they can risk on one borrower. When a company borrows heavily, they buy protection to stay inside the limit. That pushes the price up even if nobody expects it to fail. He also blames 'doubts about AI monetisation'.\n\nCompare the neighbours. SoftBank, a big OpenAI backer, costs about 6%, the most since 2009. CoreWeave topped 14% in late November.",
+    "takeaway": "The price of debt insurance shows how worried lenders are today. Treat it as a warning light, not a forecast: it can go up because of danger, or because a lot of lenders need cover at once.",
+    "term": {
+      "word": "Credit default swap (CDS)",
+      "meaning": "The insurance described above. You pay a yearly fee, and the seller pays you if the borrower defaults. Prices are quoted in basis points, or hundredths of a percent, so Oracle's 420 basis points means 4.2% a year: $420,000 on $10 million. One oddity is that you can buy it without having lent anything, simply to bet that a company gets into trouble."
+    },
+    "sources": [
+      {
+        "name": "StockAnalysis, 27 Dec (prices, Tsonev, citing the FT)",
+        "url": "https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank/"
+      },
+      {
+        "name": "TIKR via Yahoo, 11 Dec (Oracle's debt)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-default-swaps-over-400-153552381.html"
+      },
+      {
+        "name": "The Motley Fool, 28 Dec (cash flow, OpenAI's share)",
+        "url": "https://fool.com/investing/2026/12/28/who-s-going-to-pay-openai-s-bills"
+      }
+    ]
+  },
+  "whats_new": [
+    {
+      "name": "NotClass: a tutor that won't give you the answer",
+      "maker": "Marius Manolachi, launched on Product Hunt on 28 Dec",
+      "what": "You bring a problem, a lecture or a research paper and explain your thinking out loud or on a whiteboard. The AI looks for the gap and asks you a question about it.",
+      "why": "Most AI tools compete to do the work for you. This one is built around the worry that you'll stop learning if they do.",
+      "verdict": "A good idea that's hard to get right. The maker is asking users where it gave the answer away too soon, so expect that to happen. The one review seems to describe an older version.",
+      "try": "Yes, free to try on a computer or tablet, not yet on a phone. Bring something you half understand.",
+      "sources": [
+        {
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/notclass"
+        }
+      ]
+    },
+    {
+      "name": "Tower of HN",
+      "maker": "Rounak Datta, launched this week",
+      "what": "It turns Hacker News, the tech world's favourite forum, into a 30-floor building. Each floor is a story and each table is a thread, and the comments are read aloud in different voices.",
+      "why": "Reading 500 comments is a chore. Overhearing a room argue is something people already enjoy.",
+      "verdict": "A charming toy, and a real design question: what else do we scroll that we'd rather overhear? You can't skip a comment yet.",
+      "try": "Yes. Free, in your browser, with no sign-up.",
+      "sources": [
+        {
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/tower-of-hn"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "who": "John Feeley",
+      "role": "Former US ambassador",
+      "quote": "There is no real military threat that I can think of.",
+      "context": "To PBS on 28 Dec, about Cuba. He also called the US approach 'ad hockery' rather than strategy. The White House says Cuba's drones were a danger to the US.",
+      "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
+    },
+    {
+      "who": "Gad Levanon",
+      "role": "Writes Labor Matters, a newsletter on the US job market",
+      "quote": "Nobody gets laid off when that happens, so there's no announcement.",
+      "context": "From a 23 Dec post on why AI's effect on jobs is easy to miss. 'That' is a manager who expects AI to do junior work and hires fewer juniors. He presents it as his opinion, not a finding.",
+      "url": "https://gadlevanon.substack.com/p/economists-were-late-on-ai-and-jobs"
+    },
+    {
+      "who": "Josh Strange",
+      "role": "Engineering manager who blogs about software",
+      "quote": "They are pulling up the ladder behind them.",
+      "context": "'They' are the big AI labs, which he says limit their models in the name of safety and keep rivals out. His 27 Dec post drew more than 1,300 points on Hacker News. The labs' answer is that limits like these stop dangerous misuse. Monday's lead story covered one of them, on code-breaking.",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+    }
+  ],
+  "mba": {
+    "read": {
+      "title": "The case: to own your own groceries, you must first limit who can own you. Do you?",
+      "body": "Swiggy's grocery arm, Instamart, delivers in minutes and loses money doing it: ₹895 crore in the July to September quarter. Its rival Blinkit made ₹184 crore.\n\nOne difference is who owns the groceries. Blinkit owns about 90% to 95% of its stock. Instamart has been selling goods that belong to other companies. Swiggy says buying its own would add about 0.8 percentage points to its margin before overheads, and give it more say over prices and range.\n\nThe obstacle was the law. In India, an online shop can hold its own stock only if Indians own and control it. So Swiggy's managers asked investors to accept a cap on foreign ownership.\n\nIn May, 72.36% said yes. They needed 75%. In August they asked again, with a cap of 49.5%, and won.\n\nThe price is real. A cap shuts out some future investors, and that can hold down the shares. Swiggy also takes on the risk that the groceries don't sell. And the gain is small next to the problem: Instamart says it needs to be about 2.3 times its size to break even.\n\nThe change was due to begin in mid-November and take two to three quarters. The shares have roughly halved this year.\n\nIs this fixing the business, or copying the leader's structure without the leader's scale?",
+      "source": {
+        "name": "StartupFeed, 24 Oct (ownership, margins). Results and share price: Upstox, 24 Dec (upstox.com)",
+        "url": "https://startupfeed.in/swiggy-instamart-inventory-model-80-bps-mid-q3-fy27/"
+      }
+    },
+    "learn": {
+      "title": "Winning on process: China's memory-chip giant came off a Pentagon list without anyone saying it was innocent",
+      "body": "On Monday the Pentagon said it was removing CXMT, China's biggest maker of memory chips, from its list of companies that help China's military. Shares in its American rival Micron fell more than 3% during the day.\n\nIt sounds like a verdict. It isn't one.\n\nIn August a US appeals court ruled on a different company, Hesai, which makes sensors for cars. The Pentagon had put it on the same list without first showing it the evidence and letting it reply. The court said that was unlawful. The Pentagon cited that ruling when it took CXMT off, which suggests its listing had the same flaw.\n\nThe Pentagon's notice says the removal is 'without prejudice'. That's a lawyer's phrase for 'we can do this again'. It could show CXMT the evidence, hear its answer and put it back. And a separate ban on US government purchases of its chips still starts in December 2027.\n\nSo there are two questions in any decision. Was it right? And was it made fairly? You can lose on the second even if you'd have won on the first.\n\nIt happens in offices too. A manager fires someone for good reasons but never warned them, and the company ends up paying.\n\nWhen you read that someone 'won', ask which question they won on. It tells you whether the fight is over.",
+      "note": "The office example is ours. Sources: Reuters via Yahoo, 28 Dec (yahoo.com/news/politics/articles/us-removes-cxmt-pentagons-list-152355213.html), and VLSI Korea (vlsi.kr/en/cxmt-pentagon-1260h-delisting-en/)."
+    },
+    "question": {
+      "prompt": "Should a company tell its users about a hidden fraud check, if telling them also tells the fraudsters?",
+      "side_a": "Yes. You can say that you check devices, and what you keep, without giving away the method. People who find out on their own will assume the worst, and they'll be slower to believe you next time.",
+      "side_b": "No. Every detail you publish is a manual for getting round it, and honest customers pay for the abuse. Banks don't explain how they spot a stolen card, and few people want them to."
+    }
+  },
+  "blind_spot": "We read the Financial Times, Wall Street Journal and Xinhua reports through other outlets, so OpenAI's missed targets and China's draft law reach you second-hand. OpenAI also published 2,478 pages on Sunday claiming a full proof of a famous maths problem, the Birch and Swinnerton-Dyer conjecture. An MIT mathematician's computer checks had found no errors by Sunday but weren't finished, and people have yet to review the papers, so we've held it. We mention Axis Bank only here: it disclosed a cyber incident on Sunday, the latest of several Indian banks to do so, and gave few details. On Sunday we told you to watch Turtlemint, whose lock-in ended on Monday. We couldn't find how its shares did. Our Cuba reporting has few Cuban voices, and we read nothing about Africa."
+}
