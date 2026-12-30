@@ -1,0 +1,417 @@
+{
+  "date": "2026-12-30",
+  "issue": 17,
+  "edition_note": "Five stories, mostly from Tuesday. Prices are Tuesday's closes unless we say otherwise.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "AI and security",
+      "headline": "Someone stole the code of two Gemini models over Christmas. Google won't say if they got the part that matters",
+      "dek": "Google says a thief copied 'code'. It hasn't said whether that includes the weights, the numbers that make the model work.",
+      "date": "Break-in Thu 24 and Fri 25 Dec, disclosed Tue 29 Dec",
+      "hook": "On Christmas Eve, while plenty of offices were empty, someone was inside one of Google's test systems, copying.",
+      "happened": "Google said on Tuesday that an attacker used 'a vulnerability involving an employee credential' to get into a cloud testing environment. They took 'copies of code' from two AI models, Gemini 4 Hydrogen and the more powerful Gemini 4 Carbon. Google says they're now shut out, and that customer data wasn't touched. The Financial Times reports that the FBI is investigating. Alphabet, Google's parent, filed it with the US markets regulator as a 'material' incident, the legal word for something investors would want to know.",
+      "nut": "Experts told Reuters it may be the first publicly known code theft from a leading AI company. How bad it is depends on a word that appears in neither Google's post nor its filing: weights.",
+      "why": [
+        {
+          "label": "If it was only code",
+          "text": "Code is the recipe. You'd still need Google's data and huge computing power to cook with it. A person familiar with the incident told the FT that rebuilding the models would be hard."
+        },
+        {
+          "label": "If it was the weights",
+          "text": "Weights are the finished dish: billions of numbers learned in training. With them and enough computers, you could run a copy. Google's own DeepMind wrote in 2025 that having them 'allows removal of most safeguards'."
+        }
+      ],
+      "for": "Google's case: it went public within days, called in law enforcement and says its products work normally. Isaac Evans, who runs the security firm Semgrep, suggests Google may be first to report a theft because it's good at spotting them.",
+      "against": "The obvious objection: a test system holding your best model needs the same locks as the real one. And by not saying what was taken, Google leaves others guessing.",
+      "who": "Rival labs first. Mistral reported its own break-in two days earlier, and Reuters couldn't establish whether they're linked. Alphabet's shares fell 1.59%.",
+      "curious": "On Sunday Google said Carbon would refuse to help break common encryption, Monday's lead story here. But a refusal built into Google's service may not follow a stolen copy out of the door. Watch for an updated filing, which Alphabet would owe if it finds the damage was worse.",
+      "sources": [
+        {
+          "name": "Google, 29 Dec",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "name": "Reuters via Investing.com, 29 Dec",
+          "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129"
+        },
+        {
+          "name": "Ynet, 29 Dec (FT report, FBI)",
+          "url": "https://ynetnews.com/business/article/b1xwl5wmxg"
+        },
+        {
+          "name": "The Next Web, 29 Dec (DeepMind on weights)",
+          "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+        },
+        {
+          "name": "Sulat, 30 Dec (code versus weights, filing)",
+          "url": "https://news.sulat.com/2026/12/30/gemini-code-theft/"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "section": "AI and business",
+      "headline": "Meta's AI chief told founders that AI will out-build them. He's sorry for the words, not the forecast",
+      "dek": "Alexandr Wang apologised on Tuesday after a private talk leaked. The apology leaves his main prediction standing.",
+      "date": "Talk last summer, leaked Tue 29 Dec",
+      "hook": "Last summer some startup founders went on a private retreat hosted by a venture capital firm. Their guest speaker told them a machine would soon do their job better.",
+      "happened": "The New York Times published quotes on Tuesday from a recording of about 45 minutes. 'Humans are so stupid,' Alexandr Wang said. 'A.I. is definitely going to be better at building businesses than humans.' He also used a slur. The same day he apologised on X for language he called 'totally dumb and wrong', and said the excerpts were out of context.",
+      "nut": "Meta's public line is the opposite. In August Mark Zuckerberg wrote that with better tools 'each person will become more capable of shaping the future, not less'.",
+      "why": [
+        {
+          "label": "He was playing a part",
+          "text": "Wang says he was asked to explore provocative ideas. The host's spokesperson called it 'disappointing' to see the talk presented as his real worldview."
+        },
+        {
+          "label": "He meant it",
+          "text": "Startup Fortune points out that his post doesn't dispute any particular quote or take back the forecast."
+        }
+      ],
+      "for": "His supporters would say founders are better served by a blunt warning than a pep talk. He also predicted 'incredible abundance' if society gets past the dangers.",
+      "against": "The case against: today's evidence points the other way. When three AI models each ran five real businesses, in a small, short test we covered on 14 December, all fifteen lost money. And he sells AI for a living.",
+      "who": "Founders: if building gets cheap for everyone, what's left is what a rival can't generate, such as customers' trust. Also Meta's own staff. Wang said he'd wanted to 'completely disempower' people tied to its earlier AI work.",
+      "curious": "He told a room of capitalists that capitalism is 'a false aim' and that 'maybe the world just looks like Norway or something'. The Times says Congress has called Zuckerberg and other tech leaders to hearings in early February. Watch whether anyone asks him if he shares his AI chief's forecast.",
+      "sources": [
+        {
+          "name": "Engadget, 29 Dec (quotes, Meta's and the host's replies)",
+          "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+        },
+        {
+          "name": "Startup Fortune, 30 Dec (apology, Zuckerberg, Congress)",
+          "url": "https://startupfortune.com/alexandr-wang-apologizes-for-his-words-not-his-warning-and-faults-the-times/"
+        },
+        {
+          "name": "TheWrap, 29 Dec",
+          "url": "https://www.thewrap.com/industry-news/tech/meta-ai-chief-alexandr-wang-apologizes-for-calling-humans-slur-stupid-at-tech-retreat/"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "section": "India and privacy",
+      "headline": "Jeevansathi was hacked. It hasn't said how many people are affected, and the law that would make it tell them starts in May 2027",
+      "dek": "The matchmaking site's owner says no payment details were stored there. It hasn't said what was taken, or when.",
+      "date": "Tue 29 Dec",
+      "hook": "People tell a matchmaking site things they'd never put on LinkedIn. On Tuesday the owner of Jeevansathi said someone had got in.",
+      "happened": "Info Edge, which also owns Naukri, told the stock exchanges of 'unauthorised access to certain systems and information' at Jeevansathi and at Zwayam, its hiring-software firm. It says Naukri wasn't affected. The filing gives no date, number of users or kind of data. Separately, The Indian Express's digital arm has emailed subscribers about a late-November break-in that may have exposed their contact details.",
+      "nut": "India's data protection law will make companies tell each affected person 'without delay'. That duty begins on 13 May 2027. Until then, what users hear is largely up to the company.",
+      "why": [
+        {
+          "label": "There are more attacks",
+          "text": "Banks and other firms the RBI regulates reported 384 cyber incidents this year up to 21 December, against 181 in all of 2025. Reported losses rose from ₹76 crore to ₹419 crore."
+        },
+        {
+          "label": "Or more are being reported",
+          "text": "Bandhan Bank and Axis Bank both disclosed incidents this week that they say didn't affect operations. Nobody has shown how much of the rise is better reporting."
+        }
+      ],
+      "for": "The companies' case: early on, nobody knows the full picture. Info Edge spoke up while still investigating, says it's fixing the holes, and is informing CERT-In, the government's cyber agency.",
+      "against": "The users' case: 'certain information' doesn't help you decide whether to worry, or tell a real call from a scammer who has read your profile.",
+      "who": "Anyone with a profile there: be wary of callers who know a lot about you. If you build products in India, write your breach notice now, not during a breach.",
+      "curious": "From May, failing to tell people can cost up to ₹200 crore. Jeevansathi billed ₹39.7 crore last quarter, so by our arithmetic the maximum fine is more than a year of its billings.",
+      "figure": {
+        "title": "Cyber incidents reported by RBI-regulated firms (2026 is to 21 December)",
+        "unit": "",
+        "bars": [
+          {
+            "label": "2023",
+            "value": 91
+          },
+          {
+            "label": "2024",
+            "value": 125
+          },
+          {
+            "label": "2025",
+            "value": 181
+          },
+          {
+            "label": "2026",
+            "value": 384
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "PTI via Outlook, 29 Dec (filing, billings)",
+          "url": "https://www.outlookindia.com/business/jeevansathi-zwayam-face-cybersecurity-incidents-no-payment-data-stored-info-edge"
+        },
+        {
+          "name": "Inc42, 29 Dec (Indian Express)",
+          "url": "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/"
+        },
+        {
+          "name": "Business Standard, 29 Dec (banks, incident counts)",
+          "url": "https://www.business-standard.com/amp/companies/news/bandhan-bank-latest-to-report-cyber-incident-as-attacks-on-lenders-mount-126122900919_1.html"
+        },
+        {
+          "name": "Viti Security (the law's dates and fines)",
+          "url": "https://vitisecurity.com/dpdp-act-india/"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "section": "Tech and strategy",
+      "headline": "Amazon's biggest cloud customers negotiated a discount. Two new lines on a web page mean it won't cover the newest AI chips",
+      "dek": "Nobody announced it. A columnist's page-tracking software caught the change.",
+      "date": "Mon 28 Dec",
+      "hook": "Corey Quinn, who helps companies argue with their Amazon cloud bills, runs software that watches AWS web pages for edits. On Monday it caught two new lines.",
+      "happened": "Big customers promise AWS, Amazon's cloud arm, a certain level of spending and get a discount in return. AWS keeps a list of services the discount doesn't cover. It has now added new bookings of reserved AI chips and new AI training plans, for offers launched from 1 December. That's the day it began renting out Nvidia's newest chips, Vera Rubin, this way.",
+      "nut": "One Vera Rubin system lists at $2,082.96 an hour, about $350,000 a week. For a customer with a 15% discount, which is Quinn's example and not a known rate, losing it costs about $52,500 a week.",
+      "why": [
+        {
+          "label": "Because it can",
+          "text": "Quinn's reading: demand for Nvidia's chips is so strong that Amazon has little reason to give money off. AWS already raised AI chip prices by about 15% in January and roughly 20% more in July."
+        },
+        {
+          "label": "Because the rules let it",
+          "text": "Contracts allow the list to grow when a new service launches. AWS seems to be treating each new round of chips as one. It hasn't explained the change."
+        }
+      ],
+      "for": "The case for Amazon: older offers keep their discount. And a deal struck on yesterday's services was never a promise about tomorrow's scarcest chips.",
+      "against": "The case against: customers committed to spending because of that discount. Quinn calls it a 'wicked precedent'. If each new chip counts as a new service, the discount covers less every year.",
+      "who": "Startups and companies training their own models on AWS. If you're signing a cloud deal in January, ask for future chips to be named in it.",
+      "curious": "One AWS customer, the software firm VTEX, had to publish its contract in a US filing. It says AWS may add a service only within 30 days of its launch. Monday was day 27 for Vera Rubin. Quinn doubts it counts as a new service at all: this way of booking chips has existed since 2023.",
+      "sources": [
+        {
+          "name": "Corey Quinn in The Register, 29 Dec",
+          "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535"
+        },
+        {
+          "name": "The Next Web, 29 Dec (price rises, contract)",
+          "url": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "section": "World",
+      "headline": "The UN's chief said the US broke international law in Cuba. The Security Council did nothing, because it can't",
+      "dek": "Following Tuesday's story: Britain says it can't support the strike, Panama has offered to host talks, and Trump says 'phase one is not the end'.",
+      "date": "Tue 29 Dec",
+      "hook": "António Guterres steps down as UN Secretary-General on Thursday. He probably spent his last speech to the Security Council condemning its most powerful member.",
+      "happened": "He told Tuesday's emergency meeting that Monday's US strike on a Havana shipyard was a 'violation of international law'. China and Russia condemned the strike, and France said it deplored it. Britain's ambassador said her government had seen no evidence to justify it. Colombia backed Washington. The meeting ended without action, since the US is one of five members that can veto any binding decision.",
+      "nut": "Close American allies are now openly against the strike. They can say no, but with a veto the US doesn't have to listen. The body that could try next is the US Congress.",
+      "why": [
+        {
+          "label": "America's reason",
+          "text": "Ambassador Mike Waltz said Trump wouldn't let Cuba become 'the Houthis of the Caribbean', after the Yemeni group that attacks ships."
+        },
+        {
+          "label": "Why allies doubt it",
+          "text": "The administration has published no proof, and US lawmakers briefed on the intelligence reported no sign that Cuba was planning an attack."
+        }
+      ],
+      "for": "The White House case: waiting for a drone to be launched at Florida or at shipping would be reckless, and the US says nobody was hurt.",
+      "against": "The critics' case: owning a weapon isn't an attack. If a suspected one is enough, any country can bomb its neighbour. Cuba says one person was injured.",
+      "who": "Cubans, whose military is on full alert. Airlines too: the EU has told its own to stay out of Cuban airspace until 4 January.",
+      "curious": "Trump says Cuba is 'ready to talk'. Cuba denies that any talks took place. Panama and a group of Caribbean states have offered to help, and neither side had accepted. House Democrats plan a vote next week to limit Trump's power to strike again.",
+      "sources": [
+        {
+          "name": "Al Jazeera, 29 Dec (the meeting)",
+          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+        },
+        {
+          "name": "AP via KSTP, 29 Dec (no action, veto)",
+          "url": "https://kstp.com/ap-top-news/ap-top-news-general/the-latest-us-faces-criticism-at-un-over-cuba-strike-but-security-council-takes-no-action/"
+        },
+        {
+          "name": "AP via KSAT, 29 Dec (Guterres's exit)",
+          "url": "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/"
+        },
+        {
+          "name": "The Pioneer, live, 29 Dec (talks, flights, Congress)",
+          "url": "https://dailypioneer.com/world/us-cuba-live-trump-says-cuba-is-ready-to-talk-after-us-strike-on-havana"
+        }
+      ]
+    }
+  ],
+  "weather": {
+    "as_of": "Tuesday 29 December close",
+    "scale": "For scale: on most days a big market index moves less than 1%. A 2% day is large.",
+    "rows": [
+      {
+        "place": "India",
+        "move": "The Nifty 50, India's main index of 50 large companies, fell 0.46%. Reports blamed oil above $91 a barrel, a weaker rupee and disappointing November factory data. It's down 3.33% for 2026 with two trading days left, on course for its first yearly fall in 11 years. The rupee touched its lowest in over a month, then recovered to about 93.57 to the dollar after state-run banks sold dollars."
+      },
+      {
+        "place": "US",
+        "move": "The S&P 500, which tracks about 500 large US companies, slipped 0.34%, and the tech-heavy Nasdaq fell 0.61%. Chip shares dropped, Micron by 4.54%, and US government borrowing costs rose again. That's today's money story."
+      },
+      {
+        "place": "Taiwan",
+        "move": "The Taiex, the main index, jumped 2.39%, a large move. Chip shares recovered from Monday's fall, as analysts said the coming US limits on sales to China were mostly reflected in prices already."
+      },
+      {
+        "place": "South Korea and Japan",
+        "move": "South Korea's KOSPI rose 1.93%, making back most of Monday's drop. Japan's Nikkei 225 rose 1.35% to finish above 60,000 again, led by companies that make chip equipment."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Business Today, 29 Dec (India)",
+        "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-give-up-previous-sessions-gains-what-lies-ahead-for-d-street-576239-2026-12-29"
+      },
+      {
+        "name": "Reuters via Business Recorder, 29 Dec (rupee)",
+        "url": "https://www.brecorder.com/news/40455833/india-rupee-hits-over-one-month-low-recovers-to-end-little-changed"
+      },
+      {
+        "name": "StockTitan, 29 Dec (US)",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+      },
+      {
+        "name": "AP via Yahoo, 29 Dec (US)",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+      },
+      {
+        "name": "Chip Dispatch, 29 Dec (Taiwan)",
+        "url": "https://chipdispatch.com/articles/taiex-rebounds-2-4-as-chip-stocks-recover-ahead-of-us-export-curbs"
+      },
+      {
+        "name": "Seoul Economic Daily, 29 Dec (Korea)",
+        "url": "https://en.sedaily.com/market/2026/12/29/kospi-closes-up-193-percent-at-523844"
+      },
+      {
+        "name": "ad-hoc-news, 29 Dec (Japan)",
+        "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-1-35-prozent-higher-at-60-755-81-on-chip-rebound/70708917"
+      }
+    ]
+  },
+  "money_story": {
+    "title": "The US government now pays about 5% to borrow for ten years. Here's how that reaches a startup",
+    "body": "On Tuesday the US government tried to borrow $44 billion for seven years, and buyers weren't keen. For each dollar on offer it got about $2.30 of bids, the fewest at a seven-year sale since December 2021. To sell the debt, it had to pay 4.985% a year. A month ago it paid 4.708%.\n\nThe number everyone watches is the ten-year rate. It ended Tuesday near 5.07%, after nine days of rises. If it stays there until tomorrow night, it will be the first time since 2001 that a year has ended above 5%.\n\nWhy are lenders asking for more? Prices are rising 3.7% a year, so a chunk of the interest only replaces lost buying power. The Fed, America's central bank, raised rates this month and hinted at more. And the government owes over $40 trillion, so there's always another loan to sell. Holiday week didn't help: many buyers were away.\n\nNow follow it outward. Lending to the US government is treated as the safest thing you can do with money. So every other borrower pays that rate, plus something extra for being riskier. US home loans are priced this way, and so are many company loans.\n\nShares feel it too. A startup promising profits in 2036 is asking you to wait ten years. When waiting safely pays 5%, that promise has to be bigger to be worth your while. That's why high rates tend to hurt young, fast-growing companies most.",
+    "takeaway": "The ten-year rate is the price of patience. When it goes up, anything that pays off far in the future, such as a startup, a data centre or a degree, has to clear a higher bar.",
+    "term": {
+      "word": "Bond yield",
+      "meaning": "The yearly return you'd get by buying a bond at today's price and keeping it until it's repaid. It moves opposite to the price. Say you bought a ten-year US bond for $1,000 a year ago, paying 4.16%, or $41.60 a year. New ones now pay about 5.07%, or $50.70. Nobody will give you $1,000 for the worse deal, so you'd have to sell yours for about $935, by our arithmetic. The buyer collects your $41.60 a year plus the missing $65 when the bond is repaid, which adds up to 5.07% a year."
+    },
+    "sources": [
+      {
+        "name": "Wallstreetcn via Longbridge, 29 Dec (the auction)",
+        "url": "https://longbridge.com/en/news/310008294"
+      },
+      {
+        "name": "PrimeXBT, citing CoinDesk, 29 Dec (2001, debt)",
+        "url": "https://primexbt.com/news/us-10-year-treasury-yield-is-on-track-for-its-first-year-end-above-5-since-2001/"
+      },
+      {
+        "name": "Business Upturn, 29 Dec (inflation, holiday trading)",
+        "url": "https://businessupturn.com/usa/money/us-markets/weak-us-treasury-auctions-push-global-bond-yields-higher-as-investors-reassess-interest-rate-outlook/"
+      },
+      {
+        "name": "QUE.com, 29 Dec (nine-day rise)",
+        "url": "https://que.com/stocks-slide-for-a-second-day-as-10-year-treasury-yield-pushes-above-5-and-fed-hike-bets-build/"
+      },
+      {
+        "name": "Theo, Dec (home loans)",
+        "url": "https://heytheo.io/blog/mortgage-rates-december-2026-fed-hike-homebuilders"
+      }
+    ]
+  },
+  "whats_new": [
+    {
+      "name": "TinyASR: speech to text that never leaves your phone",
+      "maker": "Telegram, free for anyone to build with",
+      "what": "It turns speech into text on your own device, with no internet. It covers 75 languages, in downloads of about 30 to 40 MB each.",
+      "why": "Most dictation sends your voice to a company's computers. This doesn't have to. In Telegram's own tests it gets about 10% of Hindi words wrong, against 26% for Apple's and Google's phone versions.",
+      "verdict": "Real, with gaps. Apple's still does better in English, by Telegram's own numbers. An outside tester found TinyASR dropped zeros from some prices in Italian and Kazakh. Tamil and Telugu are much weaker than Hindi. It handles one language at a time, so Hinglish may trip it up.",
+      "try": "Yes. A demo runs in your browser at dkaraush.github.io/tinyasr/web.",
+      "sources": [
+        {
+          "name": "MarkTechPost, 29 Dec",
+          "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/"
+        },
+        {
+          "name": "Sulat, 30 Dec (hands-on test)",
+          "url": "https://news.sulat.com/2026/12/30/telegram-tinyasr/"
+        }
+      ]
+    },
+    {
+      "name": "Nuko: motion design with an AI in the same file",
+      "maker": "Tapdig Soltanov, on Product Hunt on 29 Dec",
+      "what": "A tool for animating graphics in your browser. You can do it by hand, or connect Claude or ChatGPT and watch it edit the project you have open.",
+      "why": "Many AI design tools hand you a finished clip you can't easily change. Here the AI works on layers you can still move yourself.",
+      "verdict": "Promising and very new. The only comment we saw was the maker's own, so nobody independent has vouched for it yet.",
+      "try": "Yes. The free plan allows 100 AI actions a week and exports up to 720p. Try a logo or a loading animation first.",
+      "sources": [
+        {
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/nuko"
+        }
+      ]
+    },
+    {
+      "name": "NOCA: an AI agent that has to show its work",
+      "maker": "Nvidia's research team, posted 18 Dec, on Product Hunt on 29 Dec",
+      "what": "Free software for testing AI agents that use a computer for you. Passwords stay outside the agent's reach, and each approval covers one exact action.",
+      "why": "The agent can't simply announce that it's done. It has to point to evidence recorded along the way.",
+      "verdict": "The ideas are worth stealing even if you never run it. With Claude Opus 5.5 doing the thinking, it fully solved 88% of tasks on one well-known test but only 44% on a newer, harder one. Those are Nvidia's own numbers.",
+      "try": "Only if you're technical. If you design agents, read the list of safeguards instead.",
+      "sources": [
+        {
+          "name": "Trend and Ticker, 24 Dec",
+          "url": "https://trendandticker.com/news/technology/2026-12-24/nvidia-nvda-noca-open-source-computer-use-agent"
+        },
+        {
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/nvidia"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "who": "Satya Nadella",
+      "role": "Microsoft's CEO",
+      "quote": "I sometimes catch myself wondering whether any of this will actually leave people better off.",
+      "context": "From an essay posted on X on 27 Dec comparing AI to the Renaissance, which left us great art and was often miserable to live through. He wants AI judged by problems solved, not test scores. Microsoft forecast about $170 billion of capital spending for 2026.",
+      "url": "https://ai.info/news/satya-nadella-questions-ai-benefits"
+    },
+    {
+      "who": "Cynthia Kaiser",
+      "role": "Former senior FBI cyber official",
+      "quote": "Why spend years and billions of dollars developing a technology when you can steal it?",
+      "context": "On the Gemini theft, reported on 29 Dec. She thinks a country such as China or Russia is the likeliest customer. Google hasn't named a suspect, and we found no evidence tying any country to it.",
+      "url": "https://ynetnews.com/business/article/b1xwl5wmxg"
+    },
+    {
+      "who": "Armin Ronacher",
+      "role": "Creator of Flask, a popular tool for building websites",
+      "quote": "Many of our communities see this change as a threat to their existence, and they are not wrong about the risks.",
+      "context": "From a 27 Dec post about AI and the people who write free software. He uses AI heavily. Many of his friends refuse to, and he wishes they were part of the argument about where it goes.",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"
+    },
+    {
+      "who": "Simon Willison",
+      "role": "Software developer who tests every new AI tool",
+      "quote": "Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.",
+      "context": "From 27 Dec. Technical debt is messy code you leave for later. The common fear is that AI creates more of it. His point is that cleaning up now takes one instruction and a few minutes of checking.",
+      "url": "https://simonwillison.net/2026/Dec/27/"
+    }
+  ],
+  "mba": {
+    "read": {
+      "title": "The case: your self-driving shuttle works. Do you keep building it, or stop and find out who'll pay?",
+      "body": "In 2021 two founders in Bengaluru set out to build a car that could handle Indian traffic by itself. They called the company Minus Zero.\n\nThey had about $3 million and a team of 20. They chose to build everything themselves: the software, the AI and the systems underneath.\n\nIt worked, up to a point. In 2023 their shuttle drove around a campus. By 2025 their cars were on public roads with a person supervising. Two big carmakers signed on to develop with them.\n\nAt every step there was a choice. They could spend the next rupee making the car better, or spend it finding out whether anyone would buy, and at what price. The first shows progress you can film. The second might bring bad news.\n\nThis week the company said it's closing. A sale fell through, and it judged a move abroad unworkable. Co-founder Gagandeep Reehal said proving the technology works doesn't prove there's a business in it, or that the market is ready. They should have tested demand and pricing much earlier, he said. 'That's the part we own. Not the market. Us.'\n\nThere's a fair reply. Without a working shuttle, what could they have asked customers to pay for? Carmakers don't sign up to a slide.\n\nYou have $3 million and a hard technical idea. How much of it do you spend before you ask someone for money?",
+      "source": {
+        "name": "Business Today, 29 Dec. Also Inc42, 29 Dec (inc42.com), for the sale and the move abroad",
+        "url": "https://www.businesstoday.in/technology/startups/story/we-are-winding-down-minus-zero-how-a-bengaluru-startups-self-driving-ambitions-ran-out-of-runway-576219-2026-12-29"
+      }
+    },
+    "learn": {
+      "title": "Free riding: the Linux manual has lost its keeper, because everyone uses it and almost nobody pays",
+      "body": "Linux is the free software that countless servers run on. It comes with a manual, and for years one man, Alejandro Colomar, has kept it up to date.\n\nAt 1 a.m. on Christmas Day he wrote to the project's mailing list to say he was stopping, with no date for coming back. He can't afford to go on.\n\nHe did the job unpaid for four years. Then five companies agreed to fund him: Google, Meta, Red Hat, Hudson River Trading and Adfinis. Two of them didn't renew. The money never rose, though his costs did. We don't know why the two left.\n\nStill, why would companies that rely on something let it go? Look at it from inside one of them. If you pay, you get the manual. If you don't pay and somebody else does, you still get the manual. So each company is tempted to wait for another to pay. When enough of them do that, the money runs short.\n\nEconomists call this free riding. It turns up wherever you can't shut out people who don't pay, from street lights to clean air.\n\nThe usual fixes are to make everyone pay, as taxes do, or to give payers something the rest don't get, such as a say in what comes next. Asking nicely is the weakest fix, and it's the one he has left.\n\nNext time something useful is free, ask who's paying, and what happens when they stop.",
+      "note": "Sources, 29 Dec: Korben (korben.info), Linux und Ich (linuxundich.de) and Newzino (newzino.com). The street-light comparison is ours."
+    },
+    "question": {
+      "prompt": "When an AI company is robbed, should it have to tell the public exactly what was taken?",
+      "side_a": "Yes. If a powerful model is loose without its safety limits, other companies and governments need to prepare. The labs say these systems could be dangerous, so losing one isn't a private matter.",
+      "side_b": "No. Saying exactly what was taken tells the thief what they have and tells other thieves what to look for. Inform the police and regulators in full, and the public once it's safe."
+    }
+  },
+  "blind_spot": "Our two biggest stories lean on papers we couldn't open. We read the Financial Times on the Google theft, and the New York Times on Wang's recording, through other outlets, and nobody outside the Times seems to have heard the tape. Every technical fact about the theft comes from Google. The AWS story rests on one columnist and an outlet that followed him, and we found no reply from Amazon. We didn't open the Info Edge filing itself. Cuba's story comes mostly from diplomats and live blogs, with one journalist in Havana. The Fed publishes the minutes of its December meeting today, after this paper goes out. We read nothing from Africa."
+}
