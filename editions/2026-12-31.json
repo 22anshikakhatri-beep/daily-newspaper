@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-31",
+  "issue": 18,
+  "edition_note": "Five stories, all from Tuesday night and Wednesday. Prices are Wednesday's closes unless we say otherwise.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "Product and policy",
+      "headline": "Snapchat will cut teenagers off after 90 minutes a day by default. It drops to an hour if its rivals sign up too",
+      "dek": "Snap settled with 39 US attorneys general. YouTube refused a similar condition in Meta's deal in September.",
+      "date": "Wed 30 Dec",
+      "hook": "Fifteen minutes into scrolling, a notice. At an hour, a forced pause. At ninety minutes, the videos stop until midnight, and at midnight they're blocked again until 6 a.m.",
+      "happened": "That's the default Snap must bring in by August for 13 to 17-year-olds in the American states that signed. A teenager can tighten the limits alone, but only a parent can loosen them. The states said Snap built the app to hook children. Snap admits no wrongdoing, but will pay about $350 million over eight years, or $500 million if every eligible state joins. Courts still have to approve it.",
+      "nut": "The states took money, and they also wrote down which screens close, at what hour, and who holds the key.",
+      "why": [
+        {
+          "label": "Snap needed certainty",
+          "text": "Meta settled in August for up to about $18 billion, and Snap has far less to spend. This deal costs about two days of sales a year, by trade site PPC Land's sums."
+        },
+        {
+          "label": "Or the terms are bearable",
+          "text": "One reading: messages stay open all night, and the harshest rules wait until TikTok and YouTube face them too."
+        }
+      ],
+      "for": "The states' case: a default does what willpower can't, and no teenager is the only one in class who's been cut off.",
+      "against": "Matthew Bergman, whose law firm represents more than 2,500 plaintiffs, called the deal a 'travesty' and the money 'paltry'. Children, he says, get around night limits.",
+      "who": "Anyone designing for under-18s: defaults, streaks and like counts are now things a state can negotiate.",
+      "curious": "Meta's deal sets a two-hour limit. Researchers tested that idea on phone records from 1,803 American teenagers. On Meta's apps alone, it would touch 7.7% of them. On all five big apps, 63%. Limit one app, and people may just move next door.",
+      "figure": {
+        "title": "Share of teens a two-hour daily limit would affect",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Meta's apps only",
+            "value": 7.7
+          },
+          {
+            "label": "All five big apps",
+            "value": 63
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Connecticut attorney general, 30 Dec (terms)",
+          "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-bipartisan-national-settlement-with-snapchat"
+        },
+        {
+          "name": "Snap's filing, 30 Dec (money, no admission)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm"
+        },
+        {
+          "name": "AP via PBS, 30 Dec (critics)",
+          "url": "https://pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
+        },
+        {
+          "name": "PPC Land, 30 Dec (chat, ads, who can change limits)",
+          "url": "https://ppc.land/snapchat-will-cut-teens-off-after-90-minutes-a-day-chat-stays-open/"
+        },
+        {
+          "name": "UW Medicine, 16 Dec (the phone study)",
+          "url": "https://newsroom.uw.edu/news-releases/new-limits-on-teen-social-media-use-may-fall-short"
+        },
+        {
+          "name": "Yahoo, 24 Sept (YouTube's refusal)",
+          "url": "https://finance.yahoo.com/media-advertising/articles/youtube-refuses-join-meta-settlement-200258306.html"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "section": "AI and business",
+      "headline": "SpaceX reportedly trained Grok on Claude's answers. The company it copied from is also its biggest customer",
+      "dek": "The New York Times says it went on for more than a year. Elon Musk says the amount was 'microscopic', and that he was the one who cut Claude off.",
+      "date": "Reported Wed 30 Dec, about events up to Nov",
+      "hook": "In November, engineers at SpaceX and Tesla opened a memo saying their access to Claude, Anthropic's AI, was 'disabled effective immediately'.",
+      "happened": "The New York Times explained why on Wednesday, citing more than a dozen current and former employees. It says SpaceX engineers had been feeding Claude's answers into Grok, their own AI, which Anthropic's terms forbid. Blocked in January, some switched to personal accounts. One project wanted a million examples of Claude's coding and was stopped at 100,000. Musk called the paper a 'garbage publication'. He didn't deny that some of Claude's work went in.",
+      "nut": "Training one AI on another's answers is called distillation, and most AI companies ban it. Here the copier and the copied also can't easily walk away from each other.",
+      "why": [
+        {
+          "label": "They were catching up",
+          "text": "Reuters says Claude is widely seen as the leader in coding, while SpaceX's AI arm has struggled for users."
+        },
+        {
+          "label": "Or it was a trace amount",
+          "text": "Musk says the fight was over 'tainted data', and the amounts were tiny. That doesn't explain a plan to collect a million examples, if the Times is right."
+        }
+      ],
+      "for": "Musk's case: Grok trains on about 130 trillion tokens, the word-pieces AI reads, so a few examples are 'irrelevant'.",
+      "against": "The case against: SpaceX accepted Anthropic's terms, and going round a block with personal accounts isn't an accident. Anthropic itself declined to comment.",
+      "who": "Any company building AI while using a rival's. Check what your contract says about outputs.",
+      "curious": "Money flows the other way. Anthropic rents SpaceX's data centres and could pay up to $120.5 billion through 2029. Musk says relations are 'very positive', and that Tesla signed a long-term deal for Claude last week.",
+      "sources": [
+        {
+          "name": "Reuters via Yahoo, 30 Dec",
+          "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
+        },
+        {
+          "name": "AOL, 30 Dec (memo, examples, audit)",
+          "url": "https://www.aol.com/articles/elon-musks-spacex-tesla-lost-171818000.html"
+        },
+        {
+          "name": "OfficeChai, 30 Dec (Musk's posts)",
+          "url": "https://officechai.com/ai/elon-musk-calls-new-york-times-a-sht-rag-says-he-had-cut-anthropics-usage-off-at-spacex-tesla-instead-of-other-way-around/"
+        },
+        {
+          "name": "Quartz, 30 Dec (biggest customer)",
+          "url": "https://qz.com/musk-spacex-anthropic-grok-training-report-123026"
+        },
+        {
+          "name": "MLQ, 30 Dec (Tesla deal)",
+          "url": "https://mlq.ai/news/musk-says-tesla-signed-long-term-anthropic-deal-disputes-grok-report/"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "section": "IPOs",
+      "headline": "Oura's sales nearly doubled. Its new IPO papers leave the price blank",
+      "dek": "The smart-ring maker called off its listing hours before pricing in September. Now it's back, with better numbers and no price on the tag.",
+      "date": "Wed 30 Dec",
+      "hook": "In September, bankers had finished pitching Oura to investors. Hours before the price was due to be set, its CEO, Tom Hale, called the whole thing off.",
+      "happened": "On Wednesday Oura filed updated papers for a US listing, with the price and number of shares left empty. In September it wanted $40 to $44 a share. The papers show a strong year: sales up 92% to $1.75 billion, and a profit of $136.5 million after roughly breaking even the year before.",
+      "nut": "The business looks better than it did in September. The open question is the one that seemed to sink that attempt: what is it worth?",
+      "why": [
+        {
+          "label": "It cost too much",
+          "text": "At $42 a share, Oura would be worth about 99 times its yearly profit. Some buyers reportedly balked. This autumn Oura bought back some shares at $29."
+        },
+        {
+          "label": "Most of the money wasn't for Oura",
+          "text": "Existing owners were selling 73% of the shares. Nearly all of Oura's own part was set aside for tax on staff stock, leaving about $6 million for the business."
+        },
+        {
+          "label": "The official reason",
+          "text": "Oura blamed an uncertain market. Jay Ritter, who studies IPOs, says companies 'always blame it on market conditions'."
+        }
+      ],
+      "for": "The believers' case: sales nearly doubled, at a profit. Its 5.85 million members brought in $352 million, the kind of money that comes back.",
+      "against": "The doubters' case: four-fifths of sales still come from selling rings, and Apple could make one. Peloton and GoPro were loved too, and by October both had lost over 80% since listing.",
+      "who": "Founders of consumer gadgets hoping to list in 2027.",
+      "curious": "Warranty claims jumped to $106.8 million from $28.8 million, after battery trouble in some rings. A ring is sold once, but the promise to replace it lasts longer.",
+      "figure": {
+        "title": "Who would've got the money in September, at $42 a share ($bn, before costs)",
+        "unit": "bn",
+        "bars": [
+          {
+            "label": "Existing owners",
+            "value": 1.53
+          },
+          {
+            "label": "Oura",
+            "value": 0.57
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Quartz, 30 Dec",
+          "url": "https://qz.com/oura-ipo-price-range-investors-valuation-123026"
+        },
+        {
+          "name": "Fortune, 6 Oct (why it was pulled)",
+          "url": "https://fortune.com/2026/10/06/why-did-oura-pull-its-ipo/"
+        },
+        {
+          "name": "Oura's September filing (use of the money)",
+          "url": "https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm"
+        },
+        {
+          "name": "Techi, 30 Dec (multiples, warranty)",
+          "url": "https://www.techi.com/oura-ipo-price-99-times-profit-new-filing/"
+        },
+        {
+          "name": "Front Pack Sports, 30 Dec (rings versus members)",
+          "url": "https://frontpacksports.com/oura-ipo-revival-nasdaq-revenue-2026/"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "section": "India and manufacturing",
+      "headline": "India said yes to Dixon's Chinese partner. Dixon says China never did",
+      "dek": "India's big electronics maker will now build phone and TV screens alone. Its shares fell almost 14%, then won back more than half.",
+      "date": "Filed Tue 29 Dec, shares Wed 30 Dec",
+      "hook": "Dixon Technologies spent two and a half years arranging a marriage with HKC, a Chinese screen maker. On Tuesday, two days before the deadline, both sides called it off.",
+      "happened": "HKC was to own 26% of Dixon's display business, which will make screen modules for phones, TVs, laptops and cars. India's IT ministry approved that in March. Dixon's management says the Chinese approvals were unlikely to arrive in time. The shares dropped about 14% on Wednesday morning, recovered after a call with investors, and closed down 5.9% on the BSE.",
+      "nut": "India makes Chinese investors get permission to come in. Here Delhi gave it, and by Dixon's account the deal died waiting for permission to leave.",
+      "why": [
+        {
+          "label": "Beijing's paperwork",
+          "text": "This is management's account. The filing itself says only that some conditions hadn't been met."
+        },
+        {
+          "label": "Dixon may need the partner less",
+          "text": "The plant is already built. Dixon says HKC will still give technical help, and that it can now buy technology from others too."
+        }
+      ],
+      "for": "Dixon's case: it keeps the whole business, and its targets haven't moved. It still expects up to ₹7,000 crore of sales in about four years. 'The opportunity remains intact,' said managing director Atul Lall.",
+      "against": "The worry: it now pays the full bill alone, up to ₹1,200 crore. Renu Baid Pugalia of IIFL Capital warned that failing to get technology from China 'could undermine India's electronics and semiconductor localization ambitions'.",
+      "who": "If your factory plan needs a Chinese partner, allow for Beijing saying nothing. Phone brands should watch April and May, when Dixon expects to supply its first phone displays.",
+      "curious": "By Dixon's account HKC lost its stake but not its role. So what was the 26% for? One answer is commitment: an owner loses money when the factory struggles, and an adviser doesn't. Watch the customer audits due by the end of February.",
+      "sources": [
+        {
+          "name": "YourStory, 30 Dec (approvals, close)",
+          "url": "https://yourstory.com/2026/12/dixon-technologies-share-price-declines-following-jv-termination-with-chinese-firm"
+        },
+        {
+          "name": "Business Today, 30 Dec (the call, targets)",
+          "url": "https://www.businesstoday.in/markets/stocks/story/dixon-tech-shares-soar-13-from-days-low-heres-what-triggered-recovery-576411-2026-12-30"
+        },
+        {
+          "name": "Electronics For You (the filing's wording)",
+          "url": "https://www.electronicsforyou.biz/industry-buzz/dixon-wont-proceed-on-the-jv-with-hkc/"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "section": "India and money",
+      "headline": "India taxes crypto but has no full rulebook for it. A report to Parliament says India isn't ready to write one",
+      "dek": "In it, enforcement officials accuse CoinSwitch's owner of ₹47,000 crore in purchases that broke foreign-exchange rules. It says the case is undecided and the issue is industry-wide.",
+      "date": "Report Tue 29 Dec",
+      "hook": "Indian tax officials have demanded ₹287 crore from people they say hid crypto income. So far they've collected ₹1.41 crore.",
+      "happened": "That's from a report Parliament's finance committee presented on Tuesday. It concludes that India is 'not, at present, adequately prepared' for a full set of crypto rules. The papers also show the Enforcement Directorate (ED), which polices money crossing the border, naming Bitcipher Labs, the company behind the CoinSwitch app. It says Bitcipher bought ₹47,000 crore of crypto overseas in five years without following foreign-exchange law.",
+      "nut": "India has 4.42 crore verified crypto sign-ups and a 30% tax on gains. This report shows how much slips past, then says a full rulebook should wait.",
+      "why": [
+        {
+          "label": "Why the committee says wait",
+          "text": "It agrees with the RBI that crypto could weaken control over the currency and over money leaving the country."
+        },
+        {
+          "label": "Why money may go abroad",
+          "text": "On each sale, 1% is held back and counted towards the trader's tax. The committee wants a study of whether taxes like this push traders offshore."
+        }
+      ],
+      "for": "The case for waiting: a rulebook looks like a seal of approval. Of 54 registered providers, nine have closed or stopped working, and the committee wasn't told what happened to customers' assets.",
+      "against": "The case for rules now: no crypto case under the foreign-exchange law has been decided, so firms are guessing how it applies. The ED's papers say Bitcipher argued that it doesn't cover crypto at all.",
+      "who": "The app's users, first. The ED says coins bought this way can sit in the company's overseas account while you see only a balance. Ask who holds them.",
+      "curious": "Four big offshore platforms have now registered with India's financial intelligence unit. From May to October they took about ₹23,148 crore in deposits, against about ₹8,676 crore on Indian ones. That's just four apps, taking more than two and a half times as much.",
+      "figure": {
+        "title": "Crypto deposits, May to October 2026 (₹ crore)",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Four registered offshore platforms",
+            "value": 23148
+          },
+          {
+            "label": "Indian platforms",
+            "value": 8676
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CryptoNews, 30 Dec (the report in detail)",
+          "url": "https://cryptonews.net/news/legal/33963499/"
+        },
+        {
+          "name": "IANS via Punjab Kesari, 29 Dec (tax, RBI)",
+          "url": "https://english.punjabkesari.com/india/parliamentary-panel-against-legalising-crypto-currency-concurs-with-rbi"
+        },
+        {
+          "name": "The Crypto Times, 30 Dec (CoinSwitch's reply)",
+          "url": "https://www.cryptotimes.io/2026/12/30/parliament-panel-report-names-coinswitch-operator-in-eds-%E2%82%B947000-crore-fema-case/"
+        },
+        {
+          "name": "MLQ, 30 Dec (where the coins sit)",
+          "url": "https://mlq.ai/news/indias-ed-names-coinswitch-operator-in-5b-offshore-crypto-foreign-exchange-probe/"
+        }
+      ]
+    }
+  ],
+  "weather": {
+    "as_of": "Wednesday 30 December close",
+    "scale": "For scale: on most days a big market index moves less than 1%. A 2% day is large.",
+    "rows": [
+      {
+        "place": "India",
+        "move": "The Nifty 50, India's main index of 50 large companies, fell 0.78% after rising about 0.9% in the morning. Banks and metal companies led the drop, and Jio Financial lost 2.1% after its payments bank reported a cyber incident. The Nifty is down about 4% for 2026. With only today left, that points to its first yearly fall in 11 years."
+      },
+      {
+        "place": "US",
+        "move": "The S&P 500, which tracks about 500 large US companies, fell 0.84%, its third drop in a row. The Nasdaq, full of tech companies, fell 0.83%. Notes from the Fed's December meeting showed almost every official expects more interest-rate rises, and a couple were open to a bigger one. Shares were already falling before the notes came out."
+      },
+      {
+        "place": "South Korea",
+        "move": "The KOSPI, the main index, fell 1.16% on its last day of the year as chip makers slipped. It still gained 22.9% in 2026, even after losing 43% from its June peak. It moved more than 3% on 86 days, against 66 days in the previous 15 years put together."
+      },
+      {
+        "place": "Hong Kong and Japan",
+        "move": "Hong Kong's Hang Seng rose 1.01%, making up what it lost on Monday. Japan's Nikkei 225 rose 0.5% and finished above 61,000. We found no single clear cause for either."
+      }
+    ],
+    "sources": [
+      {
+        "name": "HDFC Sky, 30 Dec (India)",
+        "url": "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains"
+      },
+      {
+        "name": "The Company Chronicle, 30 Dec (US)",
+        "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+      },
+      {
+        "name": "Yahoo Finance, 30 Dec (Fed minutes)",
+        "url": "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html"
+      },
+      {
+        "name": "Seoul Economic Daily, 30 Dec (Korea)",
+        "url": "https://en.sedaily.com/market/2026/12/30/kospi-ends-2026-at-517780-after-topping-9000"
+      },
+      {
+        "name": "Edge Consultancy, 30 Dec (Asia)",
+        "url": "https://edgeconsultancykw.com/asia-market-wrap-30-december-2026/"
+      }
+    ]
+  },
+  "money_story": {
+    "title": "A condom maker's shares fell 23% in a day, with no bad news from the company. One thing had changed: traders could now bet against it",
+    "body": "Cupid makes condoms, lubricants and test kits. Last quarter its sales more than doubled. On Wednesday its shares fell as much as 28% and closed 23% lower, wiping out about ₹11,700 crore of value.\n\nThere were no bad results and no scandal. What happened was a change of rules. On Wednesday the stock exchange added Cupid to its list of shares with futures and options. These are contracts that let you bet on a price without owning the share.\n\nThat did two things. First, most Indian shares have a fixed limit on how far they can fall in a day. Shares with futures and options don't. Trading pauses, the limit widens, and it starts again. So the price could fall 20%, then 26%, then 28%.\n\nSecond, the doubters got a voice. Before this, if you thought Cupid was overpriced, about all you could do was not buy it. Your opinion never reached the price. Now you could sell futures and make money if you were right.\n\nAnd there was plenty to doubt. The shares had gone from about ₹67 to over ₹470 within a year. Even after the fall, they cost about 143 times the profit the company expects this year.\n\nNobody has proved this is the whole reason. Some owners were probably just taking their gains, and the exchange was already watching the stock closely. Six other companies joined the list the same day, and at least three were up that morning. The new rules let doubters act. They don't create the doubt.",
+    "takeaway": "A price only reflects the people who are able to trade on their view. When only buyers can act, it can drift a long way up before anyone pushes back.",
+    "term": {
+      "word": "Short selling",
+      "meaning": "Betting that a price will fall, by selling first and buying back later. Say you'd sold Cupid at Tuesday's close of ₹379.30 and bought it back at Wednesday's ₹292.05. You'd keep the difference, ₹87.25 a share, before costs. The catch is the other direction. A share you own can only fall to zero, but a share you've sold short can keep rising, so there's no ceiling on what you can lose."
+    },
+    "sources": [
+      {
+        "name": "Blacklitt, 30 Dec (close, price limits, valuation)",
+        "url": "https://blacklitt.com/insights/why-did-cupid-fall-today"
+      },
+      {
+        "name": "Repute Today, 30 Dec (price bands, other new entrants)",
+        "url": "https://www.reputetoday.com/business/cupid-shares-crash-23-on-fo-debut-wiping-out-over-%E2%82%B910200-crore-in-market-value/14676/"
+      },
+      {
+        "name": "Upstox, 30 Dec (28% low)",
+        "url": "https://upstox.com/news/market-news/stocks/cupid-shares-crash-23-to-their-lowest-level-in-3-months-on-december-30-what-s-behind-the-fall/article-205811/"
+      }
+    ]
+  },
+  "whats_new": [
+    {
+      "name": "Neuron.ttf: a font that paints what you type",
+      "maker": "Max Bridgland, on Hacker News this week",
+      "what": "It's a font file. Type 'a cat' in it and, instead of letters, you see a small picture of a cat, made on the spot by an AI image model hidden in the font's own letter-swapping rules.",
+      "why": "Fonts have always been able to swap one shape for another, which is how two letters join into one. Bridgland turned that into a tiny computer. No server, no graphics chip.",
+      "verdict": "Real, and gloriously impractical. A tester at Sulat got pictures in about a tenth of a second. It knows 85 subjects, and 'a blue car' came out red.",
+      "try": "Yes, in Chrome or Firefox on a laptop, at glyphs.maxbridgland.com. The photo version is a big file. Ask the maker before putting it in a product, since there's no open licence.",
+      "sources": [
+        {
+          "name": "Glyph Arcade",
+          "url": "https://glyphs.maxbridgland.com/"
+        },
+        {
+          "name": "Sulat, 30 Dec (hands-on test)",
+          "url": "https://news.sulat.com/2026/12/30/neuron-ttf/"
+        }
+      ]
+    },
+    {
+      "name": "Qwen-Image-3.5: edit a picture again and again",
+      "maker": "Alibaba, released 30 Dec",
+      "what": "An image model built for many small changes in a row. Alibaba says a picture survives more than 100 edits. Older tools often start to smudge or shift after three to five.",
+      "why": "Real design work is the tenth small fix, not the first draft. It also makes transparent backgrounds, and costs about 2 cents an edit.",
+      "verdict": "Promising, but unproven at 100. One company tried ten edits on a portrait at two sizes. One barely moved. The other grew stripes and lost the lettering on the shorts.",
+      "try": "Only through Alibaba's cloud, so you'll need a developer account. Turn on the 'consistent edit' setting, which is off by default.",
+      "sources": [
+        {
+          "name": "The Next Web, 30 Dec",
+          "url": "https://thenextweb.com/news/alibaba-qwen-image-ai-editing-model"
+        },
+        {
+          "name": "EvoLink, 30 Dec (ten-edit test)",
+          "url": "https://evolink.ai/blog/qwen-image-3-5-vs-3-0"
+        }
+      ]
+    },
+    {
+      "name": "Left on README: how you treat your coding agent",
+      "maker": "Raj, on Product Hunt on 30 Dec",
+      "what": "It reads the chat logs that tools like Claude Code and Codex save on your computer. Then it tells you how long you leave them waiting, which of their questions you never answered, and what you keep repeating.",
+      "why": "The things you repeat are the useful part. They're the instructions you should've written down once.",
+      "verdict": "Half joke, half handy. Its cost estimate may run high, as one commenter pointed out, if it prices reused text as new.",
+      "try": "Yes, if you use a coding agent. It's free, and the maker says nothing leaves your computer. There's a demo on its Product Hunt page.",
+      "sources": [
+        {
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/left-on-readme"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "who": "Helen Toner",
+      "role": "AI policy researcher",
+      "quote": "If Google's model weights were not stolen, they should make that crystal clear immediately.",
+      "context": "On the Gemini theft, yesterday's lead story, quoted on 30 Dec. Weights are the finished model, as opposed to the code for building it. We found no answer from Google by this morning.",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+    },
+    {
+      "who": "Elon Musk",
+      "role": "CEO of SpaceX and Tesla",
+      "quote": "This is an impossible situation for EVERYONE, as eventually all data will be contaminated by multiple AI/SI programs",
+      "context": "From his 30 Dec posts on the Grok story. He has a side in this fight. The problem is still real: once AI helps write most code and text, nobody can fully separate their own work from a rival's.",
+      "url": "https://qz.com/musk-spacex-anthropic-grok-training-report-123026"
+    },
+    {
+      "who": "Nithin Kamath",
+      "role": "CEO of Zerodha, India's big stockbroker",
+      "quote": "Most of what goes inside any electronic device is imported",
+      "context": "From a 29 Dec post arguing that India should mine its old phones. He says good recycling could in principle meet 20 to 30% of its rare-earth needs. His fund backs a recycler, Karo Sambhav.",
+      "url": "https://businesstoday.in/technology/news/story/indias-e-waste-could-be-its-next-mineral-goldmine-nithin-kamath-on-the-hidden-wealth-in-your-old-devices-576425-2026-12-30"
+    },
+    {
+      "who": "Amos Wenger",
+      "role": "Programmer and writer, known online as fasterthanlime",
+      "quote": "For me, it feels like I've graduated to a new level of agency.",
+      "context": "On letting AI agents write most of his code, quoted on 30 Dec. As a child, he says, he wanted to be an inventor, never an 'artisanal coder'. Many programmers feel the opposite, that the craft was the point.",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+    }
+  ],
+  "mba": {
+    "read": {
+      "title": "The case: your home robot works better with a human secretly steering. Do you take the human away?",
+      "body": "In October 2025 a company called 1X offered a robot for the home. NEO cost $20,000, or $499 a month. More than 10,000 people reserved one in five days.\n\nIt came with a safety net. When NEO met a chore it couldn't do, a member of staff could take over from afar and steer it. 1X called this Expert Mode. A customer would get the laundry done either way.\n\nThere was a catch, and it was in the customer's living room. Someone at the company could be looking out through the robot's eyes. Every chore a person steered also cost a person's time.\n\nThis year CEO Bernt Børnich had to choose. Keep the human, and ship a robot that finishes more jobs. Or remove the human, and ship one that does only what it can manage alone.\n\nHe removed it. The company's letter says effort spent on anything except a robot that works by itself would've been wasted.\n\nThen he had to decide who gets it first. He'd promised deliveries in 2026. On 29 December, two days before the deadline, 1X said the first NEOs had gone to friends and family of the team, 'because the product is still early-stage'. It didn't say how many. Developers come next year. Ordinary buyers have no date.\n\nSo was the promise kept? And if you'd paid a deposit for a robot with a human backup, is a robot without one still the thing you ordered?",
+      "source": {
+        "name": "The Next Web, 30 Dec, with 1X's 2026 update (1x.tech) and MLQ, 29 Dec",
+        "url": "https://thenextweb.com/news/1x-neo-home-robot-first-deliveries-friends-family"
+      }
+    },
+    "learn": {
+      "title": "Real options: the data-centre company that signed its big customer and fell about 15%",
+      "body": "Fermi wants to build a giant AI campus in Texas. It has no revenue yet. On Tuesday it announced the thing it needed most: a big, creditworthy tenant had signed for 605 megawatts of power, on a sublease.\n\nBefore the market opened on Wednesday, the shares were up about 10%. By the end of the day they'd fallen about 15%.\n\nSeveral reports pointed to one line in the filing. The tenant 'may terminate if the parties do not agree to additional terms' by 31 March. If it leaves, Texas Tech University, which owns the land, may end Fermi's lease too. Fermi might also have to hand back money the customer has paid.\n\nSo who has promised what? Fermi has tied its site to this tenant. The tenant has a place in the queue and three months to decide.\n\nThat's called a real option: the right, but not the duty, to go ahead later. It's worth something, just as a refundable hotel booking is worth more than a fixed one. Somebody pays for that freedom, and here it's Fermi.\n\nTo be fair, the deal also bought Fermi time. The university dropped a 31 December deadline that could've ended the lease.\n\nNext time you hear that a deal is signed, ask one question. Who can still walk away, and what does it cost them?",
+      "note": "Sources: Fermi's filing of 29 Dec (sec.gov), Kalkine, The Inference and FX Leaders, 30 Dec. The hotel comparison is ours."
+    },
+    "question": {
+      "prompt": "Should a company have to follow a safety rule before its competitors do?",
+      "side_a": "Yes. If a one-hour limit is right for teenagers, it's right today. Waiting for rivals lets the least willing company decide how safe everyone is.",
+      "side_b": "No. If only one app has the limit, teenagers move to the next one. The careful company loses, nobody is safer, and the lesson for everyone else is not to go first."
+    }
+  },
+  "blind_spot": "We couldn't open the New York Times report on SpaceX and Claude, so that story comes through Reuters and others, and the people in it are unnamed. YouTube and TikTok may have answered Snap's deal, but we found nothing. The Dixon story rests on what management told analysts: we found no comment from HKC or from China. Cupid's closing price and its valuation come from one small site. We read the parliamentary crypto report through news outlets, not in full. We left out several big things: talks between the US and Cuba, which Trump calls 'extremely good' and Havana has denied, a prisoner swap between Russia and Ukraine, and a new RBI report on risks to India's banks. We also read nothing from Africa or Latin America's own press."
+}
