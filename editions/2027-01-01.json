@@ -1,0 +1,456 @@
+{
+  "date": "2027-01-01",
+  "issue": 19,
+  "edition_note": "Happy New Year. Five stories, mostly from Wednesday and Thursday. Prices are Thursday's closes, the last of 2026, unless we say otherwise.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "AI and security",
+      "headline": "The US has named the codes AI has weakened. One of them guards websites, passkeys and banking apps",
+      "dek": "Government standards-setters want it gone from new use by the end of 2027, eight years earlier than they planned in October. They won't say what the AI found.",
+      "date": "Wed 30 Dec",
+      "hook": "In October, America's standards agency planned to let a popular kind of digital lock stay in use until 2035. On Wednesday it changed the date to 2027.",
+      "happened": "The lock is called P-256, and it helps protect websites, passkeys and bank apps. Five US agencies put it on a list of locks to replace quickly, along with three rarer kinds they want dealt with at once. The standards agency, NIST, will allow no new use of P-256 after December 2027. Its rules bind US government bodies, and many companies copy them.",
+      "nut": "Early in December, AI labs said their unreleased models had found weaknesses in the maths behind internet security, but not where. Now there's a list, and a deadline.",
+      "why": [
+        {
+          "label": "AI made some attacks cheap",
+          "text": "An official called the threat to the three rarer kinds 'fairly low-resource'. P-256 is harder: Anthropic's researchers reportedly put the cost at hundreds of millions to billions of dollars."
+        },
+        {
+          "label": "Or it's a push to get everyone moving",
+          "text": "The agencies say their view of the danger 'has not changed' since 2 December, when they saw no immediate, widespread threat. But switching is slow. JPMorgan reportedly expects to miss its own July target."
+        }
+      ],
+      "for": "The case for rushing: an attacker who can afford it won't announce it, and replacing locks across a big company takes years.",
+      "against": "The sceptics' case: nobody has published the findings or said how much weaker the codes are. Security writer Marin Ivezic adds that NIST gives no reason for where it drew the line.",
+      "who": "Engineers and anyone who signs software contracts. Ask suppliers which codes they use and when they'll move to 'post-quantum' ones, built to survive far stronger computers.",
+      "curious": "RSA, another lock found all over the internet, isn't on the agencies' list, and NIST accepts it for two more years. Yet in October NIST rated its common version as weaker than P-256. So the lock rated stronger is being retired first, and NIST hasn't said why.",
+      "sources": [
+        {
+          "name": "Joint statement by five US agencies, 30 Dec",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+        },
+        {
+          "name": "NIST, 30 Dec (the new dates)",
+          "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+        },
+        {
+          "name": "Nextgov, 30 Dec (officials' comments)",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+        },
+        {
+          "name": "PostQuantum, 30 Dec (October's plan, RSA, criticism)",
+          "url": "https://postquantum.com/security-pqc/nist-deprecates-p256-ed25519/"
+        },
+        {
+          "name": "The Next Web, 30 Dec (cost, JPMorgan)",
+          "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "section": "Product and policy",
+      "headline": "From today, Californians can tell a chatbot to fetch a human, and big companies have to try",
+      "dek": "The target is 15 minutes. The law says 'good faith effort', and you can't sue if nobody comes.",
+      "date": "In force Fri 1 Jan",
+      "hook": "A California Senate memo on customer-service chatbots summed up public opinion in three words: 'everybody hates them'.",
+      "happened": "At midnight in California, a law called the Right to Human Customer Service Act begins. It covers businesses with more than $500 million in yearly US sales, including Amazon, Walmart and Netflix. If a customer asks for a person, the company must make a good-faith effort to connect one within 15 minutes, or book a call within a business day. A bot can't claim to be human. Fines run to $5,000 for a first breach and $10,000 after that.",
+      "nut": "It's reported to be the first American law of its kind. The hard-to-find 'talk to an agent' button becomes a legal requirement.",
+      "why": [
+        {
+          "label": "The bots don't finish the job",
+          "text": "Evgeny Kagan, a researcher at Johns Hopkins, found in early surveys that chatbots solved about 30% of problems. People solved 80 to 90%."
+        },
+        {
+          "label": "It's also about jobs",
+          "text": "The bill's sponsor was a union, the Communications Workers of America. Its members worried about what AI would do to their work."
+        }
+      ],
+      "for": "In the words of Rick Zbur, who wrote the bill, 'Technology should make life easier — not lock people out of the help they need.'",
+      "against": "The California Chamber of Commerce says the costs could be passed to customers. It called an early draft 'vastly infeasible' and warned that rushed agents make security mistakes. The bill was later softened to 'good faith'.",
+      "who": "Anyone designing a support flow. The exit to a human is now something to design first, and to measure.",
+      "curious": "How does a company know you're Californian? The Chamber says an account address may not tell it. The simplest fix is to give everyone the button. That's how one state's rule can end up changing a product everywhere.",
+      "figure": {
+        "title": "Share of customer problems solved (early surveys; the human figure is the low end of 80 to 90%)",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Chatbots",
+            "value": 30
+          },
+          {
+            "label": "Human agents",
+            "value": 80
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Outpost, Dec (who's covered, both sides, surveys)",
+          "url": "https://theoutpost.ai/news-story/california-customers-get-a-legal-right-to-a-human-not-a-chatbot-38698/"
+        },
+        {
+          "name": "California Assembly committee analysis, April (author and Chamber)",
+          "url": "https://apcp.assembly.ca.gov/system/files/2026-04/ab-1609-zbur-apcp-analysis.pdf"
+        },
+        {
+          "name": "Shattered, 5 Dec (the final wording, fines)",
+          "url": "https://shattered.io/california-ab-1609-chatbot-human-agent-500-million-jan-1-2027-dec-5/"
+        },
+        {
+          "name": "Zendesk (a chatbot seller's own guide)",
+          "url": "https://www.zendesk.com/blog/zendesk-insights/expertise/what-california-s-ab-1609-means-for-ai-and-service/"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "section": "AI and money",
+      "headline": "Oracle is reportedly borrowing up to $15.7 billion from the company that makes the chips it's buying",
+      "dek": "The chips are said to be for OpenAI. If that's right, OpenAI pays Oracle, Oracle repays Broadcom, and Broadcom's safety net is the chips themselves.",
+      "date": "Reported Tue 29 Dec",
+      "hook": "On 15 December Oracle told regulators about a $15.7 billion loan from 'a supplier'. A day later Broadcom told them about a $15.7 billion loan to 'a customer'. Both loans stop paying out on the same day in March 2029.",
+      "happened": "Neither filing named the other side. On Tuesday The Information did, citing people familiar with the deal. It says Oracle will use the money to buy Jalapeño, a chip Broadcom designed with OpenAI to run AI models, and may lease the chips to OpenAI. Oracle declined to comment, and Reuters couldn't verify the report. Nothing had been borrowed by the end of November.",
+      "nut": "When the seller lends the buyer the money, it's called vendor financing. Oracle told investors about this loan in December. What's new is who's reported to be on the other side.",
+      "why": [
+        {
+          "label": "It's cheap",
+          "text": "The loan costs 5.5% a year. In November Oracle paid 7.45% on five-year bonds. A lender that can take the chips back can charge less."
+        },
+        {
+          "label": "Broadcom wants the sale",
+          "text": "Its filing says customers are asking to lease, or for other kinds of finance."
+        }
+      ],
+      "for": "The case for: it's cheaper than Oracle's own bonds, Oracle can choose not to use it, and it's paid off over five years.",
+      "against": "The case against: Oracle says it's finished selling new shares and bonds to fund its building, yet it can still owe suppliers more. Ed Zitron, a loud critic of AI spending, calls this 'one of the nastiest vendor financings' of the era.",
+      "who": "Oracle's shareholders and bondholders, and Nvidia, which reportedly held its own loan talks with Oracle and disagreed on terms.",
+      "curious": "If Oracle can't pay, Broadcom can take the chips. But one obvious way Oracle could struggle is if demand for AI computing fell. On that day, what's a used AI chip worth? The safety net could be weakest just when it's needed.",
+      "figure": {
+        "title": "What Oracle pays to borrow for five years, a year",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Broadcom's loan",
+            "value": 5.5
+          },
+          {
+            "label": "November bonds",
+            "value": 7.45
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CASRAI, Dec (both filings compared)",
+          "url": "https://casrai.org/news/broadcom-loan-oracle-openai-chips-filings-2026"
+        },
+        {
+          "name": "Reuters via Business Recorder, 30 Dec",
+          "url": "https://www.brecorder.com/news/40456037/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-reports"
+        },
+        {
+          "name": "Yahoo Finance, 30 Dec (Nvidia talks)",
+          "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html"
+        },
+        {
+          "name": "Oracle's earnings call, 14 Dec (loan terms, fundraising)",
+          "url": "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf"
+        },
+        {
+          "name": "Chip Dispatch, 30 Dec (Zitron)",
+          "url": "https://chipdispatch.com/articles/oracles-15-7-billion-broadcom-loan-tests-its-funding-promise"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "section": "Policy and markets",
+      "headline": "The US banned betting on war and death. This week's suspicious Cuba bets were on a site the ban doesn't reach",
+      "dek": "The law covers prediction markets registered in America. Polymarket's international site isn't one.",
+      "date": "Signed Wed 30 Dec",
+      "hook": "Before the US struck a Cuban shipyard on Monday, two brand-new accounts on Polymarket had bet that an attack was coming. They turned $5,000 into $51,670, says a firm that tracks betting.",
+      "happened": "Two days after the strike, Donald Trump signed the DEATH BETS Act. Prediction markets let people trade on whether something will happen, and the price works like a probability. US-registered ones can no longer list contracts on war, terrorism, assassination or anyone's death.",
+      "nut": "The worry is that someone who knows about a raid can cash in on it. The Cuba bets were made on Polymarket's international site, which the law doesn't cover.",
+      "why": [
+        {
+          "label": "Real money was riding on real deaths",
+          "text": "Kalshi, a US market, drew $54 million on whether Iran's leader, Ali Khamenei, would leave office. Then he was killed in the US-Israeli war on Iran. Senator Adam Schiff proposed the bill in March."
+        },
+        {
+          "label": "Or it changed so little that nobody fought it",
+          "text": "US-registered sites were already largely barred from such bets, and Kalshi bans them itself. Congress passed the law by voice vote."
+        }
+      ],
+      "for": "Supporters say nobody should profit from a killing, and a bet can tip off the enemy. Schiff calls the trade a national security risk.",
+      "against": "Polymarket says its markets on world events give the public useful information, and it won't restrict them abroad. The libertarian magazine Reason adds that a flat ban 'leaves no room for nuance': people have a real stake in their leaders' wars.",
+      "who": "Kalshi and Polymarket's US arm, and anyone who quotes their odds as news.",
+      "curious": "The casino lobby opposed the bill. It fears each federal rule makes prediction markets look more like finance, which Washington oversees, and less like gambling, which states control. Kalshi has already cited the law at the Supreme Court. A ban on some bets may help protect the rest.",
+      "sources": [
+        {
+          "name": "CryptoNews, 31 Dec (terms, Cuba bets, Polymarket)",
+          "url": "https://cryptonews.com/news/trump-signs-death-bets-act-prediction-markets/"
+        },
+        {
+          "name": "SiliconANGLE, 30 Dec (Schiff, Kalshi's filing)",
+          "url": "https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/"
+        },
+        {
+          "name": "Adam Schiff, 10 March (the bill)",
+          "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-legislation-to-explicitly-ban-death-and-war-prediction-contracts/"
+        },
+        {
+          "name": "Reason, 31 Dec (the case against)",
+          "url": "https://reason.com/2026/12/31/trump-signs-bill-banning-death-bets-on-prediction-markets-they-were-already-effectively-banned/"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "section": "India and markets",
+      "headline": "Indian shares had their first losing year since 2015. For a foreign investor, it was about twice as bad",
+      "dek": "The Nifty 50 fell about 3% in 2026 while Taiwan's market rose by a third. The rupee did the rest.",
+      "date": "Year to Thu 31 Dec",
+      "hook": "Indian shares went up every year for ten years. Anyone who began investing in 2016 had never seen a losing one, until Thursday.",
+      "happened": "The Nifty 50, India's main index of 50 large companies, rose 0.9% on its final day and still ended 2026 down about 3.1%. Foreign investors sold about $11 billion more Indian shares than they bought. IT companies lost 15.3%. Drug makers gained 37.7%.",
+      "nut": "A 3% fall is small. What's odd is the timing: markets in Taiwan and South Korea had a spectacular year, and India was mostly left out.",
+      "why": [
+        {
+          "label": "The AI money went elsewhere",
+          "text": "Foreign investors wanted chip makers, which Taiwan and South Korea have. India has IT services firms, and investors fear AI will do some of their work."
+        },
+        {
+          "label": "Oil",
+          "text": "The war on Iran pushed oil as high as $126 a barrel. India imports most of what it burns, so prices rose. Inflation passed 6%, and in December the RBI made its biggest rate rise in over four years."
+        }
+      ],
+      "for": "The optimists' case: foreign investors came back in the last two months, as doubts grew about AI shares elsewhere. Brokerages expect the Nifty to gain 10% to 15% in 2027.",
+      "against": "The cautious case: brokerages usually expect gains. Oil jumped again on Thursday, and fund managers told Reuters that 2027 will depend on company profits, not a general return of confidence.",
+      "who": "Founders planning a 2027 listing, and anyone who started investing after 2015.",
+      "curious": "The rupee also lost about 3.9% against the dollar, its ninth yearly fall in a row. So a foreigner who bought the Nifty in January lost twice: once on shares, once on turning rupees back into dollars. By our sums that's a 3% loss in rupees and nearly 7% in dollars, before dividends.",
+      "figure": {
+        "title": "Main share indexes in 2026, in local currency",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Taiwan",
+            "value": 34
+          },
+          {
+            "label": "South Korea",
+            "value": 22.9
+          },
+          {
+            "label": "US (S&P 500)",
+            "value": 6.1
+          },
+          {
+            "label": "India (Nifty 50)",
+            "value": -3.1
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Reuters via WTBX, 31 Dec",
+          "url": "https://wtbx.com/2026/12/31/outflows-iran-war-end-indian-shares-11-year-winning-streak-earnings-brighten-2027-outlook/"
+        },
+        {
+          "name": "Metro Vaartha, 31 Dec (rupee)",
+          "url": "https://english.metrovaartha.com/economy/market/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop"
+        },
+        {
+          "name": "HDFC Sky, 31 Dec (the close)",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-31-2026-d-street-ends-2026-on-a-high"
+        },
+        {
+          "name": "Nero Signal, 31 Dec (Taiwan)",
+          "url": "https://nerosignal.substack.com/p/taipei-gained-34-hong-kong-lost-11"
+        },
+        {
+          "name": "Seoul Economic Daily, 30 Dec (South Korea)",
+          "url": "https://en.sedaily.com/market/2026/12/30/kospi-ends-2026-at-517780-after-topping-9000"
+        }
+      ]
+    }
+  ],
+  "weather": {
+    "as_of": "Thursday 31 December close, the last trading day of 2026",
+    "scale": "For scale: on most days a big market index moves less than 1%. A 2% day is large.",
+    "rows": [
+      {
+        "place": "India",
+        "move": "The Nifty 50 rose 0.92% and the Sensex, an index of 30 big companies, rose 0.86%. Car makers, metals and consumer goods gained 1 to 2%. Banks got help from an RBI report that expects their loans to stay healthy. The rupee closed 26 paise stronger at 93.45 to the dollar."
+      },
+      {
+        "place": "US",
+        "move": "The S&P 500, which tracks about 500 large US companies, fell 0.90%, and the Nasdaq, full of tech companies, fell 0.96%. Higher oil raised fears about inflation, and the interest rate on ten-year US government debt climbed to 5.21%. The S&P 500 gained 6.1% in 2026, its smallest rise in four years."
+      },
+      {
+        "place": "Oil",
+        "move": "Brent crude, the world's main oil price, jumped 7.1% to $90.33 on reports that Trump is weighing new strikes on Iran. It rose about 48% in 2026. Airlines fell with it: JetBlue lost 13%."
+      },
+      {
+        "place": "Hong Kong and Taiwan",
+        "move": "Hong Kong's Hang Seng rose 0.22%, but lost 11% over the year, with tech shares down about 36%. Taiwan's main index, the Taiex, fell 0.60% on the day and still gained about 34% in 2026."
+      }
+    ],
+    "sources": [
+      {
+        "name": "HDFC Sky, 31 Dec (India)",
+        "url": "https://hdfcsky.com/news/market-close-report-today-december-31-2026-d-street-ends-2026-on-a-high"
+      },
+      {
+        "name": "StockTitan, 31 Dec (US, oil)",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+      },
+      {
+        "name": "Yahoo Finance, 31 Dec (why oil rose)",
+        "url": "https://finance.yahoo.com/energy/articles/oil-prices-jump-4-5-074719471.html"
+      },
+      {
+        "name": "Metro Vaartha, 31 Dec (rupee)",
+        "url": "https://english.metrovaartha.com/economy/market/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop"
+      },
+      {
+        "name": "Nero Signal, 31 Dec (Hong Kong, Taiwan)",
+        "url": "https://nerosignal.substack.com/p/taipei-gained-34-hong-kong-lost-11"
+      }
+    ]
+  },
+  "money_story": {
+    "title": "The US put a 15% tax on imported copper. So why did the American price rise only about 9% above London's?",
+    "body": "Copper is copper. A tonne in New York and a tonne in London are the same metal, so their prices usually stay close. On Wednesday morning the gap was under $100 a tonne.\n\nThat evening Donald Trump signed a 15% tax on refined copper coming into the US, starting today. Overnight the American price jumped as much as 18.6%. London's rose too, then gave most of it back. By Thursday lunchtime in London, American copper cost about 8.6% more.\n\nWhy should a gap open at all? Think like a trader. If you buy a tonne in London and ship it to America, you now pay 15% at the border. You'd only bother if the American price were at least that much higher. So you'd expect a gap of about 15%.\n\nIt stopped not much past halfway. The likeliest reason is sitting in warehouses. Traders had seen this tax coming, and spent 2025 and 2026 shipping copper in before it arrived. CRU, a research firm, puts the American pile at about 1.7 million tonnes, roughly a year's use. While that lasts, a cable maker can buy copper that never paid the tax.\n\nSo the winners are the people who already own that pile, and American miners such as Freeport-McMoRan, whose shares rose 12.5%. The losers are American factories that buy copper.\n\nThere's a second step. The tax doubles to 30% in January 2028. That's a reason to keep shipping metal in this year, even at 15%.",
+    "takeaway": "A tax on imports moves the price only as far as buyers need the imports. To guess who pays, look at how much is already inside the country.",
+    "term": {
+      "word": "Arbitrage",
+      "meaning": "Buying something where it's cheap and selling the same thing where it's dear, until the gap closes. On Thursday copper was about $12,124 a tonne in London and $13,184 in the US. Without the tax, you'd buy in London, sell in America and keep up to $1,060 a tonne, less shipping. With it, you owe about $1,819 at the border and lose around $760. So the trade stops, and the gap can stay open."
+    },
+    "sources": [
+      {
+        "name": "Reuters via Business Recorder, 31 Dec (prices, 2028)",
+        "url": "https://www.brecorder.com/news/40456191/copper-surges-on-trump-tariffs-as-more-metal-due-to-move-to-us"
+      },
+      {
+        "name": "24/7 Wall St., 31 Dec (the gap before)",
+        "url": "https://247wallst.com/investing/2026/12/31/trumps-tariff-flipped-coppers-whole-year-in-one-night/"
+      },
+      {
+        "name": "CTOL Digital, 31 Dec (stockpile, the sums)",
+        "url": "https://www.ctol.digital/news/trump-refined-copper-tariffs-comex-lme-premium-us-stockpiles/"
+      },
+      {
+        "name": "StockTitan, 31 Dec (Freeport)",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+      }
+    ]
+  },
+  "whats_new": [
+    {
+      "name": "Creative Studio: make pictures, video and audio on your own computer",
+      "maker": "Unsloth, released 30 Dec",
+      "what": "A free desktop app that runs image, video, voice and music models on your machine, in one window. You can also clone a voice or turn a recording into a transcript.",
+      "why": "These tools usually mean several subscriptions, or an evening of setup for each model. Here they share one gallery and one prompt box, and the app suggests models your computer can handle.",
+      "verdict": "Useful, but early. It's a beta, and the speed claims are Unsloth's own. The headline one, a short video in 13 seconds, was on a data-centre chip.",
+      "try": "Yes, if you have a recent Mac with plenty of memory or a PC with a good graphics card. Start with images, since video is the heaviest. Some models in the list run in the cloud, so check before using anything private.",
+      "sources": [
+        {
+          "name": "Hermes AI, 30 Dec",
+          "url": "https://hermes-ai.net/news/unsloth-s-creative-studio-runs-image-video-and-audio-models-locally-for-free/"
+        },
+        {
+          "name": "explainx, Dec (limits)",
+          "url": "https://explainx.ai/blog/unsloth-v0-1-944-creative-studio-local-image-video-audio-pytorch-on-demand-december-2026"
+        }
+      ]
+    },
+    {
+      "name": "Ladybird: a new browser, now on Windows",
+      "maker": "The Ladybird project, 30 Dec",
+      "what": "A web browser with its own engine, the part that turns code into a page. It already ran on Mac and Linux.",
+      "why": "Building an engine from nothing is so hard that few people try. Most rival browsers borrow Google's. The Windows version was planned for 'much later', but people kept asking.",
+      "verdict": "Real, and young. The team makes no security promises yet, and says Windows is the newest of its three versions, so expect bugs.",
+      "try": "For curiosity, on a standard Intel or AMD Windows PC. Designers could see how their site looks in a fourth engine. Don't do your banking in it.",
+      "sources": [
+        {
+          "name": "Ladybird, 30 Dec",
+          "url": "https://ladybird.org/posts/windows-alpha/"
+        }
+      ]
+    },
+    {
+      "name": "workflou: see what your AI-built app does",
+      "maker": "Krzysztof, on Product Hunt on 30 Dec",
+      "what": "It reads your app's code and draws what happens, in plain English, when someone signs up or pays, and where it could go wrong. Click a step to see the code behind it.",
+      "why": "Plenty of people now own apps they can't read. This is a map for them.",
+      "verdict": "A good idea, with honest limits. The maker says the AI can describe a step wrongly, which is why each one links to the code. The map doesn't update itself when the code changes.",
+      "try": "Look at the free sample first. After that it's $15 a month online, or $99 once for the Mac app, where you bring your own AI model.",
+      "sources": [
+        {
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/workflou"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "who": "Nate Silver",
+      "role": "Statistician and writer, Silver Bulletin",
+      "quote": "Few people outside the bubble want the world the AI labs are promising, even if everything goes right.",
+      "context": "From his 30 Dec newsletter. He says the labs don't have an image problem but a political one, and expects a big public backlash in 2027.",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
+    },
+    {
+      "who": "Dario Amodei",
+      "role": "CEO of Anthropic",
+      "quote": "Anthropic is making security its top priority in the new year",
+      "context": "Posted 30 Dec, in the week hackers took Gemini code from Google and tried Anthropic too. He said he'd do it 'even if it slows down model development', and that who gets hacked 'can involve a lot of luck'.",
+      "url": "https://news.sulat.com/2026/12/31/anthropic-security-priority/"
+    },
+    {
+      "who": "Alex Volkov",
+      "role": "Host of ThursdAI, a weekly AI show",
+      "quote": "Don't use Opus 5.6, and Happy New Year",
+      "context": "The title of his 31 Dec newsletter. More users say Anthropic's newest Claude quietly drops work it thinks breaks a rule, the fault we covered on Sunday. The latest complaint, from developer George Lubaretsi, has no public logs behind it. Anthropic's staff have said the fault is real and not yet fixed.",
+      "url": "https://sub.thursdai.news/p/dont-use-opus-56-and-happy-new-year"
+    },
+    {
+      "who": "Anthony Enzor-DeMeo",
+      "role": "CEO of Mozilla, which makes Firefox",
+      "quote": "When you are given the option to remove the Big Tech monopoly, suddenly things shift.",
+      "context": "To Fortune on 29 Dec. He says Europe's rule that phones must offer a choice of browser brought Firefox over 8 million users, and that one Windows prompt saying a PC 'runs best on Edge' cost him a million.",
+      "url": "https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/"
+    },
+    {
+      "who": "Simon Willison",
+      "role": "Programmer who tests new AI tools",
+      "quote": "the most Tony Stark Jarvis experience I've ever had.",
+      "context": "On 30 Dec, after running 3D-printing software on his Mac by talking to OpenAI's Skydive, a tool we covered on 16 December.",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+    }
+  ],
+  "mba": {
+    "read": {
+      "title": "The case: you told your clever people to use AI. They did. Now the bill is six times bigger",
+      "body": "Yuval Atsmon is the finance chief of McKinsey. On 23 December the Financial Times reported that Atsmon and technology leader Kate Smaje have been phoning some of the firm's staff. They call the top 1% of AI users, to ask if they could use less.\n\nHere's what they knew. Between January and September the firm's use of AI rose about 30 times, and its bill about six times. McKinsey expects the bill to double again within a year. In May a tenth of users accounted for about two-thirds of the tokens, the units AI use is counted in. Yet very few people spent more than $1,000 a month.\n\nThey also knew that some of it was worth the money. One employee used AI agents to cut a staff-planning job from about six weeks to a week and a half. Others had simply left their tools set to the most expensive model.\n\nThe obvious answer was a cap. Accenture had chosen one in October: $29 per person per month on Claude. McKinsey reportedly feared that a cap would tell people to stop trying.\n\nSo it chose visibility. Each consultant now sees a dashboard with their use, their cost and how they compare with colleagues. The firm teaches people to pick cheaper models for simple work, and it changed the default settings. Where it redesigned what the AI has to read, it says, costs fell by 50 to 60%.\n\nBut a comparison can push either way. Amazon had already shut an internal league table of AI use after some staff reportedly had agents do pointless work to climb it. So if you were Atsmon, would you show people their rank?",
+      "source": {
+        "name": "The Next Web, 27 Dec, on the FT's report, with Futurism, 26 Dec (Amazon)",
+        "url": "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft"
+      }
+    },
+    "learn": {
+      "title": "The prisoner's dilemma: three food apps burned 150 billion yuan, and none of them could stop first",
+      "body": "In 2025 JD, Alibaba and Meituan began handing out discounts on takeaway food in China. By one count, the fight cost the three about 150 billion yuan in profit in a year, roughly $22 billion.\n\nWhy didn't they just stop? Put yourself in Meituan's seat. If your rival keeps discounting and you stop, you lose customers. If your rival stops and you keep going, you win some. Either way, discounting looks like the better move. Your rival is doing the same sums. So you both discount, and both end up poorer than if neither had.\n\nThat trap is called the prisoner's dilemma. Each player makes a sensible choice, and together they get a bad result.\n\nThe usual ways out are to trust each other, which competition law frowns on, or to have someone outside change the rules. On Wednesday China's market regulator published ten of them. Platforms may not use long, heavy subsidies to crush competition, push the cost onto restaurants or riders, or nudge restaurants to sell below cost. They must announce big campaigns seven days ahead.\n\nReal life is messier than the model, because somebody did gain. Meituan's share of orders went from more than 75% before the war to about 55% in November, and Alibaba's climbed from about 20% to 40%. For Alibaba, the burning may have bought something.\n\nWhen you see a price war, ask two questions. Who'd gain most if everybody stopped? And who started it, knowing that?",
+      "note": "Sources: Xinhua, 31 Dec (the rules, en.people.cn), BigGo Finance, June and 21 Dec (costs, shares, citing UBS). The two share figures come from different estimates, so treat the change as rough."
+    },
+    "question": {
+      "prompt": "Should a government be able to stop companies from charging customers too little?",
+      "side_a": "Yes. The cheap meal is paid for by squeezed restaurants and riders now, and by customers later, once the company with the deepest pockets is the only one left.",
+      "side_b": "No. Low prices are what competition is for. Ban the discounts and you protect whoever was already on top, while customers pay more from tomorrow morning."
+    }
+  },
+  "blind_spot": "Our lead rests on officials who gave no names and findings nobody outside has seen, and some details come to us second-hand from the New York Times. The Oracle story depends on anonymous sources for who's on each side of the loan. The copper prices are from midday Thursday, not the close. America's chip-export law was also due to take effect around now: China's advisers expect a mild first response, and we'll return to it when there is one. We left out Zoho, which says hackers copied customer contact and billing records, and only touched on the Iran war, though it moved oil more than anything else did. With offices shut for the holiday, we found few Indian voices, and nothing from Africa or Latin America."
+}
