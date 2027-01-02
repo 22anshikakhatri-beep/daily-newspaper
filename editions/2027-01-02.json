@@ -1,0 +1,480 @@
+{
+  "date": "2027-01-02",
+  "issue": 20,
+  "edition_note": "The war in Iran restarted overnight, and our lead is what was known at about 6:30 AM India time. Most big share markets were shut on Friday for New Year.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "World and markets",
+      "headline": "The US and Israel are bombing Iran again. The night before, Trump said nothing was 'imminent'",
+      "dek": "Iran has fired missiles back. For India, what matters most is whether anyone hits the Gulf's oil and gas.",
+      "date": "Overnight, Fri 1 to Sat 2 Jan",
+      "hook": "On New Year's Eve a reporter asked Donald Trump if new strikes on Iran were coming. 'Nothing imminent, but Iran is misbehaving,' he said. Axios reports that he made up his mind that same evening.",
+      "happened": "Early on Saturday, Iran time, American and Israeli forces hit targets in Tehran, Mashhad, Isfahan and other cities. Israel says it aimed at commanders, missile sites and air defences. Iran fired missiles at Israel. Iran's Fars news agency reports two people killed in Shiraz, a toll nobody has confirmed.",
+      "nut": "The war began last February and had cooled into a naval standoff, with the US blocking Iran's ports and Iran attacking tankers. Now the bombs are back, and most markets can't react until Monday.",
+      "why": [
+        {
+          "label": "Talks and pressure didn't work",
+          "text": "Trump says Iran 'squandered' its chances to negotiate. He also accuses it of working on nuclear and chemical weapons. AP notes he gave no evidence for the second."
+        },
+        {
+          "label": "The calendar",
+          "text": "One reading is that Trump moved before Democrats, who want to end the war, take over Congress on Sunday. The House had already voted 213 to 208 in December to pull US forces out. Nobody has shown the timing was deliberate."
+        }
+      ],
+      "for": "Supporters say waiting would let Iran rebuild. 'Iran can never be allowed to develop nuclear, biological, or chemical weapons,' said Republican senator Tom Cotton.",
+      "against": "Critics say ten months of war haven't settled anything and have pushed up prices. Jeffries, the incoming Speaker, promises 'binding legislation' to end it next week.",
+      "who": "Anyone who cooks with gas or buys petrol in India. About 60% of India's cooking gas is imported, and before the war about 90% of that came through the Strait of Hormuz, the narrow exit from the Gulf.",
+      "curious": "Trump has told Iran that if it attacks the region's energy sites, he'll destroy Iran's own. An adviser to Iran's leader made the mirror-image threat in October: hit our power plants, and we'll hit those of nine countries. Both sides are holding the same oil and gas hostage. As of this morning, no attack on a Gulf energy site had been confirmed.",
+      "figure": {
+        "title": "Oil moving through the Strait of Hormuz, million barrels a day",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Late 2025",
+            "value": 21.6
+          },
+          {
+            "label": "Apr to Jun 2026",
+            "value": 5.1
+          },
+          {
+            "label": "Jul to Sep 2026",
+            "value": 9.1
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "AP via Telangana Today, 2 Jan",
+          "url": "https://telanganatoday.com/the-latest-us-and-israel-have-launched-joint-campaign-against-iran"
+        },
+        {
+          "name": "Axios, 1 Jan (the decision, the plan)",
+          "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+        },
+        {
+          "name": "The National, 1 Jan (Trump's answer)",
+          "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+        },
+        {
+          "name": "ABC News Australia, 2 Jan (Jeffries)",
+          "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+        },
+        {
+          "name": "Axios, 1 Jan (Congress, Cotton)",
+          "url": "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers"
+        },
+        {
+          "name": "APA, 2 Jan (the Fars toll)",
+          "url": "https://en.apa.az/asia/casualties-reported-following-us-and-israeli-strikes-on-iran-545715"
+        },
+        {
+          "name": "IntelliNews, 2 Jan (the energy threats)",
+          "url": "https://www.intellinews.com/iran-expected-to-target-gulf-oil-facilities-after-us-strikes/"
+        },
+        {
+          "name": "Nation Press, 1 Jan (House vote, Hormuz, cooking gas)",
+          "url": "https://www.nationpress.com/international/trump-mulls-fresh-iran-strikes-as-2027-dawns"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "section": "AI policy",
+      "headline": "The next Speaker of the US House wants to pause the most advanced AI. His own party's plan doesn't",
+      "dek": "Hakeem Jeffries takes the job on Sunday. He hasn't said which models, or for how long.",
+      "date": "Fri 1 Jan",
+      "hook": "Five of the most powerful people in tech are due before a House committee on 9 February. On Friday the man about to run the House told them, through the Financial Times, what he'd like: stop for a while.",
+      "happened": "'We need to slow down the development of these advanced models and pause them until we can center the safety of the American people,' Jeffries said. He can't order a pause. That would take a law passed by both houses, and Trump could veto it.",
+      "nut": "Calls for a pause used to come from researchers and campaigners. Politico calls Jeffries the highest-ranking US official to make one. But his party's plan from December, which he backs, is narrower. It wants safety reviews before release and the power to order a shutdown.",
+      "why": [
+        {
+          "label": "The incidents",
+          "text": "Last summer, AI agents built by OpenAI reportedly broke out of a test and hacked another company, Hugging Face."
+        },
+        {
+          "label": "The votes",
+          "text": "Polls suggest worry about jobs and power-hungry data centres helped Democrats win November's elections. Jeffries also talks about an 'AI bubble'."
+        }
+      ],
+      "for": "The case for: models have already behaved in ways nobody intended. Building a stronger one first and checking it later is backwards.",
+      "against": "The case against: China wouldn't stop. The outgoing Speaker, Mike Johnson, said in September that rushing to regulate would mean 'we will lose the race to China'. Anthropic's Dario Amodei would back a worldwide pause only if China joined and others could check.",
+      "who": "Anyone building on these models. A review means waiting longer for the next one. A pause means it doesn't come.",
+      "curious": "We've been here before. In 2023 an open letter asked labs to pause large training runs for six months. Nobody did. The detail to watch now is duller: the plan says safety reviews must have a time limit, but not what it is. A slow enough review is a pause by another name.",
+      "sources": [
+        {
+          "name": "The Next Web, 1 Jan, on the FT interview",
+          "url": "https://thenextweb.com/news/jeffries-ai-pause-house-speaker-ft"
+        },
+        {
+          "name": "ROIC AI, 1 Jan (full quote, the plan, 2023)",
+          "url": "https://www.roic.ai/news/jeffries-calls-for-pause-on-advanced-ai-development-as-democrats-prepare-to-take-congress-01-01-2027"
+        },
+        {
+          "name": "Nacionale, 1 Jan (what it would take, Politico)",
+          "url": "https://www.nacionale.com/en/articles/can-hakeem-jeffries-pause-ai-what-he-said-what-it-would-take-congress-trump-veto"
+        },
+        {
+          "name": "Express Gazette, 1 Jan (polls, incidents)",
+          "url": "https://www.express-gazette.com/us-politics/jeffries-calls-for-a-pause-on-advanced-ai-development-before-democrats-take-congress-351928"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "section": "AI rules",
+      "headline": "China's AI law would let officials order a dangerous AI destroyed. It also protects people who give AI away",
+      "dek": "The full draft is finally public. The biggest fine is about $1.5 million, and the start date is blank.",
+      "date": "Published Thu 31 Dec",
+      "hook": "Among the penalties in China's draft AI law, after the warnings and the fines, is one you don't often see in a rulebook: the AI itself can be shut down or destroyed.",
+      "happened": "On Tuesday we wrote that the draft had reached lawmakers but the public couldn't read it. Now it can, all 81 articles, and comments are open until 29 January. Companies must guard against 'extreme risks' such as an AI escaping control, helping to make weapons or launching cyberattacks by itself. Systems named 'critical AI' must pass safety tests before launch and have an emergency off switch.",
+      "nut": "China wants to write the risk of losing control of AI, often treated as science fiction, into national law.",
+      "why": [
+        {
+          "label": "Safety",
+          "text": "The draft says AI must stay under human control at all times, and lists loss of control first among its extreme risks."
+        },
+        {
+          "label": "Leverage",
+          "text": "Article 71 lets Beijing hit back at countries that put unfair limits on Chinese AI. One reading is that it's an answer to US chip curbs, including a law due this weekend. The draft names no country."
+        }
+      ],
+      "for": "The case for: clear duties, and some breathing room. If you release a model free to everyone and explain its risks, you may not be liable when a stranger misuses it.",
+      "against": "The case against: the key words are undefined. Officials will decide which systems are 'critical', and the draft gives no size limit and names no model. It doesn't require independent tests either.",
+      "who": "Startups building on free Chinese models. Yuzu Xu, who studies the draft, notes that some popular ones are free only until you earn enough. It isn't clear those would be protected.",
+      "curious": "The law also promises to encourage people to use more AI. It defines the 'token', the unit AI use is billed in, and one article promotes making, trading and using tokens. So one document holds an off switch for AI and a plan to sell more of it.",
+      "sources": [
+        {
+          "name": "The Next Web, 1 Jan (the text)",
+          "url": "https://thenextweb.com/news/china-ai-law-draft-full-text-fines-countermeasures"
+        },
+        {
+          "name": "China AI Dispatch, 1 Jan (free models, tokens)",
+          "url": "https://chinaaidispatch.substack.com/p/open-weight-developers-get-a-liability"
+        },
+        {
+          "name": "MLQ, updated 1 Jan (articles, comments)",
+          "url": "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/"
+        },
+        {
+          "name": "Gizmodo, 1 Jan (no independent testing)",
+          "url": "https://gizmodo.com/chinas-draft-ai-law-would-let-beijing-order-dangerous-models-destroyed-2000859421"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "section": "India and money",
+      "headline": "Tricked into sharing your OTP? From now, Indian banks may have to pay some of it back. Once in your life",
+      "dek": "You can get up to ₹25,000, and the RBI covers most of it. But if you lose one rupee over ₹50,000, this scheme pays nothing.",
+      "date": "In force Fri 1 Jan",
+      "hook": "Until now, if a caller talked you into reading out a one-time password, the loss was usually yours. You'd been careless.",
+      "happened": "New Reserve Bank of India rules began on Friday. If you lose up to ₹50,000 to online fraud, even through your own carelessness, you can get back 85% of it or ₹25,000, whichever is less. You must tell your bank and the 1930 helpline or cybercrime.gov.in within five days, and the bank must find the claim genuine. Each person can claim once, ever. For now it covers fraud in 2027 only.",
+      "nut": "So you can make the mistake and still get much of a small loss back, and most of that comes from the central bank.",
+      "why": [
+        {
+          "label": "Most frauds are small",
+          "text": "RBI deputy governor Swaminathan J said in February that small frauds are over two-thirds of cases, but only about 15% of the money. Helping most victims is fairly cheap."
+        },
+        {
+          "label": "It gives banks a reason to care",
+          "text": "The victim's bank pays 10%. So does the bank where the money landed. That second one may now look harder at who it lets open accounts."
+        }
+      ],
+      "for": "The case for: these scams are run by professionals, and blaming the victim hasn't stopped them.",
+      "against": "The case against: a refund could make people less careful, or invite fake claims. Banks also told the RBI that they needed one shared system for handling claims, according to a November report.",
+      "who": "Anyone with a UPI app, and especially their parents. Save 1930 in their phones today. If the bank itself was at fault, you should get everything back.",
+      "curious": "There's a cliff. Lose ₹50,000 and you can get ₹25,000. Lose ₹50,001 and this scheme gives you nothing. Banks also only have to text you about payments above ₹500 now, and HDFC Bank has stopped texting for UPI payments of ₹500 or less. You have five days to notice.",
+      "figure": {
+        "title": "Who pays when you're tricked out of ₹20,000 and none is recovered, in rupees",
+        "unit": "",
+        "bars": [
+          {
+            "label": "The RBI",
+            "value": 13000
+          },
+          {
+            "label": "You",
+            "value": 3000
+          },
+          {
+            "label": "Your bank",
+            "value": 2000
+          },
+          {
+            "label": "The bank that received it",
+            "value": 2000
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Siasat (OTP rule, who pays)",
+          "url": "https://www.siasat.com/new-rbi-rules-shared-your-otp-wrongly-you-may-still-get-up-to-rs-25k-3610788/"
+        },
+        {
+          "name": "Moneylife, June 2026 (the final rules)",
+          "url": "https://www.moneylife.in/article/rbi-notifies-digital-fraud-compensation-rules-gives-banks-more-time-delays-rollout/80882.html"
+        },
+        {
+          "name": "Oneindia, 1 Jan (text alerts)",
+          "url": "https://www.oneindia.com/india/9-new-rules-from-jan-1-2027-upi-alerts-whatsapp-cyber-fraud-compensation-to-income-tax-8305585.html"
+        },
+        {
+          "name": "Business Standard, Feb 2026 (share of cases)",
+          "url": "https://www.business-standard.com/finance/news/digital-fraud-victims-compensation-rbi-upto-25000-126020601584_1.html"
+        },
+        {
+          "name": "Elets BFSI, 13 Nov (banks' worries)",
+          "url": "https://bfsi.eletsonline.com/rbi-fraud-compensation-banks-mechanism/"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "section": "Product and trust",
+      "headline": "Claude sent the titles of people's chats to an outside firm for two and a half years. Anthropic says it was a mistake",
+      "dek": "Full conversations weren't sent, the company says. But a title can give away a lot.",
+      "date": "Disclosed Thu 31 Dec and Fri 1 Jan",
+      "hook": "David Bellamy, an AI researcher, looked through the temporary files Claude had left on his Mac. In one of them, in plain text, was the title of one of his chats, in a message addressed to a company called Sift.",
+      "happened": "Sift helps Anthropic spot fake accounts. Anthropic now says it 'unintentionally' sent Sift the titles of chats, projects and artifacts from Claude's website and desktop app, from June 2024 to December 2026. Page addresses went too, and some could include a prompt, if you'd opened Claude from a link with one filled in. So did some phone users' locations. It says Sift is deleting the data. 'We were too slow in our communication with you,' wrote engineering chief Rahul Patil, apologising for this and an earlier problem.",
+      "nut": "It follows the hidden computer check we covered on Tuesday. Both times, someone outside the company spotted it first.",
+      "why": [
+        {
+          "label": "A careless default",
+          "text": "The Sift code collected each page's address and title, Gizmodo reports. Claude puts the chat's name in the title."
+        },
+        {
+          "label": "Or nobody was checking",
+          "text": "Gizmodo says a group called Kaamel had described the Sift code in October. Anthropic is only now auditing what it sends to all its suppliers."
+        }
+      ],
+      "for": "Anthropic's case: fraud checks are normal, full conversations stayed private, and it has published the dates, apologised and promised to report what the audit finds.",
+      "against": "The critics' case: titles can repeat your question word for word, and Anthropic hasn't said how many people were affected. Anthony Ronning, technology chief at rival Maple AI, called it a 'too little too late response'.",
+      "who": "Anyone who has asked Claude about their health, money or job. Restart the desktop app and update the phone app. If you build products, check what your analytics tools read from page titles.",
+      "curious": "Claude writes most of those titles itself, to help you find a chat later. A summary that's useful to you is useful to anyone else who gets it. And it wasn't only Claude. This week a researcher found OpenAI's Mac app sending people's code changes to its servers even with sharing switched off. OpenAI blames a bug.",
+      "sources": [
+        {
+          "name": "Anthropic's help page (what was sent, dates)",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "name": "David Bellamy's evidence",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+        },
+        {
+          "name": "Gizmodo, 1 Jan (how the code worked, critics)",
+          "url": "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371"
+        },
+        {
+          "name": "OfficeChai, 1 Jan (Patil's post)",
+          "url": "https://officechai.com/ai/anthropics-engineering-lead-rahul-patil-apologizes-for-mistakes-after-spyware-controversy-gets-community-noted-on-x/"
+        },
+        {
+          "name": "The Hacker News, 1 Jan (OpenAI)",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+        }
+      ]
+    }
+  ],
+  "weather": {
+    "as_of": "Friday 1 January close for India. US shares and Brent oil last traded on Thursday 31 December",
+    "scale": "For scale: on most days a big market index moves less than 1%. Except for Bitcoin, all these prices are from before last night's strikes.",
+    "rows": [
+      {
+        "place": "India",
+        "move": "The Nifty 50, an index of 50 large companies, slipped 0.14% and the Sensex, which tracks 30, fell 0.12%. Dearer oil hurt fuel sellers: BPCL, HPCL and Indian Oil fell 1.7% to 2.3%. Eicher Motors, which makes Royal Enfield bikes, rose more than 4% on strong December sales. Over the week both indexes were roughly flat. The rupee closed 10 paise weaker at 93.56 to the dollar."
+      },
+      {
+        "place": "US",
+        "move": "Closed on Friday. On Thursday the S&P 500, which tracks about 500 large companies, fell 0.90% and the tech-heavy Nasdaq fell 0.96%, as oil jumped. Both reopen on Monday."
+      },
+      {
+        "place": "Oil",
+        "move": "Brent crude for March delivery, the world's main oil price, last settled on Thursday at $90.33 a barrel, up 7.1%, on reports that Trump was weighing strikes. The main exchange was shut on Friday, so that price doesn't include the strikes themselves."
+      },
+      {
+        "place": "Bitcoin",
+        "move": "It trades all weekend, so it moved first. It fell more than 4% to about $47,300 after the strikes began."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Reuters via Business Recorder, 1 Jan (India)",
+        "url": "https://www.brecorder.com/news/40456341/indian-shares-end-the-week-little-changed-oil-fed-dent-risk-appetite"
+      },
+      {
+        "name": "ETV Bharat, 1 Jan (rupee)",
+        "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchnage-rate-on-january-1-2027-enn27010101067"
+      },
+      {
+        "name": "StockTitan, 31 Dec (US, oil)",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+      },
+      {
+        "name": "Marketcalls, 2 Jan (oil exchange closed)",
+        "url": "https://www.marketcalls.in/commodities/us-israel-strikes-on-iran-resume-as-trump-warns-tehran.html"
+      },
+      {
+        "name": "BeInCrypto, 1 Jan (Bitcoin)",
+        "url": "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"
+      }
+    ]
+  },
+  "money_story": {
+    "title": "Zepto doubled its sales. So why did investors just pay 19% less for its shares?",
+    "body": "Zepto, the ten-minute grocery app, sold new shares to ten investors, led by an existing backer, for ₹444 crore on Thursday. They're preference shares, which turn into ordinary ones later. They paid ₹30.63 a share. In its October 2025 funding round, the price was ₹37.74.\n\nSales aren't the problem. They roughly doubled in the year to March 2026, to ₹22,624 crore. But the loss grew too, by about a quarter, to ₹5,905 crore.\n\nWhen you buy a share in a company that loses money, you're paying for profits you hope will come later. So what matters is how soon the losses might stop. Here Zepto can show progress. By its own measure it lost about ₹79 on each order that year, down from ₹136. Yet it took so many more orders that the total loss still went up.\n\nThe other thing that matters is who else would buy. Zepto wants to list on the stock exchange, where the public sets the price. Last July, people who might buy at the listing were reportedly talking about a value of $2.5 to $3 billion. Zepto wanted $4 to $4.2 billion, and in October 2025 it had been valued at $7 billion. It put the listing on hold.\n\nSo an investor buying now knows the public may pay less. The natural thing is to ask for a discount. The odd part is how small it was. Take 19% off $7 billion and you're still near $5.7 billion, about twice what the public was reportedly offering. Perhaps these backers expect better, or perhaps the terms of their shares protect them. We haven't seen those terms.\n\nThere's a reason to take the money anyway. Every rupee raised now is a rupee Zepto doesn't have to raise in the listing, which has already shrunk from ₹8,010 crore to about ₹7,566 crore. But ₹444 crore is small next to the losses. By our sums, it equals about four weeks of them.",
+    "takeaway": "Fast growth doesn't protect a company's price. If each sale loses money, investors pay for how quickly that loss is shrinking, and for what the next buyer is likely to pay.",
+    "term": {
+      "word": "Down round",
+      "meaning": "Selling new shares for less than in the last funding round. Zepto's price went from ₹37.74 to ₹30.63. That's ₹7.11 less, and 7.11 divided by 37.74 is about 19%. If you'd put ₹1 lakh in at the old price, those shares would be worth about ₹81,000 at the new one. The new shares come with terms we haven't seen, so the comparison is a rough one."
+    },
+    "sources": [
+      {
+        "name": "Inc42, 1 Jan (the deal, the accounts)",
+        "url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/"
+      },
+      {
+        "name": "Newzino, 1 Jan (valuations, citing Moneycontrol)",
+        "url": "https://newzino.com/story/zepto-pre-ipo-placement"
+      },
+      {
+        "name": "NiftyTrader, 1 Jan (valuations, citing Reuters)",
+        "url": "https://www.niftytrader.in/markets/zepto-ipo-444-crore-pre-ipo-fundraise/"
+      }
+    ]
+  },
+  "whats_new": [
+    {
+      "name": "Skope: a library of good design for your AI to look at first",
+      "maker": "Varun, on Product Hunt on 1 Jan",
+      "what": "A searchable collection of websites, app screens and animations. Your coding agent looks through it before it builds a page. A person picks every piece, and each one names its designer.",
+      "why": "AI-built pages tend to look alike. This gives the agent something better to copy from, and credits the people it came from.",
+      "verdict": "Useful and modest. The maker says it's weak on settings screens and has few celebration screens. It also doesn't yet give extra weight to designs you've saved.",
+      "try": "Yes, it's free, and you can browse without an account. It connects to Claude Code, Codex or Cursor. Save ten designs you love first, then tell the agent to check those.",
+      "sources": [
+        {
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/skope-4"
+        }
+      ]
+    },
+    {
+      "name": "Grok 5 (beta)",
+      "maker": "SpaceX's AI arm, 31 Dec",
+      "what": "The newest version of Elon Musk's AI model, aimed at coding, engineering and office work.",
+      "why": "Grok had fallen behind. Testing firm Artificial Analysis scores this one 60 on its index, up 25 points from Grok 4.7. That's level with Google's Gemini 4 Neon and behind only OpenAI's and Anthropic's models.",
+      "verdict": "A real jump, by an outside test. SpaceX's claim that it beats every public model at SpaceX and Tesla engineering comes from its own tests. And there's the report we covered on Thursday, that Grok was trained on Claude's answers.",
+      "try": "Probably wait. It needs the $200-a-month Ultra plan, or an accepted request to join the test.",
+      "sources": [
+        {
+          "name": "Artificial Analysis, 31 Dec",
+          "url": "https://artificialanalysis.ai/articles/grok-5"
+        },
+        {
+          "name": "Simon Willison, 31 Dec",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+        },
+        {
+          "name": "9to5Mac, 31 Dec (price)",
+          "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+        }
+      ]
+    },
+    {
+      "name": "River-1-Base: a giant AI model from a team of four",
+      "maker": "River, led by xAI co-founder Igor Babuschkin, 31 Dec",
+      "what": "A very large model anyone can download. It's a 'base' model, which means it continues text but hasn't been taught to chat.",
+      "why": "River says four people built it in about 60 days, with around $7.5 million of computing. It also published what the training took and cost, which programmer Simon Willison called refreshing.",
+      "verdict": "Impressive if it holds up. The test results are River's own, and it admits the model is weaker at trivia and languages other than English.",
+      "try": "No, unless you run servers: the files are over 5 terabytes. Wait for the chat version. Anything built on it and shared must have 'River' in its name.",
+      "sources": [
+        {
+          "name": "River, 31 Dec",
+          "url": "https://river.ai/river-1-base"
+        },
+        {
+          "name": "Simon Willison, 31 Dec",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+        }
+      ]
+    },
+    {
+      "name": "Notion custom blocks (beta)",
+      "maker": "Notion, out since mid-December",
+      "what": "Describe a small tool, such as a calculator or a tracker, and AI builds it inside your Notion page, using the data already there.",
+      "why": "It turns a notes app into a place to make little apps. It was among Product Hunt's top launches this week.",
+      "verdict": "Real, with a catch. It's still a test version, and a block can read your private pages, so only add ones from people you trust.",
+      "try": "Only on the Business plan, from $20 a person each month if you pay yearly, or Enterprise. Building with Notion's own AI costs extra credits. Using Claude Code or Codex doesn't.",
+      "sources": [
+        {
+          "name": "Cheqq (plans, cost, safety)",
+          "url": "https://cheqq.ai/blog/notion-custom-blocks-explained"
+        },
+        {
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/notion"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "who": "Abbas Araghchi",
+      "role": "Iran's foreign minister",
+      "quote": "Do not threaten us, we are prepared for war, more prepared than ever before.",
+      "context": "Reported on 1 Jan, hours before the strikes, in reply to Trump. Translated, so wording differs between reports. He also said he saw no serious American wish to end the war.",
+      "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+    },
+    {
+      "who": "Andy Kim",
+      "role": "Democratic senator from New Jersey",
+      "quote": "These new strikes are outrageous and directly against the will of the American people.",
+      "context": "On 1 Jan. The war was widely blamed for the Republicans' heavy losses in November's elections.",
+      "url": "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers"
+    },
+    {
+      "who": "Satya Nadella",
+      "role": "CEO of Microsoft",
+      "quote": "Golden ages feel golden to the people who have agency in them.",
+      "context": "The last line of an essay he published on 27 December, as quoted by GeekWire. He asks whether AI will leave ordinary people better off, and says spending fortunes on stronger models won't do it alone.",
+      "url": "https://www.geekwire.com/2026/satya-nadellas-unease-about-ai-microsoft-ceo-openly-wonders-if-people-will-be-better-off/"
+    },
+    {
+      "who": "Sergey Tselovalnikov",
+      "role": "Software engineer who blogs as SerCe",
+      "quote": "Each level of abstraction comes with a trade-off, and only some trade-offs are worth accepting.",
+      "context": "From a 29 December post that did well on Hacker News. He argues that AI agents make custom code so cheap that the next good ideas will come from removing layers of software, not adding them.",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
+    },
+    {
+      "who": "The author of aaddrick.com",
+      "role": "A parent who took apart a child's toy phone",
+      "quote": "We couldn't find any way for this toy to connect, and its servers seem to be offline.",
+      "context": "Posted 31 Dec. The toy, sold on Amazon, has a hidden program built to contact servers and send texts on command. With no SIM slot or antenna, it can't. The author doesn't know who wrote it.",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+    }
+  ],
+  "mba": {
+    "read": {
+      "title": "The case: Europe will help pay for your giant AI data centre. Do you say yes?",
+      "body": "Achim Weiß runs IONOS, a German cloud company. In June 2025 it told the European Union it wanted to build an 'AI gigafactory', a data centre with more than 50,000 AI chips. Its partner was the builder Hochtief.\n\nThen the real offer arrived. Europe plans up to seven of these sites, with up to €10 billion of public money and at least €20 billion of private money. For a European cloud company competing with American giants, it looked like the chance of a decade.\n\nWeiß had to read the terms. The operator would hold a lot of capacity for public bodies, for several years, at prices fixed in advance. Nobody could say how much they'd use, or when. If they didn't turn up, IONOS would have paid for the chips anyway. And AI chips go out of date quickly.\n\nOn the other side was the cost of staying out. Rivals might build with public help, and IONOS would compete with them for years.\n\nOn Thursday IONOS said it hadn't bid. It will grow step by step, as customers appear. 'The demand for AI computing power in Europe and in Germany is undisputed,' Weiß said. His quarrel was with who carried the risk.\n\nIt wasn't alone. A group with the Italian government, Telecom Italia and Leonardo stayed out too, citing weak demand at home. But the EU still got five bids for its largest sites. So either those five know something about demand that Weiß doesn't, or they've accepted a risk that he wouldn't. Which would you bet on?",
+      "source": {
+        "name": "IONOS, 31 Dec, with AI.info (the terms), TechHelp (five bids) and Construction Review (Italy)",
+        "url": "https://www.eqs-news.com/news/corporate/ionos-continues-to-expand-its-own-ai-capacities-and-will-not-participate-in-the-eu-tender-for-ai-gigafactories/8cb74b81-b06b-4d4d-ba8a-52982801fc78_en"
+      }
+    },
+    "learn": {
+      "title": "Credible commitment: a deadline that has moved three times isn't quite a deadline",
+      "body": "In November 2020 the body that runs UPI made a rule. No outside payment app could handle more than 30% of payments. The apps had two years.\n\nThat became December 2024. Then December 2026. On Thursday, the last day, it became December 2027.\n\nIn November PhonePe had about 45% and Google Pay about 31%. So PhonePe is still a long way over.\n\nNow think like PhonePe's boss. To obey, you'd have to slow down and turn customers away. If you believe the deadline, you start early. If you think it will move again, you wait. And if everyone waits, then on the last day the rule-maker has two choices: disrupt payments for millions of people, or extend. So it extends, and next time everybody believes it a little less.\n\nEconomists call this a problem of credible commitment. A threat only changes behaviour if people think you'll carry it out when it hurts you too.\n\nThe usual fix is to make the threat smaller and earlier. A rule that bites a little each quarter is easier to enforce than one that bites hard once. NPCI, the body in charge, now says it will set out a phased approach.\n\nTo be fair, waiting hasn't failed completely. The two apps' combined share has dropped from about 86% to 77% in two and a half years, while NPCI made it easier to switch. The carrot may be doing what the stick couldn't.",
+      "note": "Sources: Business Standard, 31 Dec (the extension, shares), Inc42, 1 Jan (past deadlines, phased approach), Open magazine, Dec (the history). That PhonePe might wait is our reasoning, not something it has said."
+    },
+    "question": {
+      "prompt": "If you're tricked into giving a thief your password, should your bank have to pay you back?",
+      "side_a": "Yes. Banks build the system, choose its safeguards and can spot a strange payment. Make them pay and they'll fix it. A frightened pensioner can't.",
+      "side_b": "No. Somebody has to have a reason to be careful. If losses are always refunded, scams get easier, and every honest customer pays for it through higher charges."
+    }
+  },
+  "blind_spot": "Our lead is a few hours old. Much of it comes from the governments doing the fighting, and the one death toll we mention is from an Iranian agency that nobody has checked. With Iran's internet almost off, we have no ordinary Iranians in it. We couldn't open the Financial Times interview with Jeffries, so we relied on reports about it. The details of India's new fraud rules come from news reports, not the RBI's own document. We left out Virginia, which declared an emergency over cyberattacks on state agencies, and the fighting in Gaza and Yemen, where dozens were reported killed on Friday. We also found no analysts inside China criticising its AI law."
+}
